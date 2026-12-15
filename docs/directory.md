@@ -481,7 +481,7 @@ Cape Town based company specialized in sourcing and supply of performance parts 
 
 **Contact:** WhatsApp Business: +27 60 741 5105
 
-#### HMS (Huber Motor Sports)
+#### Huber Motor Sports (HMS)
 
 *Exterior & interior · Intake*
 
