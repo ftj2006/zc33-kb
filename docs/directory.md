@@ -9,7 +9,7 @@ tags:
     Businesses mentioned by owners, grouped by category from most to least relevant to ZC33S owners, with aggregated feedback. Use the search bar to find a business.
     Phone numbers are shown only where the business publishes one on WhatsApp Business. Always confirm prices, stock and fitment directly with the vendor.
 
-*143 businesses listed.*
+*140 businesses listed.*
 
 ## Tuners & ECU
 
@@ -638,6 +638,15 @@ Cape Town based company specialized in sourcing and supply of performance parts 
 
 ### Suspension
 
+#### Point S
+
+*Servicing · Suspension · Wheels & tyres*
+
+- **Servicing:** tyre and alignment workshop. Feedback: one owner uses it for alignments.
+- **Suspension:** alignment shop recommended for ZC33S chassis-code setup. Feedback: recommended by owners as knowing the ZC33S well; alignment settings are considered accurate.
+- **Suspension:** (Point S Meadowdale): rear alignment shimming. Feedback: recommended for shimming rear toe and camber.
+- **Wheels & tyres:** (formerly Point S Meadowdale, alignment and tyre shop): wheel alignment and rear toe/camber shimming. Feedback: positive; used for track-focused alignments.
+
 #### Ultra Racing
 
 *Clutch · Exterior & interior · Suspension*
@@ -700,26 +709,12 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 
 **Contact:** [www.monroe.com/en-za/about-us/longevity/webinar.ht](https://www.monroe.com/en-za/about-us/longevity/webinar.html)
 
-#### Point S
-
-*Servicing · Suspension*
-
-- **Servicing:** tyre and alignment workshop. Feedback: one owner uses it for alignments.
-- **Suspension:** alignment shop recommended for ZC33S chassis-code setup. Feedback: recommended by owners as knowing the ZC33S well; alignment settings are considered accurate.
-
 #### ST Suspension
 
 *Suspension*
 
 - **Suspension:** (brand): lowering springs and coilovers. Feedback: good value; sold as 25 mm but one owner measured about 30 mm; stiff but not harsh.
 - **Suspension:** (ST Suspension brand): height-adjust-only coilovers, fixed damping. Not priced.
-
-#### Tyreworx
-
-*Suspension · Wheels & tyres*
-
-- **Suspension:** (Point S Meadowdale): rear alignment shimming. Feedback: recommended for shimming rear toe and camber.
-- **Wheels & tyres:** (formerly Point S Meadowdale, alignment and tyre shop): wheel alignment and rear toe/camber shimming. Feedback: positive; used for track-focused alignments.
 
 #### Aura Performance
 
@@ -910,13 +905,6 @@ Premium Automotive Street & Track Focused Upgrades- Accredited Workshop Fitment 
 - **Track:** wheel supplier. Feedback: fitments can stick out too far for some owners.
 - **Wheels & tyres:** (machining): aluminium spigot rings machined from 66.1 mm to 60.1 mm. Feedback: positive, with rings made to fit the owner's wheels.
 
-#### Supa Quick
-
-*Servicing · Suspension*
-
-- **Servicing:** independent workshop. Feedback: suggested strut mount or bushing as a cause of a suspension knock.
-- **Suspension:** (Bellville, Cape Town): tyre and fitment chain. Feedback: OEM-equivalent rears R2,850 incl. labour (2024). Fitting of other parts reported as cheap by one owner.
-
 #### A-Line
 
 *Wheels & tyres*
@@ -1004,13 +992,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 - **Fuel & ignition:** parts outlet for Suzuki parts. Feedback: sold the ILZKR7D8 at about R580 per plug (2025), cheaper than dealer pricing, but stock is limited.
 - **Oil:** (Suzuki parts): sells NGK plugs at about R580 each (2025), cheaper than the dealership. Limited stock.
 - **Servicing:** Suzuki parts outlet. Feedback: reported NGK iridium plugs at about R580 each (2025).
-
-#### Emond Auto
-
-*Exhaust · Servicing*
-
-- **Exhaust:** service; one 2026 report of refusing service to a modified car, another owner reported servicing without issue in 2025. Feedback: mixed.
-- **Servicing:** Suzuki dealer (service, parts). Feedback: reported as reasonable on price, but used 0W-20 and refused some modified cars in 2026.
 
 #### Suzuki dealership (Menlyn)
 
