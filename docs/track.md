@@ -19,7 +19,7 @@ tags:
 
 | Venue | Type | What owners say |
 |---|---|---|
-| **Zwartkops** (main and kart circuit) | Road circuit | The most-used venue. Best reference: **1:14** by Charlie ([video](https://youtu.be/om9Fjvc8Q2Y)). Popular for group events. A 2026 organiser poll had 8 votes for the kart circuit and 6 for the main circuit, with the second half of March the most-picked date. |
+| **Zwartkops** (main and kart circuit) | Road circuit | The most-used venue. Best reference: **1:14.38** by Charlie ([video](https://youtu.be/om9Fjvc8Q2Y)). Popular for group events. A 2026 organiser poll had 8 votes for the kart circuit and 6 for the main circuit, with the second half of March the most-picked date. |
 | **Formula K** (Benoni) | Go-kart circuit | Fun with smaller cars. Hosts Vilaca Racing rounds and The Driver's Club track days. Videos: [Vilaca Round 5, Aug 2024](https://youtu.be/b_ZzvG0F86o) and [final round 2026, run in reverse](https://youtu.be/JTPtAqPIvl8). No lap times posted. |
 | **Red Star** (short and long track) | Road circuit | Affordable track days with a lot of run-off. Owners prefer the short track for fun. Videos: [Dec 2023 event](https://fb.watch/o-JBYZX57i/) and [Oct 2026 shootout, onboard](https://youtu.be/0uLlcHztx4c). |
 | **Killarney** | Road circuit and drag strip | Used for timed sessions. No lap times have been posted yet: owners asked for references twice in Oct 2025 without an answer. |
@@ -41,7 +41,7 @@ tags:
 | Kyalami, multi-day event | **2:09.9** lap (Aug 2025), [watch](https://youtu.be/zpWk4g7oHzM) | Paul. Prepped car with new cooling mods. Finished 2nd on the day. |
 | Red Star, short track | **0:57** lap (2024) | Professional driver in Suzuki's manual homologation car, as relayed by Chelsy. |
 | Mzansi Speedway, Benoni | **1:27** video lap (Jul 2026) | Akeel. Silver Cup open day, one session only. Official racers were a few seconds faster. Tight track limits. |
-| Zwartkops | **1:14** video lap (Jun 2025), [watch](https://youtu.be/om9Fjvc8Q2Y) | Charlie. Not his best lap. The car and his lines had improved a lot on the year before. Track and driver confirmed by the KB maintainer, as the chat only shows the video being shared. Owners also say Zwartkops is the most-used venue, but no other times were posted. |
+| Zwartkops | **1:14.38** video lap (Jun 2025), [watch](https://youtu.be/om9Fjvc8Q2Y) | Charlie. Not his best lap. The car and his lines had improved a lot on the year before. Track, driver and exact time confirmed from the video, as the chat only shows it being shared. Owners also say Zwartkops is the most-used venue, but no other times were posted. |
 | Standard Sport, fastest lap posted by owners | **1:03.797** (Apr 2025) | Track and owner not named. Described as "pretty good" for a standard car. |
 | 1/4 mile, Tarlton | **14.8 s** (c. 2024) | Lloyd. Reported as **16 s with traction control on** on the same strip. |
 | 1/4 mile, stock engine | **13.27 s** | Lloyd, second-hand. Upgraded turbo and other mods. |

@@ -3,9 +3,16 @@ hide:
   - navigation
 ---
 
+<div class="hero" markdown="1">
+<div class="hero-text" markdown="1">
+<span class="tag">Suzuki Swift Sport · ZC33S · 1.4 BoosterJet</span>
+
 # ZC33S Knowledge Base
 
-Community knowledge on modifying and maintaining the **Suzuki Swift Sport (ZC33S, 1.4 BoosterJet K14C)** in South Africa, collected from five years of owner discussions and organised by topic.
+Community knowledge on modifying and maintaining the Swift Sport in South Africa, collected from five years of owner discussions and organised by topic.
+</div>
+<img src="img/banner.jpg" alt="A grey Suzuki Swift Sport ZC33S on a mountain pass">
+</div>
 
 Each page sums up what owners have actually tried: the options, rough local pricing, what worked, what didn't, and where to get it. Use the search bar (top right) to find a part, brand or symptom.
 
@@ -25,7 +32,11 @@ Each page sums up what owners have actually tried: the options, rough local pric
 
 -   :material-wrench: **Ownership**
 
-    [Known issues](reliability.md) · [Servicing](servicing.md) · [Electronics](electronics.md) · [Exterior & interior](exterior-interior.md) · [Track days](track.md)
+    [Known issues](reliability.md) · [Servicing](servicing.md) · [Electronics](electronics.md) · [Exterior & interior](exterior-interior.md)
+
+-   :material-flag-checkered: **Track**
+
+    [Track days & events](track.md) · [Track upgrade guide](track-guide.md) · [Venues, events & lap times](venues.md)
 
 -   :material-store: **Directory**
 

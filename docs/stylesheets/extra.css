@@ -1,0 +1,33 @@
+/* Suzuki-style blue with a red accent */
+:root, [data-md-color-scheme="default"] {
+  --md-primary-fg-color: #0b4ea2;
+  --md-primary-fg-color--light: #3a76c4;
+  --md-primary-fg-color--dark: #073a7a;
+  --md-accent-fg-color: #e30613;
+  --md-typeset-a-color: #0b4ea2;
+}
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #0b4ea2;
+  --md-primary-fg-color--light: #3a76c4;
+  --md-primary-fg-color--dark: #073a7a;
+  --md-accent-fg-color: #ff4d5a;
+  --md-typeset-a-color: #6fa5ee;
+}
+.md-header, .md-tabs { background-color: #0b4ea2; }
+.md-tabs { border-bottom: 3px solid #e30613; }
+.md-typeset h1 { color: var(--md-primary-fg-color); font-weight: 700; }
+[data-md-color-scheme="slate"] .md-typeset h1 { color: #9cc3f5; }
+.md-typeset h2 { border-bottom: 2px solid #e30613; padding-bottom: .2em; }
+
+/* Home banner */
+.hero {
+  display: grid; grid-template-columns: 1.1fr 1.4fr; gap: 0; align-items: stretch;
+  background: linear-gradient(135deg, #073a7a, #0b4ea2); color: #fff;
+  border-radius: 10px; overflow: hidden; margin: 0 0 1.4rem 0; border-bottom: 4px solid #e30613;
+}
+.hero .hero-text { padding: 1.6rem 1.8rem; display: flex; flex-direction: column; justify-content: center; }
+.hero .hero-text h1 { color: #fff; margin: 0 0 .4rem; font-size: 2rem; line-height: 1.15; }
+.hero .hero-text p { margin: .3rem 0; color: #dbe8fb; }
+.hero .hero-text .tag { color: #ff8b94; font-weight: 700; letter-spacing: .08em; font-size: .8rem; text-transform: uppercase; }
+.hero img { width: 100%; height: 100%; object-fit: cover; display: block; margin: 0; }
+@media (max-width: 760px) { .hero { grid-template-columns: 1fr; } .hero img { height: 220px; } }
