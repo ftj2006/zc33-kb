@@ -9,7 +9,7 @@ tags:
     Businesses mentioned by owners, grouped by category from most to least relevant to ZC33S owners, with aggregated feedback. Use the search bar to find a business.
     Phone numbers are shown only where the business publishes one on WhatsApp Business. Always confirm prices, stock and fitment directly with the vendor.
 
-*155 businesses listed.*
+*150 businesses listed.*
 
 ## Tuners & ECU
 
@@ -824,12 +824,6 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 
 - **Suspension:** vehicle testing facility, used by one owner for a damping check in Johannesburg. Feedback: a suspension test is the most objective way to compare damping.
 
-#### East Rand Spring Works
-
-*Suspension*
-
-- **Suspension:** (Boksburg): custom progressive springs for specific cars. Feedback: one owner was happy with the progressive set on another car, lower but comfortable.
-
 #### Eibach SA
 
 *Suspension*
@@ -849,12 +843,6 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 *Suspension*
 
 - **Suspension:** (brand): fixed-damping coilovers, height-adjust only; about R24k (2023). Mixed.
-
-#### Okuyama Carbing
-
-*Suspension*
-
-- **Suspension:** (brand, via RHD Japan/Greenline): lower arm bar and front frame brace. Feedback: 2022 bundle price R1,200 each; no further feedback.
 
 #### Tein
 
@@ -1001,14 +989,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 
 - **Wheels & tyres:** (wheel brand; authorised Japanese distributor offered originals): PF-05 originals around R40k (2024 quote). Feedback: premium; used 7J ET38 sets listed at about R5k (2024).
 
-#### Errols Tyres
-
-*Wheels & tyres*
-
-- **Wheels & tyres:** (online tyre and wheel retailer, South Africa): Lists full wheel specs and offsets, which owners use to check fitment. Feedback: useful reference for specs and prices.
-
-**Contact:** [www.errolstyres.co.za/tyres](https://www.errolstyres.co.za/tyres)
-
 #### Hotstuffs
 
 *Wheels & tyres*
@@ -1027,11 +1007,11 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 
 - **Wheels & tyres:** (wheel refurbishment): one owner had a buckled wheel refurbished (2022). Feedback: top-quality work when done properly, but a slow and difficult experience for that owner.
 
-#### SSW
+#### Tyre brands (Nexen, Pilot Sport 5, Potenza, Alnac 4G)
 
-*Wheels & tyres*
+*Track*
 
-- **Wheels & tyres:** (wheel brand, displayed at a 2025 expo): S205 17 x 8J ET35 TE37-style wheels, quoted at about R8,999 (2025). Feedback: light (about 8 kg each), but ET35 at 8J likely pokes out.
+- **Track:** tyre brands. Feedback: Nexen good grip, Pilot Sport 5 almost no wheelspin, Potenza wears fast, Alnac 4G decent grip.
 
 #### UpGarage
 
@@ -1171,14 +1151,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 
 - **Exterior & interior:** detailing products and advice. Feedback: recommended for tree sap removal (2025).
 
-#### Evo Customs
-
-*Exterior & interior*
-
-- **Exterior & interior:** online seller of Maxton-style lips and universal spoilers (evocustoms.co.za). Feedback: quality unverified; members pointed to Carbon Sport as cheaper.
-
-**Contact:** [www.evocustoms.co.za/product/suzuki-swift-sport-ma](https://www.evocustoms.co.za/product/suzuki-swift-sport-maxton-style-front-lip-gloss-black/)
-
 #### Gomora Customs
 
 *Exterior & interior*
@@ -1232,16 +1204,6 @@ The AUTHORITY in Automotive Lighting, 4x4 Accessories, Audio, tinting, Vehicle S
 *Exterior & interior*
 
 - **Exterior & interior:** PPF brand. Feedback: claims up to 10 years.
-
-## Track
-
-### Track
-
-#### Tyre brands (Nexen, Pilot Sport 5, Potenza, Alnac 4G)
-
-*Track*
-
-- **Track:** tyre brands. Feedback: Nexen good grip, Pilot Sport 5 almost no wheelspin, Potenza wears fast, Alnac 4G decent grip.
 
 ## Race tracks & venues
 
@@ -1380,6 +1342,14 @@ Owner meets, shows and organised days mentioned for the ZC33S.
 ## Useful tools & sites
 
 Reference tools and apps owners rely on. These are not businesses, so they are listed apart from the vendors.
+
+### Errols Tyres
+
+*Wheels & tyres*
+
+- **Wheels & tyres:** (online tyre and wheel retailer, South Africa): Lists full wheel specs and offsets, which owners use to check fitment. Feedback: useful reference for specs and prices.
+
+**Link:** [www.errolstyres.co.za/tyres](https://www.errolstyres.co.za/tyres)
 
 ### Motordata
 
