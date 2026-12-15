@@ -1,0 +1,146 @@
+---
+tags:
+  - Engine & Power
+  - Stage 2
+  - Ownership
+---
+
+# Turbo
+
+!!! abstract "In short"
+    - The K14C runs a **small TD02-class turbo** from the factory, at roughly **0.9–1.0 bar** boost. Owners report it runs out of steam above about **5,500 rpm**, and that is the main limit once the car is tuned.
+    - The most common upgrade is a **hybrid turbo**: a local rebuild of your own unit with bigger internals. Quotes rose from about **R6.9k (2023–24)** to about **R10k (2025)**. Owners rate it the best value, but the gain is modest: roughly **+10 kW** over a stage 2 tune on the stock turbo.
+    - **OEM+ (MHI-based)** units and **JP / Mamba / Garrett** units cost roughly **R20k to R40k+** and need a full supporting setup and a custom tune. Owners who run them report higher peak power, but reliability and clutch limits are debated.
+    - **Turbo failures are reported regularly**, mostly between about 25,000 and 60,000 km. The causes discussed are oil (the 0W-20 vs 5W-30 debate), wastegate or boost-control faults, and fuel quality. Warranty claims on modified cars are rarely accepted.
+    - Tune first, then hardware. Most owners treat a **stage 1 tune** as the best single mod for the money.
+
+## Do you need an upgrade?
+
+| Your setup | Community view |
+|---|---|
+| Stock turbo, stock or stage 1 tune | Fine for most. Boost is about 0.9–1.0 bar stock. Owners say the unit handles about 1.4 bar, and up to about 1.6 bar with octane booster or ethanol. |
+| Stage 1 + intake / downpipe | Works, but a large downpipe can cause a flat spot low down, and the tune has to match the exhaust. |
+| Stage 2 (intake, downpipe, intercooler, tune) | The stock turbo is the limit above about 5,500 rpm. Most owners at this stage consider a hybrid next. |
+| Hybrid turbo + tune | The most common "big" upgrade. Owners say the power band moves up. Most say the stock clutch copes, though some have upgraded it. |
+| Bigger than hybrid (JP, Mamba, MHI-based, Garrett) | Needs a custom tune, a full intake / intercooler / BOV / exhaust, and often a clutch check. Several owners think it is overkill for a daily. |
+| Turbo has failed | A hybrid rebuild is the cheapest reliable fix. Find the root cause first (oil, wastegate, fuel) so the new unit does not fail the same way. |
+
+!!! tip "Recommended order"
+    Owners agree on the order: **tune first**, then the **intake and downpipe**, then the **[intercooler](intercooler.md)**. A hybrid only makes sense once the car already runs the stage 2 supporting mods. Owners describe the hybrid as a sensible stopgap before a proper big turbo.
+
+## Options compared
+
+Prices are as reported by owners, in ZAR incl. VAT unless stated. Quotes from 2023 are probably outdated.
+
+| Option | Key specs | Price reported (year) | Community verdict |
+|---|---|---|---|
+| **Stock (OEM), TD02-class** | Factory rating 103 kW (crank). Integrated exhaust manifold, so the turbo bolts to the head. | New OEM quoted at about R30k–R42k ex VAT (2023–25 quotes). Used or replacement units about R5k–R10k (2023). | Adequate for stock and stage 1. Runs out of breath above about 5,500 rpm. Failures reported. |
+| **Hybrid (local rebuild of your own unit, Fastec)** | Same housing with bigger internals. Owners asked about stage 1–3 hybrid levels for the K14C, but owners did not confirm them. | About R6,850 (2023–24), about R9k (late 2024), about R10k (2025). Seller list: R15,000 incl. VAT complete with actuator (2025). Owner-quoted: R10k if you swap your unit, R15k if you keep yours as a spare (2025). All-in with labour, gaskets and fluids about R15k–R18k (2026). | **Most popular.** Owners say it is well proven with custom tunes. Moves the drop-off from about 5,000 rpm to about 5,500–5,750 rpm. Runs a little rich on a stock stage 1 map. Peak gains are limited. |
+| **MHI upgrade (TD025 base, OEM+)** | Journal bearing. Base for many rebrands (HKS, Blitz, GReddy and others). Claims about 147–150 kW. Housing slightly bigger than stock. | Turbo Direct R20,700 incl. VAT (2023). CTC about R21k before duties (2023). About R25k (2024–25). | Seen as the most reliable bolt-on upgrade. Needs a tune and an intercooler. |
+| **HKS (MHI-based)** | As MHI. Kit includes fitting hardware and a free flash tool (sold via RHD Japan). | Import only. No ZAR price among owners. | Good fitment kit. Owners say it is an MHI with HKS branding. |
+| **JP Turbo B250X (ball bearing, TD03-class)** | Ball bearing. One owner's dyno: **165 kW / 320 Nm** at 1.55 bar, engine power, full stage 3 mods, 95 octane (2026). | About R22,500 incl. VAT without fitting (2026). Earlier import estimate about R20k–R22k landed (2026). | Popular high-power option. Reliability reports mixed: one installer reported a few returns, and some owners link ball-bearing units to compressor surge. |
+| **Mamba (Mambatek) TD03 10T / 12T** | TD03-class. Maker claims about 210 hp (10T) and 265 hp (12T). The 12T has a bigger inlet wheel only. Sized between hybrid and JP. | Not reported in ZAR. | positive owner feedback. Several owners rate it above JP. Needs a custom tune and full intake / intercooler. |
+| **Garrett GBC20-300** | Garrett rates it 170–300 hp, 0.8–2.0 L. Needs a custom intake, boost pipes and an exhaust adaptor plate. CTC sells a flange for Garrett units. | US$932.50 excl. tax (2024). Bolt-on packages about R40k shipped (2025). | Next step for owners aiming past 250 hp. One owner estimated about 260 hp before the injectors cap out, with less lag than big Subaru turbos. Custom tune essential. |
+
+![Turbo ID plate photographed by a member: TD02L11-025X075WDS-F3.4, part 13900-86P01-000](img/IMG-20250814-WA0064.jpg){ width="360" loading=lazy }
+/// caption
+Turbo ID plate photographed by a member: TD02L11-025×075WDS-F3.4, part 13900-86P01-000. Check your own unit's plate before ordering a rebuild or comparing options.
+///
+
+## What owners report
+
+### Power and boost
+
+Figures mix crank and wheel readings, and some are estimates. Treat them as indicative, not directly comparable.
+
+| Setup | Power reported | Source type |
+|---|---|---|
+| Stock (factory rating) | 103 kW crank | Factory figure. One owner's dyno showed about 95 kW at the wheels. |
+| Stage 1, stock turbo | 115–120 kW, 280–300 Nm | Owner estimate (2024) |
+| Stage 1 + 63 mm downpipe | 123 kW, 300 Nm | Owner dyno (2023) |
+| Stage 2 (stock turbo, stock intercooler) | 126 kW | Owner dyno (2024) |
+| Stage 2 with upgraded intercooler | 132 kW, 310 Nm | Owner dyno (2024). The intercooler alone added about 6 kW. Another owner estimated about 120 kW at the wheels for a similar setup. |
+| Stage 2 + hybrid turbo | 142 kW | Owner-reported (2026). Dyno type not stated. |
+| Stage 3 + JP B250X | 165 kW, 320 Nm at 1.55 bar | Owner dyno, engine power, 95 octane (2026) |
+
+- **Boost:** stock about 0.9–1.0 bar. Stage 1 peaks of 1.35–1.4 bar were logged on one JHB tune (2022). A hybrid setup held about 1.4 bar with a 1.6 bar peak (2024). A car with a faulty wastegate logged a maximum of 0.8 bar (2023).
+- **Hybrid behaviour:** owners say the hybrid holds boost a little higher up the rev range. Stock boost falls away around 5,000–5,500 rpm. The hybrid pushes that to around 5,500–5,750 rpm.
+- **Downpipe size:** the stock downpipe is measured at 40–45 mm (figures differ). Most owners run **57 mm** with a stock turbo, the size CTC recommends. Owners with **63 mm** and a stock turbo reported a flat spot below about 2,500–3,000 rpm and some lost low-end torque. One 63 mm owner found no problem. Owners agree 63 mm makes more sense with a hybrid or bigger turbo, but there is no shared dyno data.
+- **Fuel:** several owners run octane booster or E10–E20 to allow more boost, and one tuner said 1.6 bar is safe with ethanol. One higher-boost result (2026) was run on 95 octane only. Owners also report boost cuts linked to poor fuel (see below).
+
+### Failures and warranty
+
+- **Wastegate / boost control:** one owner's dealer warranty report (2023) found the wastegate rod stuck open, with boost measured at 0.69 bar, out of spec. The whole turbo was replaced. Owners report dealers do not sell the wastegate actuator separately.
+- **Oil and bearings:** several failures are linked to oil starvation. One owner's unit lost oil in 2024, the core unscrewed and a loose bolt damaged it. The replacement core was noisy about a year later, and a further bearing failure was reported in 2026. Several owners point to dealer-filled 0W-20. One owner estimated that most group failures were on 0W-20, but this is anecdotal. See [Oil & fluids](oil.md).
+- **Mileage:** reported failures are between about 26,000 and 55,000 km. A few cars with 200,000 km or more report no turbo problems.
+- **Fuel and boost cut:** owners describe sudden loss of boost, sometimes with the engine light on and sometimes not. A fault code of P2263 was mentioned as a possible cause of zero boost. One owner's boost problems stopped after changing petrol station. The tuner's explanation: the ECU cuts boost when it sees too much air, high intake or exhaust temperature, too much pressure, or detonation.
+- **Noise:** a whine or siren noise was reported as a sign of bearing or impeller damage, not a boost leak. In a rarer case, one owner suspected a diverter valve that was not seating properly.
+- **Warranty:** dealers reportedly replace turbos only after an approved claim, which can take weeks. One owner had a unit replaced under 30,000 km. Owners report that a turbo claim on a modified car is very unlikely to succeed. A dealer bulletin reported by owners (2025) said warranty may be void if the service-plan oil is not used. The text was not seen.
+
+### Wastegate and boost control
+
+- The stock turbo uses an **external wastegate** with an actuator rod. The actuator adjusts in half-turns, and the gate should be open when the rod is fully extended and closed when fully retracted.
+- Owners agree the wastegate setting should **not be touched** unless there is a fault. The hybrid is set up at the factory, and one owner said the car is "very sensitive" to changes.
+- Some online guides show ways to make the wastegate open later for more boost. Owners advise against it.
+
+### Blow-off and diverter valves
+
+The factory diverter valve **recirculates** the boost back into the intake. The K14C was designed around that. Most owners use an aftermarket BOV for sound rather than power.
+
+| Valve | Venting | Price reported (year) | Community view |
+|---|---|---|---|
+| **Factory diverter valve** | Recirculates into the intake | Included | Works well on stage 2 by most accounts. Some owners report the stock valve leaking or losing pressure with age. |
+| **CTC / Turbosmart** | Dual-port. The spring setting controls the split. Can be set to 50/50 or full recirculation. | About R4k landed (2025–26). A used unit was offered at R2k (2025). | Most owners rate it the best all-round choice for the ZC33S, especially in full recirculation. Preload must match the boost level. One owner's spring was about 7.5 cm, too long, and the valve did not open far enough on the softest setting and triggered a fault (2023). |
+| **Forge Motorsport** | 100% vented to atmosphere | R3,950 (2024 local price; same in 2025 listings). | Sound-focused. Some owners say it may give less refined drivability on a MAF car, since it dumps air already metered. Others report no problems. |
+| **HKS Super Sequential (SQV)** | Vents to atmosphere (can be plumbed back) | About R2k more than Turbosmart (2024). About R3.5k (2024). | Distinctive whistle. Owners say it is mainly a noise upgrade. One unit reported a torn diaphragm and P0039 (2026). |
+| **Generic / AliExpress** | Vents to atmosphere | About R721 (2024) and about R2,291 (2025) | Several owners advise against them. A stuck valve can kill the turbo quickly. |
+
+![Forge BOV listing, R3,950 (2025)](img/IMG-20250702-WA0053.jpg){ width="300" loading=lazy }
+/// caption
+Forge Booster Jet dump valve as listed locally at R3,950 (2025 listing). Prices change with import batches.
+///
+
+- **Flutter vs surge:** the flutter heard at low boost off throttle is diverter valve flutter, not turbo damage. True compressor surge at high boost is bad for the turbo and is usually a sign that the valve is too stiff or the intake is open.
+- **Spring setting:** owners report that a Turbosmart valve that is too soft leaks boost and gives a fault code. A stiff spring causes surge. Owners suggest checking with a second person that the piston fully opens and stays shut at idle.
+- **Fault code P0039 (turbocharger bypass valve circuit):** reported on 3D-printed short-ram intakes with an aftermarket BOV. One owner found an 18 mm vacuum adaptor worked and a 30 mm one threw codes. A vacuum leak or too small a vacuum reference can cause the same code.
+
+![Vacuum reference adaptor from a 3D-printed BOV intake design: 18 mm variant recommended, 30 mm reported to throw codes](img/IMG-20260513-WA0011.jpg){ width="300" loading=lazy }
+/// caption
+Vacuum reference adaptor from a 3D-printed intake design. The designer uses the 18 mm variant; one owner reported engine codes with the 30 mm one. Check the vacuum tube and hole size before blaming the valve.
+///
+
+## Installation notes & gotchas
+
+- **Turbo swap is straightforward.** The turbo sits at the front, with easy access. One owner removed one in about 50 minutes and refitted in just under two hours. Other owners say it is easier than most cars.
+- **Replace the gaskets.** The exhaust gaskets are one-use. Reuse risks leaks.
+- **Prime before the first start.** After a turbo swap, one owner disconnected the coil packs, cranked the engine to get oil and coolant through the unit, reconnected, and idled for about 20 minutes to top up coolant.
+- **Tune after a hybrid.** A stock tune on a hybrid runs richer than ideal. Several owners say a custom tune is needed to get the most from it. Some tunes work better than others.
+- **Turbo flange.** Bigger turbos need a new flange. CTC sells one for Garrett units, and CAD designs have been shared by owners.
+- **Boost hoses.** Owners disagree about whether replacing boost hoses fixes a siren noise or a boost issue. The general view is that hoses are not the first place to look. Check clamps and the vacuum line first.
+- **Dealer visits.** Some owners remove the BOV and intake before a dealer visit. Others argue that claiming on a modified car is unethical, and that the mods should be disclosed.
+
+??? info "Turbo blankets and heat"
+    - Owners report noticeably cooler engine bays with a generic T2/T3 blanket plus a downpipe wrap (2023–26). One owner said the bay stayed under about 100 °C with a blanket fitted.
+    - **Generic T2/T3 blanket** from Takealot about R900 (2023). It is made for an externally gated turbo, so you have to cut clearance for the actuator. Wear gloves when cutting fibreglass.
+    - **Forge turbo blanket** with a cut-out for the stock turbo, about £165 incl. UK VAT (2026).
+    - **Funk Motorsport Mk3** blanket with a T25 internal-gate option, about R4,400+ (2025). Owners say it is good but expensive. Other owners say cheaper blankets work almost as well.
+    - Reviews of cheap blankets are mixed. Some report them breaking up during install, and others say they perish over repeated heat cycles.
+    - See [Intercooler & cooling](intercooler.md) for the wider heat-soak picture.
+
+??? info "K14D hybrid is a different turbo"
+    The K14D is a different engine sold in other markets. Its hybrid system uses a smaller turbo (96 kW vs 103 kW for the K14C), and the hybrid is not a like-for-like comparison. Do not use K14D figures for the K14C.
+
+??? info "Engine and turbo sound"
+    Owners describe a range of sounds from short intakes and open BOVs. Owners say a short ram intake makes the turbo and diverter valve louder. The valve sound is mostly the diverter, not the turbo. See [Intake](intake.md) for the intake side.
+
+## Where to get one
+
+- **Hybrid rebuild:** Fastec is the most mentioned rebuild shop, used by owners from Gauteng and Durban. Turnaround is typically one to two weeks plus the drive time. Tuning is done by [Rommies](directory.md#rommies-auto-tuning) or Celtic Tuning.
+- **OEM+ and JP / Mamba / Garrett:** imported through UK, Japanese, Taiwanese and US suppliers (Turbo Direct, RHD Japan, Amazon Japan, Mambatek, Garrett). Some JP units were sold locally in 2026. See [Importing parts](importing.md).
+- **BOVs:** CTC / Turbosmart (imported via Gapped Performance), Forge (via VAG Cafe or group imports), HKS (via RHD Japan or Amazon Japan).
+- **Blankets:** Takealot (generic T2/T3 and titanium T2), Funk Motorsport, Forge (UK).
+- **Tuners:** [Rommies](directory.md#rommies-auto-tuning) (dyno tunes, hybrid), Celtic Tuning (hybrid tune, stage 2 and 3), ATM (Cape Town), Haddu (remote tunes including the automatic TCU).
+- **Rebuilds and cores:** Turbos Online, Mr Turbo.
+
+---
+<small>Based on community discussion from 2022–2026. Prices and availability change, so confirm with the vendor.</small>
