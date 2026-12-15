@@ -9,7 +9,7 @@ tags:
     Businesses mentioned by owners, grouped by category from most to least relevant to ZC33S owners, with aggregated feedback. Use the search bar to find a business.
     Phone numbers are shown only where the business publishes one on WhatsApp Business. Always confirm prices, stock and fitment directly with the vendor.
 
-*140 businesses listed.*
+*137 businesses listed.*
 
 ## Tuners & ECU
 
@@ -42,6 +42,17 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 
 **Contact:** WhatsApp Business: +27 73 501 6226
 
+#### Avon
+
+*Exhaust · Intake · Tuning*
+
+- **Status:** no longer used by owners. Kept for historical reference.
+- **Exhaust:** tuner (map-based, custom work costly). Feedback: standard map noted; custom work called expensive and iterative.
+- **Intake:** (tuner): custom and standard maps. Feedback: stated that stage 2 needs exhaust, intake and intercooler; a custom map was reported to cost more.
+- **Tuning:** (UK): off-the-shelf maps; . Published claim for a 1.4 Boosterjet, 129 → 155 hp, 235 → 300 Nm. Owners say no custom work; early maps used locally.
+
+**Contact:** [avontuning.co.uk](https://avontuning.co.uk/)
+
 #### Autopitstop
 
 *Exhaust · Track · Tuning*
@@ -49,16 +60,6 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 - **Exhaust:** tuner; K-spec Stage 2 tune. Feedback: positive from owners.
 - **Track:** workshop. Feedback: recommended by one owner.
 - **Tuning:** ECU tunes including a Stage 2 map for the 33; Riversands, Johannesburg. Recommended by local owners; no price reported.
-
-#### Avon
-
-*Exhaust · Intake · Tuning*
-
-- **Exhaust:** tuner (map-based, custom work costly). Feedback: standard map noted; custom work called expensive and iterative.
-- **Intake:** (tuner): custom and standard maps. Feedback: stated that stage 2 needs exhaust, intake and intercooler; a custom map was reported to cost more.
-- **Tuning:** (UK): off-the-shelf maps; . Published claim for a 1.4 Boosterjet, 129 → 155 hp, 235 → 300 Nm. Owners say no custom work; early maps used locally.
-
-**Contact:** [avontuning.co.uk](https://avontuning.co.uk/)
 
 #### Haddu Performance
 
@@ -237,25 +238,6 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 - **Wheels & tyres:** (online retailer): Lists 17" reps, Racing Hart and SSW wheels. Feedback: mixed. One owner says it lists only one size per design, though it has offered other sizes before.
 
 **Contact:** [www.autostyle.co.za](https://www.autostyle.co.za) · [www.autostyle.co.za/product/k-n-air-filter-cleaner](https://www.autostyle.co.za/product/k-n-air-filter-cleaner-kit)
-
-#### Midas
-
-*Brakes · Fuel & ignition · Oil · Track*
-
-- **Brakes:** parts retailer. Stocks Brembo pads (about R1,200 front, 2024) and Safeline pads. Feedback: Safeline quality doubts.
-- **Fuel & ignition:** fast-fit chain. Feedback: no K14C plugs listed of any brand (2025).
-- **Oil:** a retailer advertising Shell engine oil under R650 (2026). Price only.
-- **Track:** stocks EBC pads, according to one owner.
-
-#### Max Motorsport
-
-*Intake · Servicing · Wheels & tyres*
-
-- **Intake:** (South Africa): reported local stockist of performance filters. Feedback: suggested as a local source; stock not confirmed.
-- **Servicing:** online parts retailer. Location: South Africa. Feedback: listed as a source for K&N and BMC filters.
-- **Wheels & tyres:** (Durban, wheel reps): Ray/Rays-style reps in 17" 7.5J ET38–40 for the car. Feedback: positive. One owner had a set shipped in about a week and found them well packed (about R6k per set, 2022).
-
-**Contact:** [maxmotorsport.co.za](https://maxmotorsport.co.za/) · [maxmotorsport.co.za](https://maxmotorsport.co.za)
 
 ## Engine & power
 
@@ -889,14 +871,6 @@ Premium Automotive Street & Track Focused Upgrades- Accredited Workshop Fitment 
 **Contact:** WhatsApp Business: +27 76 226 6644
 
 ### Wheels & tyres
-
-#### Centurion Mag Repairs
-
-*Brakes · Exterior & interior · Wheels & tyres*
-
-- **Brakes:** (Centurion): caliper painting. Feedback: positive (2023).
-- **Exterior & interior:** (Centurion): caliper painting. Feedback: suggested for calipers (2023).
-- **Wheels & tyres:** (wheel and caliper refurbishment, Centurion): recommended for calliper painting. Feedback: positive (no price given).
 
 #### Racers Edge
 
