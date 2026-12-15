@@ -159,7 +159,7 @@ The factory diverter valve **recirculates** the boost back into the intake. The 
 Forge Booster Jet dump valve as listed locally at R3,950 (2025 listing). Prices change with import batches.
 ///
 
-- **Flutter vs surge:** the flutter heard at low boost off throttle is diverter valve flutter, not turbo damage. True compressor surge at high boost is bad for the turbo and is usually a sign that the valve is too stiff or the intake is open.
+- **Flutter vs surge:** the fluttering sound heard off throttle at low boost is normally diverter valve flutter, not turbo damage. Compressor surge is a different thing. It happens when boost has nowhere to go, so air is pushed back through the compressor. Owners link it to a valve that is too stiff or stuck, or to a blow-off or recirculation valve that has been removed or blocked. It is bad for the turbo if it keeps happening. One owner thinks a little surge adds only slight long-term wear. Owners disagree on whether it happens on or off throttle, so treat the exact conditions as unsettled.
 - **Spring setting:** owners report that a Turbosmart valve that is too soft leaks boost and gives a fault code. A stiff spring causes surge. Owners suggest checking with a second person that the piston fully opens and stays shut at idle.
 - **Fault code P0039 (turbocharger bypass valve circuit):** reported on 3D-printed short-ram intakes with an aftermarket BOV. One owner found an 18 mm vacuum adaptor worked and a 30 mm one threw codes. A vacuum leak or too small a vacuum reference can cause the same code.
 
