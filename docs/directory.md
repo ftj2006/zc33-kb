@@ -52,9 +52,13 @@ Circuits, drag strips and venues owners mention for track days and drag runs.
 
 ### Formula K (Benoni)
 
-*Track*
+*Track · Events*
 
-- **Track:** circuit used for club track days, including a Sept 2025 track day. One owner added extra rear toe-out for Formula K, as for Zwartkops and Red Star.
+- **Track:** go-kart circuit in Benoni, described as lots of fun with smaller cars. Used for Vilaca Racing rounds and The Driver's Club track days (Sept 2025; a 28 March 2026 day drew 4 yes votes in a poll).
+- **Set-up:** Paul spent a full day here after his Stage 2 tune (Jan 2023) and added extra rear toe-out for Formula K, over what he ran at Zwartkops and Red Star.
+- **Lap reference:** no lap times were posted in the chat.
+- **Videos:** [Charlie, Vilaca Round 5 track day (Aug 2024)](https://youtu.be/b_ZzvG0F86o) · [Charlie, final round of Vilaca 2026, run in the reverse direction after a last-minute layout change (Nov 2026)](https://youtu.be/JTPtAqPIvl8)
+- **Location:** Mzansi Speedway is next door.
 
 ### Killarney International Raceway
 
@@ -67,7 +71,8 @@ Circuits, drag strips and venues owners mention for track days and drag runs.
 
 *Track*
 
-- **Lap reference:** 2:09 by Charlie in a prepped car with new cooling mods, 2nd on the day at a multi-day event (Aug 2025).
+- **Lap reference:** 2:09.9 by Paul at a multi-day event (late Aug 2025). The car had new cooling mods and finished 2nd on the day.
+- **Video:** [2:09.9 lap on YouTube](https://youtu.be/zpWk4g7oHzM)
 
 ### Midvaal drag strip
 
@@ -80,7 +85,7 @@ Circuits, drag strips and venues owners mention for track days and drag runs.
 *Track*
 
 - **Lap reference:** 1:27 video lap by Akeel at a Silver Cup open day (Jul 2026), one session only. Official racers were a few seconds faster. Tight track limits.
-- **Location:** next to Formula K.
+- **Location:** next to Formula K, Benoni.
 
 ### Phakisa Raceway
 
@@ -93,6 +98,8 @@ Circuits, drag strips and venues owners mention for track days and drag runs.
 *Track*
 
 - **Lap reference:** 0:57 on the short track by a professional driver in Suzuki's manual homologation car (reported by Chelsy, 2024).
+- **Videos:** [Charlie at the Dec 2023 event](https://fb.watch/o-JBYZX57i/) · [Charlie, onboard laps from the Oct 2026 shootout round](https://youtu.be/0uLlcHztx4c)
+- **Racing:** hosts Vilaca Racing series rounds (Mar 2024 and Oct 2026 shootout).
 - **Track:** road circuit. Feedback: affordable track days with plenty of run-off.
 
 ### The Rock
@@ -130,6 +137,7 @@ Owner meets, shows and organised days mentioned for the ZC33S.
 *Events*
 
 - **Notes:** local show attended by owners in Oct 2025.
+- **Link:** [event post](https://www.facebook.com/share/16FDDsCzLS/)
 
 ### Silver Cup series (open day)
 
@@ -142,6 +150,7 @@ Owner meets, shows and organised days mentioned for the ZC33S.
 *Events*
 
 - **Notes:** Suzuki enters ZC33S cars in the hillclimb (2022 to 2024). Owners follow it and some suggest entering.
+- **Video:** [Suzuki's Road to Simola, first clip (Apr 2024)](https://youtu.be/zyA_324PPWk)
 
 ### Swiftfest
 
@@ -156,11 +165,13 @@ Owner meets, shows and organised days mentioned for the ZC33S.
 
 - **Notes:** group track days. A Zwartkops organiser poll in 2026, and a short-notice Formula K day in Sept 2025.
 
-### Vilaca Racing track days
+### Vilaca Racing series
 
-*Events*
+*Events · Track*
 
-- **Notes:** round 5 track-day video posted by Charlie (Aug 2024).
+- **Notes:** circuit and time-attack series with street and modified classes. Rounds mentioned at Red Star (Mar 2024), Formula K (Aug 2024 and the Nov 2026 final) and a kart-circuit time attack round (Jul 2025). Official site: [vilacaracing.com](https://vilacaracing.com).
+- **Videos:** [Charlie, Round 5 track day (Aug 2024)](https://youtu.be/b_ZzvG0F86o) · [Charlie, onboard practice at a kart circuit, time attack round 3 (Jul 2025)](https://youtu.be/abfV0F8jc5o) · [Charlie, final round 2026 at Formula K](https://youtu.be/JTPtAqPIvl8)
+- **Lap reference:** no times posted. Owners say suspension makes the biggest difference between competing cars.
 
 ## A
 

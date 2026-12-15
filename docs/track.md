@@ -11,7 +11,7 @@ tags:
 !!! abstract "In short"
     - Owners mostly track the car at **Zwartkops, Red Star, Killarney and Kyalami**, and run drag nights at **The Rock, Midvaal, Tarlton** and **Phakisa**.
     - The upgrades owners credit most for lap times are **tyres, suspension and a limited-slip diff**. Several say suspension gives more than a tune.
-    - Reported quarter-mile times sit in the **high 12 s to 14.8 s** range, and a Kyalami session was run at **2:09**. Most figures are self-reported and unverified.
+    - Reported quarter-mile times sit in the **high 12 s to 14.8 s** range, and a Kyalami session was run at **2:09.9**. Most figures are self-reported and unverified.
     - **Brake pads wear fast** on track. EBC Yellows lasted one or two track days in several reports, while Endless lasted about six.
     - Check your **insurance** before a track day. Views differ on whether a standard policy covers it.
 
@@ -19,10 +19,11 @@ tags:
 
 | Venue | Type | What owners say |
 |---|---|---|
-| **Zwartkops** (main and kart circuit) | Road circuit | Popular for group events. A 2026 organiser poll had 8 votes for the kart circuit and 6 for the main circuit, with the second half of March the most-picked date. |
-| **Red Star** (short and long track) | Road circuit | Affordable track days with a lot of run-off. Owners prefer the short track for fun. |
+| **Zwartkops** (main and kart circuit) | Road circuit | The most-used venue. Best reference: **1:14** by Charlie ([video](https://youtu.be/om9Fjvc8Q2Y)). Popular for group events. A 2026 organiser poll had 8 votes for the kart circuit and 6 for the main circuit, with the second half of March the most-picked date. |
+| **Formula K** (Benoni) | Go-kart circuit | Fun with smaller cars. Hosts Vilaca Racing rounds and The Driver's Club track days. Videos: [Vilaca Round 5, Aug 2024](https://youtu.be/b_ZzvG0F86o) and [final round 2026, run in reverse](https://youtu.be/JTPtAqPIvl8). No lap times posted. |
+| **Red Star** (short and long track) | Road circuit | Affordable track days with a lot of run-off. Owners prefer the short track for fun. Videos: [Dec 2023 event](https://fb.watch/o-JBYZX57i/) and [Oct 2026 shootout, onboard](https://youtu.be/0uLlcHztx4c). |
 | **Killarney** | Road circuit and drag strip | Used for timed sessions. No lap times have been posted yet: owners asked for references twice in Oct 2025 without an answer. |
-| **Kyalami** (circuit) | Road circuit | A 2025 multi-day event where one car finished 2nd on the day with a **2:09** lap. Not to be confused with Kyalami Exhausts. |
+| **Kyalami** (circuit) | Road circuit | A 2025 multi-day event where one car finished 2nd on the day with a **2:09.9** lap ([video](https://youtu.be/zpWk4g7oHzM)). Not to be confused with Kyalami Exhausts. |
 | **The Rock** | Robot-to-robot drag | Short (around 200 m) and informal. Grip and wheelspin vary with the road surface. |
 | **Midvaal** and **Tarlton** | Drag / hot-day events | 400 m hot-day runs at Midvaal. Tarlton used for 1/4-mile runs. |
 | **Phakisa Raceway** | Drag day on back straight | A drag day was held on the back straight on 9 Nov 2025. The rest of the track was described as poor and without an MSA licence. |
@@ -30,14 +31,14 @@ tags:
 ??? info "Organisers and clubs mentioned"
     - **The Driver's Club:** ran a group track-event poll for Zwartkops in 2026.
     - **Swiftfest group:** an informal owners' group where lap times are posted and compared.
-    - **Vilaca Racing:** a time-attack series. Owners cite its results when discussing suspension and driver skill.
+    - **Vilaca Racing:** a time-attack series ([vilacaracing.com](https://vilacaracing.com)) with street and modified classes, run at Red Star, Formula K and kart circuits. Owners cite its results when discussing suspension and driver skill. Videos from Charlie: [Round 5, Aug 2024](https://youtu.be/b_ZzvG0F86o), [kart-circuit practice, round 3, Jul 2025](https://youtu.be/abfV0F8jc5o), [final round 2026 at Formula K](https://youtu.be/JTPtAqPIvl8).
     - Drag nights are run by local event organisers. Entry was around **R50 for a night** of runs (2024).
 
 ## Lap times & drag results
 
 | Test | Result | Setup and notes |
 |---|---|---|
-| Kyalami, multi-day event | **2:09** lap (Aug 2025) | Charlie. Prepped car with new cooling mods. Finished 2nd on the day. |
+| Kyalami, multi-day event | **2:09.9** lap (Aug 2025), [watch](https://youtu.be/zpWk4g7oHzM) | Paul. Prepped car with new cooling mods. Finished 2nd on the day. |
 | Red Star, short track | **0:57** lap (2024) | Professional driver in Suzuki's manual homologation car, as relayed by Chelsy. |
 | Mzansi Speedway, Benoni | **1:27** video lap (Jul 2026) | Akeel. Silver Cup open day, one session only. Official racers were a few seconds faster. Tight track limits. |
 | Zwartkops | **1:14** video lap (Jun 2025), [watch](https://youtu.be/om9Fjvc8Q2Y) | Charlie. Not his best lap. The car and his lines had improved a lot on the year before. Track and driver confirmed by the KB maintainer, as the chat only shows the video being shared. Owners also say Zwartkops is the most-used venue, but no other times were posted. |
