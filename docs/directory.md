@@ -9,7 +9,7 @@ tags:
     Businesses mentioned by owners, grouped by category from most to least relevant to ZC33S owners, with aggregated feedback. Use the search bar to find a business.
     Phone numbers are shown only where the business publishes one on WhatsApp Business. Always confirm prices, stock and fitment directly with the vendor.
 
-*150 businesses listed.*
+*147 businesses listed.*
 
 ## Tuners & ECU
 
@@ -221,15 +221,6 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 - **Tuning:** custom map; Ballito, KZN. R4,500 custom map (2022). No owner reports.
 
 **Contact:** WhatsApp Business: +27 84 659 9987
-
-#### Mr Sensors N Spares
-
-*Fuel & ignition · Tuning*
-
-- **Fuel & ignition:** online retailer. Feedback: stocks NF Street Octane Booster; no price reported.
-- **Tuning:** NF Street Octane Booster retailer; .
-
-**Contact:** [mrsensorsnspares.co.za](https://mrsensorsnspares.co.za) · [mrsensorsnspares.co.za/product/nf-street-octane-bo](https://mrsensorsnspares.co.za/product/nf-street-octane-booster/)
 
 #### RaceChip
 
@@ -954,13 +945,6 @@ Premium Automotive Street & Track Focused Upgrades- Accredited Workshop Fitment 
 - **Track:** wheel supplier. Feedback: fitments can stick out too far for some owners.
 - **Wheels & tyres:** (machining): aluminium spigot rings machined from 66.1 mm to 60.1 mm. Feedback: positive, with rings made to fit the owner's wheels.
 
-#### Titan Customs
-
-*Exterior & interior · Wheels & tyres*
-
-- **Exterior & interior:** (Rivergate, Cape Town): custom work and paint. Feedback: suggested for paint (2023).
-- **Wheels & tyres:** No feedback.
-
 #### A-Line
 
 *Wheels & tyres*
@@ -1012,14 +996,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 *Track*
 
 - **Track:** tyre brands. Feedback: Nexen good grip, Pilot Sport 5 almost no wheelspin, Potenza wears fast, Alnac 4G decent grip.
-
-#### UpGarage
-
-*Wheels & tyres*
-
-- **Wheels & tyres:** (Japanese parts marketplace). Listed OEM Swift Sport wheels at about US$90 each, plus freight quoted at US$575 (FedEx) or US$988 (DHL) in 2024. Feedback: expensive once freight and duties are included.
-
-**Contact:** [ec.upgarage.com](https://ec.upgarage.com/)
 
 ## Suzuki dealerships
 
