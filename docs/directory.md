@@ -9,7 +9,7 @@ tags:
     Businesses mentioned by owners, grouped by category from most to least relevant to ZC33S owners, with aggregated feedback. Use the search bar to find a business.
     Phone numbers are shown only where the business publishes one on WhatsApp Business. Always confirm prices, stock and fitment directly with the vendor.
 
-*146 businesses listed.*
+*143 businesses listed.*
 
 ## Tuners & ECU
 
@@ -206,13 +206,6 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 - **Tuning:** hybrid turbo rebuild; fitted through Rommies. Around R10k for the turbo alone (2025). Owners report few failures.
 - **Turbo:** turbo rebuilds and hybrid conversions of owners' own units. Feedback: widely used and well regarded; hybrid quotes about R6.85k (2023–24), rising to about R10k (2025).
 
-#### JP Turbo
-
-*Tuning · Turbo*
-
-- **Tuning:** (brand): imported Japanese turbo, about R13.5k before shipping and duties; about R20–22k landed (2026).
-- **Turbo:** Taiwanese turbo brand; B250X ball-bearing TD03-class unit. Feedback: mixed reliability reports; R22,500 incl. VAT (2026).
-
 #### Kspec Performance
 
 *Exhaust · Tuning*
@@ -236,26 +229,12 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 - **Exhaust:** custom tune offered (2022–2023); work in progress for downpipe maps per one owner.
 - **Tuning:** Owners say custom maps suit SA fuel and altitude; data thin.
 
-#### Tignique
-
-*Exhaust · Tuning*
-
-- **Exhaust:** custom exhaust and downpipe fabricator, Pretoria (West). Feedback: strong workmanship reported; one owner reported a months-long flange wait.
-- **Tuning:** exhaust builder; flanges possible (keeps the OEM flange).
-
 #### Turbo Direct
 
 *Tuning · Turbo*
 
 - **Tuning:** earlier stage 1 tune; one owner reported issues.
 - **Turbo:** turbo seller offering MHI-based upgrades. Feedback: quoted R20,700 incl. VAT (2023).
-
-#### Wulfchip
-
-*Exhaust · Tuning*
-
-- **Exhaust:** exhaust fabricator, Johannesburg. Feedback: negative from one owner; full turbo-back quoted about R12–12.5k (2022).
-- **Tuning:** Owners praise workmanship; no dyno data published.
 
 #### Alientech
 
@@ -328,12 +307,12 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 
 **Contact:** [www.autostyle.co.za](https://www.autostyle.co.za) · [www.autostyle.co.za/product/k-n-air-filter-cleaner](https://www.autostyle.co.za/product/k-n-air-filter-cleaner-kit)
 
-#### Ace Performance
+#### JP Turbo
 
-*Exhaust · Turbo*
+*Tuning · Turbo*
 
-- **Exhaust:** downpipe and exhaust, Umbilo Rd, Durban. Feedback: recommended; about R4k for downpipe and exhaust (2024).
-- **Turbo:** exhaust and intake shop; recommended for a 4k downpipe and exhaust. Feedback: recommended by one owner; no other feedback.
+- **Tuning:** (brand): imported Japanese turbo, about R13.5k before shipping and duties; about R20–22k landed (2026).
+- **Turbo:** Taiwanese turbo brand; B250X ball-bearing TD03-class unit. Feedback: mixed reliability reports; R22,500 incl. VAT (2026).
 
 #### Mr Turbo
 
@@ -440,13 +419,6 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 
 **Contact:** [maxmotorsport.co.za](https://maxmotorsport.co.za/) · [maxmotorsport.co.za](https://maxmotorsport.co.za)
 
-#### Bosch
-
-*Fuel & ignition · Intake*
-
-- **Fuel & ignition:** used for dyno runs; no specific complaints.
-- **Intake:** (filter brand): replacement paper panel filter. Feedback: R150 suggested as a cheaper alternative to the Suzuki part (2025).
-
 #### Dorman
 
 *Intake · Oil*
@@ -539,6 +511,13 @@ Cape Town based company specialized in sourcing and supply of performance parts 
 - **Servicing:** fitting centres. Location: South Africa. Feedback: reported to charge about R450 labour to fit shocks (2025).
 - **Wheels & tyres:** (tyre fitment chain, K90 branch): one replacement tyre was supplied as a different model from the one ordered (about R1,900, 2026). Feedback: negative for this order.
 
+#### Ace Performance
+
+*Exhaust · Turbo*
+
+- **Exhaust:** downpipe and exhaust, Umbilo Rd, Durban. Feedback: recommended; about R4k for downpipe and exhaust (2024).
+- **Turbo:** exhaust and intake shop; recommended for a 4k downpipe and exhaust. Feedback: recommended by one owner; no other feedback.
+
 #### Emond Auto
 
 *Exhaust · Servicing*
@@ -552,6 +531,20 @@ Cape Town based company specialized in sourcing and supply of performance parts 
 
 - **Exhaust:** exhaust and midpipe fabricator, Randburg. Feedback: good work, high pricing (midpipe quote about R8k, 2026).
 - **Track:** exhaust maker. Feedback: owners asking for quality comparisons with Kyalami.
+
+#### Tignique
+
+*Exhaust · Tuning*
+
+- **Exhaust:** custom exhaust and downpipe fabricator, Pretoria (West). Feedback: strong workmanship reported; one owner reported a months-long flange wait.
+- **Tuning:** exhaust builder; flanges possible (keeps the OEM flange).
+
+#### Wulfchip
+
+*Exhaust · Tuning*
+
+- **Exhaust:** exhaust fabricator, Johannesburg. Feedback: negative from one owner; full turbo-back quoted about R12–12.5k (2022).
+- **Tuning:** Owners praise workmanship; no dyno data published.
 
 #### Metal Donut
 
@@ -1045,20 +1038,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 ## Servicing & repairs
 
 ### Independent workshops
-
-#### BBL Batteries
-
-*Electronics · Servicing*
-
-- **Electronics:** (Kempton Park, Gauteng): battery shop. Feedback: sourced a replacement when others could not.
-- **Servicing:** battery retailer. Feedback: a 4-year warranty battery for R1,500 (2024).
-
-#### Dunlop Zone
-
-*Electronics · Servicing*
-
-- **Electronics:** (battery fitment): fitted a battery for about R1,000 (2023). Feedback: no problems reported three years later.
-- **Servicing:** tyre and battery retailer. Feedback: battery reported at about R1,000 (2023).
 
 #### Car Clinic
 
