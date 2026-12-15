@@ -9,7 +9,7 @@ tags:
     Businesses mentioned by owners, grouped by category from most to least relevant to ZC33S owners, with aggregated feedback. Use the search bar to find a business.
     Phone numbers are shown only where the business publishes one on WhatsApp Business. Always confirm prices, stock and fitment directly with the vendor.
 
-*189 businesses listed.*
+*180 businesses listed.*
 
 ## Tuners & ECU
 
@@ -276,12 +276,6 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 *Tuning*
 
 - **Tuning:** (Mexico, remote): ECU Stage 1 to big turbo, TCU, launch control (manual), pops and bangs. Promotion posted 2026; no owner reviews yet.
-
-#### Coolboost
-
-*Tuning*
-
-- **Tuning:** One owner reports it works well.
 
 #### CPI
 
@@ -795,6 +789,13 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 - **Servicing:** tyre and alignment workshop. Feedback: one owner uses it for alignments.
 - **Suspension:** alignment shop recommended for ZC33S chassis-code setup. Feedback: recommended by owners as knowing the ZC33S well; alignment settings are considered accurate.
 
+#### ST Suspension
+
+*Suspension*
+
+- **Suspension:** (brand): lowering springs and coilovers. Feedback: good value; sold as 25 mm but one owner measured about 30 mm; stiff but not harsh.
+- **Suspension:** (ST Suspension brand): height-adjust-only coilovers, fixed damping. Not priced.
+
 #### Supa Quick
 
 *Servicing · Suspension*
@@ -917,18 +918,6 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 
 - **Suspension:** (Pinetown): custom drop springs. Feedback: one owner had a custom drop made (2026); no further feedback.
 
-#### ST Suspension
-
-*Suspension*
-
-- **Suspension:** (brand): lowering springs and coilovers. Feedback: good value; sold as 25 mm but one owner measured about 30 mm; stiff but not harsh.
-
-#### ST X
-
-*Suspension*
-
-- **Suspension:** (ST Suspension brand): height-adjust-only coilovers, fixed damping. Not priced.
-
 #### Tein
 
 *Suspension*
@@ -1001,12 +990,6 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 *Brakes*
 
 - **Brakes:** (pads, via Midas): grabby, OEM-level.
-
-#### Febi Bilstein
-
-*Brakes*
-
-- **Brakes:** , **Hella**, **Bosch** (OE-style pads and discs, via Goldwagen): budget, road use.
 
 #### Formula Friction
 
@@ -1256,28 +1239,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 
 - **Electronics:** wireless CarPlay and Android Auto adapter maker (4.0 and 5.0). Feedback: works, but cheaper overseas.
 
-#### Geewiz
-
-*Electronics*
-
-- **Electronics:** online battery retailer. Sells the 636J battery. Feedback: good stock at times, but stock runs out at short notice.
-
-**Contact:** [www.geewiz.co.za](https://www.geewiz.co.za)
-
-#### iCarsoft
-
-*Electronics*
-
-- **Electronics:** OBD scanner maker (i610 Wi-Fi). Feedback: works, but reported as discontinued.
-
-#### Mavericks Sales
-
-*Electronics*
-
-- **Electronics:** sells ELM327 Bluetooth readers. Feedback: owners unsure whether the chip is genuine; test before relying on it.
-
-**Contact:** [www.mavericksales.co.za](https://www.mavericksales.co.za)
-
 #### Onenav
 
 *Electronics*
@@ -1337,12 +1298,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 *Exterior & interior*
 
 - **Exterior & interior:** detailing products and advice. Feedback: recommended for tree sap removal (2025).
-
-#### Doctor Detailer
-
-*Exterior & interior*
-
-- **Exterior & interior:** (Cape Town): printed PPF and detailing. Feedback: roof PPF done (2026).
 
 #### Evo Customs
 
@@ -1440,18 +1395,6 @@ The AUTHORITY in Automotive Lighting, 4x4 Accessories, Audio, tinting, Vehicle S
 
 - **Track:** tyre brands. Feedback: Nexen good grip, Pilot Sport 5 almost no wheelspin, Potenza wears fast, Alnac 4G decent grip.
 
-#### Tarlton
-
-*Track*
-
-- **Track:** 1/4-mile runs. Feedback: 14.8 s reported around 2024.
-
-#### Vilaca Racing
-
-*Track*
-
-- **Track:** time-attack series. Feedback: owners cite its results on suspension and driver skill.
-
 ## Race tracks & venues
 
 Circuits, drag strips and venues owners mention for track days and drag runs.
@@ -1507,6 +1450,13 @@ Circuits, drag strips and venues owners mention for track days and drag runs.
 - **Videos:** [Charlie at the Dec 2023 event](https://fb.watch/o-JBYZX57i/) · [Charlie, onboard laps from the Oct 2026 shootout round](https://youtu.be/0uLlcHztx4c)
 - **Racing:** hosts Vilaca Racing series rounds (Mar 2024 and Oct 2026 shootout).
 - **Track:** road circuit. Feedback: affordable track days with plenty of run-off.
+
+### Tarlton
+
+*Track*
+
+- **Run reference:** 14.8 s over a quarter mile by Lloyd (c. 2024), or about 16 s with traction control on.
+- **Track:** 1/4-mile runs. Feedback: 14.8 s reported around 2024.
 
 ### The Rock
 
