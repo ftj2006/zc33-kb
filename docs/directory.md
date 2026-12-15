@@ -9,7 +9,7 @@ tags:
     Businesses mentioned by owners, grouped by category from most to least relevant to ZC33S owners, with aggregated feedback. Use the search bar to find a business.
     Phone numbers are shown only where the business publishes one on WhatsApp Business. Always confirm prices, stock and fitment directly with the vendor.
 
-*164 businesses listed.*
+*155 businesses listed.*
 
 ## Tuners & ECU
 
@@ -67,6 +67,20 @@ tags:
 
 **Contact:** [www.blackhawkjapan.com](https://www.blackhawkjapan.com) · [blackhawkjapan.com](https://blackhawkjapan.com)
 
+#### ATM Chip Tuning
+
+*Clutch · Exhaust · Repairs · Tuning · Turbo*
+
+APEX Customs – Specialists in high-end car audio, custom installations, spray painting, ceramic coating, detailing, performance tuning, and metal fabrication. 🚗🔊 With 24 years of experience, we guarantee top-tier craftsmanship.Proudly partnered with R-Tech Service Centre, ATM Chiptuning Garden Route, and Sniper Racing for expert repairs, tuning, and custom fabrication.
+
+- **Clutch:** Checked a drivability fault for one owner in 2026 and found nothing. Feedback: labour on an LSD fit was reported as nearly as much as the LSD itself.
+- **Exhaust:** tuner, Cape Town. Feedback: positive from owners; a stock-car reference dyno (105 kW / 250 Nm, recalled) and a reported 131 kW / 335 Nm run (unverified) were cited.
+- **Repairs:** tuning and dyno work. none given. Feedback: chosen for a boost-fault inspection (2026) after a previous dealer repair needed a second visit.
+- **Tuning:** ECU Stage 1 and mild Stage 2; Killarney Gardens, Cape Town. atm_chiptuning_cpt. Stage 1 R3,500 on special, R5,000–R5,500 normal (2024). Main Cape Town tuner; mixed reviews, some early auto-map issues.
+- **Turbo:** tuner and servicing shop. Location: Cape Town. Feedback: used by at least one owner for servicing and considered for a stage 1 tune.
+
+**Contact:** WhatsApp Business: +27 73 501 6226
+
 #### HKS
 
 *Fuel & ignition · Intake · Suspension · Tuning · Turbo*
@@ -78,19 +92,6 @@ tags:
 - **Turbo:** performance brand; MHI-based turbo kit and Super Sequential BOV. Feedback: BOV sound praised by some; one owner reported a diaphragm failure (2026) and another reported issues when venting to atmosphere (2022); turbo kit includes fitting hardware.
 
 **Contact:** [www.hks-power.co.jp/en/product/plug/m_series/index](https://www.hks-power.co.jp/en/product/plug/m_series/index.html) · [www.hks-power.co.jp/en/product_db/intake/db/21921](https://www.hks-power.co.jp/en/product_db/intake/db/21921) · [www.hks-power.co.jp](https://www.hks-power.co.jp/)
-
-#### ATM Chip Tuning
-
-*Clutch · Exhaust · Repairs · Tuning*
-
-APEX Customs – Specialists in high-end car audio, custom installations, spray painting, ceramic coating, detailing, performance tuning, and metal fabrication. 🚗🔊 With 24 years of experience, we guarantee top-tier craftsmanship.Proudly partnered with R-Tech Service Centre, ATM Chiptuning Garden Route, and Sniper Racing for expert repairs, tuning, and custom fabrication.
-
-- **Clutch:** Checked a drivability fault for one owner in 2026 and found nothing. Feedback: labour on an LSD fit was reported as nearly as much as the LSD itself.
-- **Exhaust:** tuner, Cape Town. Feedback: positive from owners; a stock-car reference dyno (105 kW / 250 Nm, recalled) and a reported 131 kW / 335 Nm run (unverified) were cited.
-- **Repairs:** tuning and dyno work. none given. Feedback: chosen for a boost-fault inspection (2026) after a previous dealer repair needed a second visit.
-- **Tuning:** ECU Stage 1 and mild Stage 2; Killarney Gardens, Cape Town. atm_chiptuning_cpt. Stage 1 R3,500 on special, R5,000–R5,500 normal (2024). Main Cape Town tuner; mixed reviews, some early auto-map issues.
-
-**Contact:** WhatsApp Business: +27 73 501 6226
 
 #### Powerflow
 
@@ -360,12 +361,6 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 - **Turbo:** turbo rebuilds and core replacement. Feedback: one owner reported a core replacement followed by a repeat bearing failure about 1.5 years later; cause unconfirmed.
 
 **Contact:** [www.turbosonline.co.za](https://www.turbosonline.co.za/) · [www.turbosonline.co.za](https://www.turbosonline.co.za)
-
-#### ATM (Cape Town)
-
-*Turbo*
-
-- **Turbo:** tuner and servicing shop. Location: Cape Town. Feedback: used by at least one owner for servicing and considered for a stage 1 tune.
 
 #### Boss TTRS
 
@@ -706,14 +701,6 @@ Cape Town based company specialized in sourcing and supply of performance parts 
 
 **Contact:** [www.powerflexsuspensionbushes.co.uk](https://www.powerflexsuspensionbushes.co.uk)
 
-#### Rica Waalwijk
-
-*Clutch*
-
-- **Clutch:** (Netherlands). Gearbox remapping for the TF-71SC, but the Suzuki protocol is not cracked. Feedback: not available for this car.
-
-**Contact:** [ricawaalwijk.nl/en/products/gearbox-remapping](https://ricawaalwijk.nl/en/products/gearbox-remapping/)
-
 ## Chassis
 
 ### Suspension
@@ -792,12 +779,6 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 
 - **Suspension:** (Point S Meadowdale): rear alignment shimming. Feedback: recommended for shimming rear toe and camber.
 - **Wheels & tyres:** (formerly Point S Meadowdale, alignment and tyre shop): wheel alignment and rear toe/camber shimming. Feedback: positive; used for track-focused alignments.
-
-#### Airlux
-
-*Suspension*
-
-- **Suspension:** (brand/seller): coilovers; no price or owner feedback. One owner noted that they may not be made for the Sport.
 
 #### Aura Performance
 
@@ -881,12 +862,6 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 
 - **Suspension:** (brand, via Amazon Japan and RHD Japan): Flex Z coilover. Feedback: stiff; setup is finicky; owners said it is better than lowering springs.
 
-#### Tyres & More
-
-*Suspension*
-
-- **Suspension:** (Craighall): fitted lowering springs at a weekend (2026). Feedback: owner did not ask many questions about cost; labour not reported.
-
 ### Brakes
 
 #### ATE
@@ -965,12 +940,6 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 *Brakes*
 
 - **Brakes:** negative. One owner reported poor customer service and different prices on each enquiry (2026).
-
-#### Slowys Customs
-
-*Brakes*
-
-- **Brakes:** (Ottery, Cape Town): caliper painting. Feedback: positive on price and workmanship; club-member rates offered (2023).
 
 #### Surebrake
 
@@ -1063,18 +1032,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 *Wheels & tyres*
 
 - **Wheels & tyres:** (wheel brand, displayed at a 2025 expo): S205 17 x 8J ET35 TE37-style wheels, quoted at about R8,999 (2025). Feedback: light (about 8 kg each), but ET35 at 8J likely pokes out.
-
-#### TWT
-
-*Wheels & tyres*
-
-- **Wheels & tyres:** (tyre shop): recommended Velocity 195/55 R16 at about R1,265 each (2026). Feedback: quoted a set of 205/45 16 at about R6k (2025). Mixed.
-
-#### Tyre Mart
-
-*Wheels & tyres*
-
-- **Wheels & tyres:** (tyre retailer): supplier of Davanti tyres and specials on other brands. Feedback: neutral to negative (Davanti rated poorly).
 
 #### UpGarage
 
@@ -1200,12 +1157,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 
 ### Styling, detailing & protection
 
-#### Brooklyn Motorlab
-
-*Exterior & interior*
-
-- **Exterior & interior:** (Koedoespoort, Pretoria): insurance repairs. Feedback: handled a claim; paint is the expensive part (2026).
-
 #### Carbon Sport
 
 *Exterior & interior*
@@ -1254,12 +1205,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 
 - **Exterior & interior:** mud flaps. Feedback: about R1,800 (2025), fitted with 3M VHB.
 
-#### Renew Sandton
-
-*Exterior & interior*
-
-- **Exterior & interior:** body repair. Feedback: a repair left out the honeycomb grille insert; the owner had it reordered (2025).
-
 #### STEK
 
 *Exterior & interior*
@@ -1292,7 +1237,7 @@ The AUTHORITY in Automotive Lighting, 4x4 Accessories, Audio, tinting, Vehicle S
 
 ### Track
 
-#### Nexen, Pilot Sport 5, Potenza, Apollo Alnac 4G
+#### Tyre brands (Nexen, Pilot Sport 5, Potenza, Alnac 4G)
 
 *Track*
 
