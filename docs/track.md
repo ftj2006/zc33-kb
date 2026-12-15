@@ -37,16 +37,16 @@ tags:
 
 | Test | Result | Setup and notes |
 |---|---|---|
-| Kyalami, multi-day event | **2:09** lap (Aug 2025) | Prepped car with new cooling mods. Finished 2nd on the day. |
-| Red Star, short track | **0:57** lap (2024) | Set by a professional driver. Auto or manual not stated. |
-| Mzansi Speedway, Benoni | **1:27** video lap (Jul 2026) | Silver Cup open day, one session only. Official racers were a few seconds faster. Tight track limits. |
-| Track not stated, tuned car | **1:14** video lap (Jun 2025) | Not the owner's best lap. The car and driving lines had improved a lot on the year before. |
-| Standard Sport, fastest lap posted by owners | **1:03.797** (Apr 2025) | Track not stated. Described as "pretty good" for a standard car. |
-| 1/4 mile, Tarlton | **14.8 s** (c. 2024) | Reported as **16 s with traction control on** on the same strip. |
-| 1/4 mile, stock engine | **13.27 s** | Reported second-hand. Upgraded turbo and other mods. |
-| 1/4 mile, KZN customer | **High 12 s** | Stage 1 tune, Forge intake, PS4 tyres. Owner suggested the coastal air may help. |
-| 400 m, Midvaal hot day | **15.3 s** (2023) | Stage 1, no tyre-pressure change, track not prepped, tyres that did not grip well. A street run of 14.6 s was reported but not verified. |
-| 400 m, estimate | **13 s to 14.2 s** | An owner's estimate for a car with all mods, good tyres and good weather. Not measured. |
+| Kyalami, multi-day event | **2:09** lap (Aug 2025) | Charlie. Prepped car with new cooling mods. Finished 2nd on the day. |
+| Red Star, short track | **0:57** lap (2024) | Professional driver in Suzuki's manual homologation car, as relayed by Chelsy. |
+| Mzansi Speedway, Benoni | **1:27** video lap (Jul 2026) | Akeel. Silver Cup open day, one session only. Official racers were a few seconds faster. Tight track limits. |
+| Track not stated, tuned car | **1:14** video lap (Jun 2025) | Video shared by Charlie; driver not named. Norman noted it was not his best lap, and the car and lines had improved a lot on the year before. |
+| Standard Sport, fastest lap posted by owners | **1:03.797** (Apr 2025) | Track and owner not named. Described as "pretty good" for a standard car. |
+| 1/4 mile, Tarlton | **14.8 s** (c. 2024) | Lloyd. Reported as **16 s with traction control on** on the same strip. |
+| 1/4 mile, stock engine | **13.27 s** | Lloyd, second-hand. Upgraded turbo and other mods. |
+| 1/4 mile, KZN customer | **High 12 s** | Reported by a tuner about a customer's car. Stage 1 tune, Forge intake, PS4 tyres. Suggested the coastal air may help. |
+| 400 m, Midvaal hot day | **15.3 s** (2023) | Lloyd. Stage 1, no tyre-pressure change, track not prepped, tyres that did not grip well. A street run of 14.6 s was reported but not verified. |
+| 400 m, estimate | **13 s to 14.2 s** | Lloyd's estimate for a car with all mods, good tyres and good weather. Not measured. |
 
 !!! note "Read these with care"
     Most times are self-reported and mix tuning, tyres, weather and launch technique. The 14.6 s street run and the 13.27 s figure are second-hand and unverified.

@@ -60,26 +60,26 @@ Circuits, drag strips and venues owners mention for track days and drag runs.
 
 *Track*
 
-- **Lap reference:** none posted yet. Owners asked for times twice in Oct 2025 and nobody had one to hand.
-- **Drag:** a stock ZC33S reportedly beat a tuned Abarth on the Killarney strip (2025); another owner ran boosted drag passes at 0.8 bar (2024).
+- **Lap reference:** none posted yet. Norman asked for times twice in Oct 2025; Vincent said Zaheer had posted one but it could not be found.
+- **Drag:** Vincent reports a stock ZC33S beat a tuned Abarth on the Killarney strip (2025); Ridah ran boosted drag passes at 0.8 bar (2024).
 
 ### Kyalami Circuit
 
 *Track*
 
-- **Lap reference:** 2:09 in a prepped car with new cooling mods, 2nd on the day at a multi-day event (Aug 2025).
+- **Lap reference:** 2:09 by Charlie in a prepped car with new cooling mods, 2nd on the day at a multi-day event (Aug 2025).
 
 ### Midvaal drag strip
 
 *Track*
 
-- **Run reference:** 15.3 s over 400 m on a hot day, Stage 1, unprepped track, poor-grip tyres (Nov 2023).
+- **Run reference:** 15.3 s over 400 m by Lloyd on a hot day, Stage 1, unprepped track, poor-grip tyres (Nov 2023).
 
 ### Mzansi Speedway (Benoni)
 
 *Track*
 
-- **Lap reference:** 1:27 video lap in a ZC33S at a Silver Cup open day (Jul 2026), one session only. Official racers were a few seconds faster. Tight track limits.
+- **Lap reference:** 1:27 video lap by Akeel at a Silver Cup open day (Jul 2026), one session only. Official racers were a few seconds faster. Tight track limits.
 - **Location:** next to Formula K.
 
 ### Phakisa Raceway
@@ -92,7 +92,7 @@ Circuits, drag strips and venues owners mention for track days and drag runs.
 
 *Track*
 
-- **Lap reference:** 0:57 on the short track by a professional driver (2024; auto or manual not stated).
+- **Lap reference:** 0:57 on the short track by a professional driver in Suzuki's manual homologation car (reported by Chelsy, 2024).
 - **Track:** road circuit. Feedback: affordable track days with plenty of run-off.
 
 ### The Rock
@@ -145,7 +145,7 @@ Owner meets, shows and organised days mentioned for the ZC33S.
 
 *Track · Events*
 
-- **Lap reference:** a fastest lap of 1:03.797 in a standard Sport was posted for comparison (Apr 2025; track not stated).
+- **Lap reference:** a fastest lap of 1:03.797 in a standard Sport was posted for comparison (Apr 2025; track and owner not named).
 - **Format:** owners post and compare lap times from their own events.
 
 ### The Driver's Club track days
@@ -158,7 +158,7 @@ Owner meets, shows and organised days mentioned for the ZC33S.
 
 *Events*
 
-- **Notes:** round 5 track-day video posted by one owner (Aug 2024).
+- **Notes:** round 5 track-day video posted by Charlie (Aug 2024).
 
 ## A
 
