@@ -9,7 +9,7 @@ tags:
     Businesses mentioned by owners, grouped by category from most to least relevant to ZC33S owners, with aggregated feedback. Use the search bar to find a business.
     Phone numbers are shown only where the business publishes one on WhatsApp Business. Always confirm prices, stock and fitment directly with the vendor.
 
-*147 businesses listed.*
+*146 businesses listed.*
 
 ## Tuners & ECU
 
@@ -733,15 +733,6 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 - **Suspension:** (brand, dealer-exclusive OEM shocks): OEM rear shocks. Feedback: widely reported early leaks around 50–55k km; OEM warranty 1 year / 30k km; monroe.com claims 5-year warranty on aftermarket shocks.
 
 **Contact:** [www.monroe.com/en-za/about-us/longevity/webinar.ht](https://www.monroe.com/en-za/about-us/longevity/webinar.html)
-
-#### Nengun
-
-*Exterior & interior · Suspension*
-
-- **Exterior & interior:** (SWK parts): link Feedback: original WR-style wing about R17k before duties (2026).
-- **Suspension:** Japanese parts site. Link only; no owner feedback.
-
-**Contact:** [www.nengun.com/suzuki-works-kurume/swift-wr-wing](https://www.nengun.com/suzuki-works-kurume/swift-wr-wing) · [www.nengun.com/suzuki/swift-sport-zc33s](https://www.nengun.com/suzuki/swift-sport-zc33s)
 
 #### Point S
 
