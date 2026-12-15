@@ -28,7 +28,7 @@ The owner's manual specifies **5W-30** for the K14C. Suzuki SA reportedly moved 
 !!! success "What the Suzuki documents say"
     - **Owner's manual (Swift, part no. 99011-80SS5-01E, Feb 2022), K14C turbo engine:** **SAE 5W-30**, API SL/SM/SN/SP and ILSAC GF-3 to GF-6, **3.3 L with filter**. The oil chart for the K14C marks 5W-30 as the preferred grade. The same manual lists **0W-20** (3.6 L) for the K14D mild-hybrid engine, which is a different engine.
     - **Warranty bulletin 202208012 (SASA, 29 Aug 2022):** on service-plan cars the dealer must use the oil the service-plan package is loaded with (5W-30 or 0W-20), and SASA will not consider an engine-failure claim if the wrong oil was used at earlier services. The bulletin does not say which grade a given car's plan is loaded with.
-    - Copies of both are on the [Manuals & documents](manuals.md) page.
+    - More key figures from the same sources are on the [Manuals & documents](manuals.md) page.
 
 !!! note "Conflicting documentation"
     A photo of a 2025 Swift Sport manual page was posted. It marks **0W-16 as "preferred"**, with **0W-20 and 5W-30** listed as options on the temperature chart. older manual copies say **5W-30**. Owners disagree about whether the 2025 page reflects a real change for the ZC33S. A written answer from Suzuki SA was requested, but none was reported back.
