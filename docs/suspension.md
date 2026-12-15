@@ -110,6 +110,20 @@ ST lowering springs for the ZC33S. Retailers listed them at R6,358 to R7,018 inc
 
     A warning from one owner: a strut brace links the two shock towers, so in a side impact the force can be carried across the car. Also, a strut brace has to clear the intake. One owner had to remove theirs to fit a HKS intake.
 
+## Reference photos
+
+Photos shared by owners, so you can recognise the parts.
+
+<div class="grid" markdown>
+
+![ST lowering springs in their box (25 mm drop, made by KW)](img/IMG-20251006-WA0050.jpg){ width="240" loading=lazy }
+![Cusco 16 mm rear anti-roll bar, shown loose](img/IMG-20250825-WA0121.jpg){ width="360" loading=lazy }
+![Stock rear shock absorber removed from a car, reported as leaking](img/IMG-20260331-WA0001.jpg){ width="240" loading=lazy }
+
+</div>
+
+**ST springs** (left), the **Cusco rear anti-roll bar** (middle) and a **leaking OEM rear shock** (right), the most-reported weak point on the stock car.
+
 ## Alignment and camber
 
 Owners agree that **any spring or shock change needs a proper alignment**. Shops that know the chassis code and year are recommended. The reported numbers are below.

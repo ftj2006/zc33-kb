@@ -31,3 +31,8 @@
 .hero .hero-text .tag { color: #ff8b94; font-weight: 700; letter-spacing: .08em; font-size: .8rem; text-transform: uppercase; }
 .hero img { width: 100%; height: 100%; object-fit: cover; display: block; margin: 0; }
 @media (max-width: 760px) { .hero { grid-template-columns: 1fr; } .hero img { height: 220px; } }
+
+/* Reference photo galleries */
+.md-typeset .grid > p { display: flex; flex-wrap: wrap; gap: .6rem; align-items: flex-start; margin: 0 0 .4rem; }
+.md-typeset .grid > p a { display: block; }
+.md-typeset .grid > p img { height: 230px; width: auto; max-width: 100%; border-radius: 6px; object-fit: cover; }

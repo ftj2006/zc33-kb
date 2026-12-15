@@ -47,6 +47,29 @@ Prices are as reported by owners, in ZAR incl. VAT unless stated. Quotes from 20
 Turbo ID plate photographed by a member: TD02L11-025×075WDS-F3.4, part 13900-86P01-000. Check your own unit's plate before ordering a rebuild or comparing options.
 ///
 
+## Reference photos
+
+Photos shared by owners, so you can recognise the parts.
+
+<div class="grid" markdown>
+
+![A hybrid turbo (stock housing with bigger internals) on a workshop bench, offered for sale](img/IMG-20251004-WA0019.jpg){ width="300" loading=lazy }
+![A second hybrid turbo with a steel ruler for scale, offered for sale](img/IMG-20251009-WA0012.jpg){ width="300" loading=lazy }
+![Stock turbo wheel inside the manifold, finger for scale](img/IMG-20260422-WA0010.jpg){ width="300" loading=lazy }
+
+</div>
+
+**Hybrid units and the stock turbo.** The first two are hybrid turbos offered for sale in Oct 2025. The third shows how small the stock wheel is, which owners joke about.
+
+<div class="grid" markdown>
+
+![Compressor wheel on an owner's old turbo, shared to show the blade condition](img/IMG-20251219-WA0090.jpg){ width="300" loading=lazy }
+![A failed turbo with its ID plate, shared by an owner after a repair](img/IMG-20260109-WA0056.jpg){ width="300" loading=lazy }
+
+</div>
+
+**Worn or failed units, shared by owners.** Check the blades and shaft play when a turbo is removed. See [Failures and warranty](#failures-and-warranty).
+
 ## What owners report
 
 ### Power and boost

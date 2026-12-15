@@ -62,6 +62,19 @@ Prices are as reported by owners, in ZAR, with the year. Treat them as a guide o
 Stock layout: two centre resonators in the midpipe and a rear muffler. Most drone fixes start from this baseline.
 ///
 
+## Reference photos
+
+Photos shared by owners, so you can recognise the parts.
+
+<div class="grid" markdown>
+
+![Stainless downpipe for the stock exhaust system, shown loose](img/IMG-20260402-WA0052.jpg){ width="300" loading=lazy }
+![The downpipe position: it bolts to the turbo, under the heat shield](img/IMG-20250913-WA0169.jpg){ width="240" loading=lazy }
+![OEM cat-back exhaust with the resonator removed, laid out on paving](img/IMG-20251009-WA0011.jpg){ width="240" loading=lazy }
+![Pair of aftermarket silencers removed from a car after a month](img/IMG-20261030-WA0166.jpg){ width="240" loading=lazy }
+
+</div>
+
 ## Reported power and torque
 
 Most figures are from owner dyno runs on different machines, so compare within a run where possible. One owner's view is that different dynos make absolute numbers subjective.

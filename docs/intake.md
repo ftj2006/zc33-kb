@@ -42,10 +42,7 @@ Prices are as reported by owners, in ZAR unless stated, with the year given. Imp
 | **Short ram / open "hot air"** (CTC or HKS style without box) | Pipe pulls from the front, filter exposed. | Varies. A homemade MST-style unit was for sale at R1,500 (2025). | Loudest, and makes BOV noise less necessary. Power comes in early, top end falls off, and heat soak is worse. Logged temperatures about 40–55 °C. Not recommended for daily use by owners who tested them. |
 | **DIY / 3D-printed** (community designs) | Printed MAF housing (ABS or ASA), silicone joins, 63 mm cone. | Printing a MAF housing ~R343 plus shipping (2022). Silicone hose parts ~R1,850 landed (2025). | Good value if done carefully. Fitting the MAF housing is the hardest part. Results depend on routing: one owner logged the short print at 40–50 °C against about 25–28 °C for the Forge. |
 
-![Forge kit fitted: carbon airbox with blue inlet ring, silicone pipe routed through the engine bay](img/IMG-20260320-WA0017.jpg){ width="360" loading=lazy }
-/// caption
-Forge induction kit fitted: carbon filter box at the left, silicone pipe running across the engine bay towards the battery area.
-///
+See [Reference photos](#reference-photos) below for what each kit looks like.
 
 ### Panel filters
 
@@ -66,6 +63,49 @@ Filter cleaning intervals reported: about every **10,000 km** on road use, and e
 /// caption
 OBD readout from a phone app after a track session: intake air at 37 °C, oil at 109 °C. The intake fitted to this car is not stated.
 ///
+
+## Reference photos
+
+Photos shared by owners, so you can recognise what you are buying. They show standard kits unless a caption says otherwise.
+
+<div class="grid" markdown>
+
+![MST cold-air intake: matte black airbox with the MST logo](img/IMG-20251102-WA0077.jpg){ width="300" loading=lazy }
+![MST kit: pipe, airbox and fitting instructions laid out](img/IMG-20251102-WA0078.jpg){ width="300" loading=lazy }
+![MST airbox opened to show the cone filter inside](img/IMG-20251102-WA0079.jpg){ width="300" loading=lazy }
+
+</div>
+
+**MST cold-air intake** (three views): a closed airbox that draws air in through a pipe, with the filter inside the box. Owners rate it highly on performance and linear response (see the options table).
+
+<div class="grid" markdown>
+
+![CTC black silicone intake hose, resonator delete pipe](img/IMG-20260130-WA0048.jpg){ width="240" loading=lazy }
+![CTC blue silicone hose fitted, with a relocated filter](img/IMG-20251124-WA0108.jpg){ width="360" loading=lazy }
+![CTC red silicone hose fitted on a red ZC33S](img/IMG-20251128-WA0140.jpg){ width="360" loading=lazy }
+
+</div>
+
+**CTC resonator delete hose:** a silicone replacement for the stock intake pipe. It comes in black, blue and red. The middle photo is a modified install with the filter moved, not a standard fit.
+
+<div class="grid" markdown>
+
+![Worms red silicone intake hose beside a Forge breather hose, blow-off valve cap and fittings](img/IMG-20260627-WA0028.jpg){ width="360" loading=lazy }
+![Worms-labelled resonator delete hose fitted next to the stock airbox](img/IMG-20260721-WA0019.jpg){ width="360" loading=lazy }
+![Forge silicone breather hose held in hand](img/IMG-20260310-WA0006.jpg){ width="240" loading=lazy }
+
+</div>
+
+**Worms hose (an AliExpress brand), shown loose and fitted, and a Forge breather hose.** The loose photo also shows a Forge hose and valve parts.
+
+<div class="grid" markdown>
+
+![Pipercross intake pipes in their box](img/IMG-20251201-WA0097.jpg){ width="360" loading=lazy }
+![Stock paper panel filter held in hand, with pleats showing dirt](img/IMG-20250902-WA0055.jpg){ width="240" loading=lazy }
+
+</div>
+
+**Pipercross kit pipes** (left) and the **stock paper panel filter** (right), for comparison with the replacement filters above.
 
 ## What owners report
 
