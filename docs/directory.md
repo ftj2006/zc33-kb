@@ -11,6 +11,41 @@ tags:
 
 *214 businesses listed.*
 
+## Useful tools & sites
+
+Reference tools and apps owners rely on. These are not businesses, so they are listed apart from the vendors below.
+
+### Motordata
+
+*Electronics · Intake*
+
+- **Electronics:** (App Store, developer of MotorData OBD): iOS OBD app with a Suzuki plugin, one-off purchase. Feedback: the only app that worked reliably without paying first.
+- **Intake:** (app): OBD app that works on South African ECUs. Feedback: the only app in one owner's test of about 20 that worked reliably without purchase.
+
+**Link:** [apps.apple.com/za/app/motordata-obd-elm-car-scanne](https://apps.apple.com/za/app/motordata-obd-elm-car-scanner/id1503589009)
+
+### RaceBox
+
+*Track*
+
+- **Track:** GPS lap timer and drag meter (RaceBox Micro). Feedback: sold to members at about R3,000 per unit (2024).
+
+### SZ Viewer
+
+*Electronics*
+
+- **Electronics:** : free OBD software for PC and Android. Feedback: the reference tool for ZA cars; Android version can't log.
+
+**Link:** [malykh.blogspot.com](https://malykh.blogspot.com)
+
+### Will They Fit
+
+*Wheels & tyres*
+
+- **Wheels & tyres:** (Driftworks, online fitment calculator). Not a seller. Feedback: useful for offset and tyre stretch estimates; owners warn it shows whether wheels fit, not how they will look.
+
+**Link:** [www.willtheyfit.com](https://www.willtheyfit.com)
+
 ## A
 
 ### A-Line
@@ -165,7 +200,7 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 
 *Suspension*
 
-- **Suspension:** (brand, ): BR coilovers. Feedback: one owner planned to buy; another said BC sport would be harsh daily. No price reported.
+- **Suspension:** : BR coilovers. Feedback: one owner planned to buy; another said BC sport would be harsh daily. No price reported.
 
 **Contact:** [www.bcec.com.tw/products/new%20products/products-B](https://www.bcec.com.tw/products/new%20products/products-BR.html)
 
@@ -311,7 +346,7 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 
 *Suspension*
 
-- **Suspension:** (distributed by IS Motorsport, ): 30/30 springs. Feedback: best value; R3–4k (2023); stiff but popular; used sets R1.5k–R2.5k.
+- **Suspension:** : 30/30 springs. Feedback: best value; R3–4k (2023); stiff but popular; used sets R1.5k–R2.5k.
 
 **Contact:** [ismotorsport.co.za/collections/suspension/products](https://ismotorsport.co.za/collections/suspension/products/cobra-suspension-suzuki-swift-1-4-sport-30-30mm)
 
@@ -802,7 +837,7 @@ Cape Town based company specialized in sourcing and supply of performance parts 
 *Servicing · Suspension*
 
 - **Servicing:** shock absorber manufacturer. Location: South Africa. Feedback: KYB Excel-G is a reported good-value rear shock.
-- **Suspension:** (brand, ): Excel-G 348084 rear shock. Feedback: cheaper rear replacement; about R1,600 per shock (2024); fits ZC32 and ZC82 rears.
+- **Suspension:** : Excel-G 348084 rear shock. Feedback: cheaper rear replacement; about R1,600 per shock (2024); fits ZC32 and ZC82 rears.
 
 **Contact:** [www.kyb.co.za/model/swift-1-6-sport-fz](https://www.kyb.co.za/model/swift-1-6-sport-fz/)
 
@@ -1492,7 +1527,7 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 
 - **Clutch:** (manufacturer, Japan). Rear dogbone engine mount. Feedback: softer than Cusco and better than stock.
 - **Exterior & interior:** supplier of seats and ISC coilovers. Feedback: TUV-approved seats reported (2023); ISC via Ultra Racing recommended direct (2026).
-- **Suspension:** distributor for ISC coilovers and Hardrace bars. (ISC page: ). Feedback: distributor very helpful. ISC prices R19.8k basic, R22k with camber and pillowball (2024), about R20k (2025). 12-month warranty; 50% deposit; 4–5 week lead.
+- **Suspension:** distributor for ISC coilovers and Hardrace bars.. Feedback: distributor very helpful. ISC prices R19.8k basic, R22k with camber and pillowball (2024), about R20k (2025). 12-month warranty; 50% deposit; 4–5 week lead.
 - **Suspension:** Japanese suspension brand. Feedback: 2026 list prices: rear ARB R8,079, front ARB R10,160, gearbox mount R6,256, underbody braces R3.4k–R7.8k incl. VAT; prices expected to rise at next import.
 
 **Contact:** [www.ultraracingsa.com](https://www.ultraracingsa.com/) · [www.ultraracingsa.com/ISC-Coilover-Suspension.php](https://www.ultraracingsa.com/ISC-Coilover-Suspension.php) · [www.hardrace.com/Product_detail.asp?id=1667&Car_Ma](https://www.hardrace.com/Product_detail.asp?id=1667&Car_Make=20&Car_model=59&Car_Type=115&MainType=) · WhatsApp Business: +27 81 510 3521
@@ -1513,7 +1548,7 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 
 *Wheels & tyres*
 
-- **Wheels & tyres:** (Japanese parts marketplace): . Listed OEM Swift Sport wheels at about US$90 each, plus freight quoted at US$575 (FedEx) or US$988 (DHL) in 2024. Feedback: expensive once freight and duties are included.
+- **Wheels & tyres:** (Japanese parts marketplace). Listed OEM Swift Sport wheels at about US$90 each, plus freight quoted at US$575 (FedEx) or US$988 (DHL) in 2024. Feedback: expensive once freight and duties are included.
 
 **Contact:** [ec.upgarage.com](https://ec.upgarage.com/)
 
