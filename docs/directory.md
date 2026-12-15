@@ -9,7 +9,7 @@ tags:
     Businesses mentioned by owners, grouped by category from most to least relevant to ZC33S owners, with aggregated feedback. Use the search bar to find a business.
     Phone numbers are shown only where the business publishes one on WhatsApp Business. Always confirm prices, stock and fitment directly with the vendor.
 
-*203 businesses listed.*
+*197 businesses listed.*
 
 ## Tuners & ECU
 
@@ -315,12 +315,6 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 
 **Contact:** [nfadditives.co.za/product/nf-ultra-unleaded-race-f](https://nfadditives.co.za/product/nf-ultra-unleaded-race-fuel/)
 
-#### Reidy Remaps
-
-*Tuning*
-
-- **Tuning:** No feedback beyond that.
-
 #### Thanas Tuning
 
 *Tuning*
@@ -332,16 +326,6 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 *Tuning*
 
 - **Tuning:** (piggyback): plug-in piggyback; mostly negative. Sold through Dynotech.
-
-#### Bucks Auto
-
-*Tuning*
-
-
-#### Hyper Power
-
-*Tuning*
-
 
 ## Engine & power
 
@@ -1060,25 +1044,11 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 
 - **Brakes:** (Ottery, Cape Town): caliper painting. Feedback: positive on price and workmanship; club-member rates offered (2023).
 
-#### Startmycar
-
-*Brakes*
-
-- **Brakes:** online retailer listing ATE1285 pads.
-
-**Contact:** [www.startmycar.co.za/products/brake-pad-ate1285-at](https://www.startmycar.co.za/products/brake-pad-ate1285-ate)
-
 #### Surebrake
 
 *Brakes*
 
 - **Brakes:** (discs): one owner rated highly, another reported early warping.
-
-#### Titan
-
-*Brakes*
-
-- **Brakes:** caliper painting quote suggested (2023). Feedback: none.
 
 #### Trackrecon
 
@@ -1160,12 +1130,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 
 - **Wheels & tyres:** (wheel refurbishment): one owner had a buckled wheel refurbished (2022). Feedback: top-quality work when done properly, but a slow and difficult experience for that owner.
 
-#### Rims For Africa
-
-*Wheels & tyres*
-
-- **Wheels & tyres:** (rim seller): one mention of a rim purchase.
-
 #### Royal Vulcanising
 
 *Wheels & tyres*
@@ -1206,9 +1170,9 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 
 **Contact:** [wheelsolutions.co.za](https://wheelsolutions.co.za)
 
-## Servicing & repairs
+## Suzuki dealerships
 
-### Suzuki dealerships
+### Dealer servicing
 
 #### Suzuki dealerships
 
@@ -1259,6 +1223,8 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 *Turbo*
 
 - **Turbo:** manufacturer distributor; service plan and warranty. Feedback: negative on warranty handling for turbo failures; disputed oil bulletin (2025).
+
+## Servicing & repairs
 
 ### Independent workshops
 
