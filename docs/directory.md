@@ -105,6 +105,7 @@ Circuits, drag strips and venues owners mention for track days and drag runs.
 
 *Track*
 
+- **Lap reference:** 1:14 video lap by Charlie (Jun 2025). He was not at his best lap, and the car and his lines had improved a lot on the year before. Track and driver confirmed by the KB maintainer; the chat only shows the video being shared. No other Zwartkops times were posted.
 - **Track:** Location: Gauteng.
 
 ## Events & shows

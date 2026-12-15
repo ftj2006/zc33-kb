@@ -40,7 +40,7 @@ tags:
 | Kyalami, multi-day event | **2:09** lap (Aug 2025) | Charlie. Prepped car with new cooling mods. Finished 2nd on the day. |
 | Red Star, short track | **0:57** lap (2024) | Professional driver in Suzuki's manual homologation car, as relayed by Chelsy. |
 | Mzansi Speedway, Benoni | **1:27** video lap (Jul 2026) | Akeel. Silver Cup open day, one session only. Official racers were a few seconds faster. Tight track limits. |
-| Track not stated, tuned car | **1:14** video lap (Jun 2025) | Video shared by Charlie; driver not named. Norman noted it was not his best lap, and the car and lines had improved a lot on the year before. |
+| Zwartkops | **1:14** video lap (Jun 2025) | Charlie. Not his best lap. The car and his lines had improved a lot on the year before. Track and driver confirmed by the KB maintainer, as the chat only shows the video being shared. Owners also say Zwartkops is the most-used venue, but no other times were posted. |
 | Standard Sport, fastest lap posted by owners | **1:03.797** (Apr 2025) | Track and owner not named. Described as "pretty good" for a standard car. |
 | 1/4 mile, Tarlton | **14.8 s** (c. 2024) | Lloyd. Reported as **16 s with traction control on** on the same strip. |
 | 1/4 mile, stock engine | **13.27 s** | Lloyd, second-hand. Upgraded turbo and other mods. |
