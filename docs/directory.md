@@ -9,7 +9,7 @@ tags:
     Businesses mentioned by owners, grouped by category from most to least relevant to ZC33S owners, with aggregated feedback. Use the search bar to find a business.
     Phone numbers are shown only where the business publishes one on WhatsApp Business. Always confirm prices, stock and fitment directly with the vendor.
 
-*197 businesses listed.*
+*189 businesses listed.*
 
 ## Tuners & ECU
 
@@ -414,12 +414,6 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 - **Turbo:** OEM+ turbo maker; base for many rebrands. Feedback: seen as the most reliable bolt-on upgrade; about R21k–R25k quoted (2023–25).
 
 **Contact:** [www.mitsubishi-turbo.com](https://www.mitsubishi-turbo.com)
-
-#### Stallion Turbo
-
-*Turbo*
-
-- **Turbo:** turbo brand; considered as an alternative. Feedback: none reported.
 
 #### Turbo Dynamics
 
@@ -1130,12 +1124,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 
 - **Wheels & tyres:** (wheel refurbishment): one owner had a buckled wheel refurbished (2022). Feedback: top-quality work when done properly, but a slow and difficult experience for that owner.
 
-#### Royal Vulcanising
-
-*Wheels & tyres*
-
-- **Wheels & tyres:** and **Jack's** (tyre shops): suggested for tyre options.
-
 #### SSW
 
 *Wheels & tyres*
@@ -1161,14 +1149,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 - **Wheels & tyres:** (Japanese parts marketplace). Listed OEM Swift Sport wheels at about US$90 each, plus freight quoted at US$575 (FedEx) or US$988 (DHL) in 2024. Feedback: expensive once freight and duties are included.
 
 **Contact:** [ec.upgarage.com](https://ec.upgarage.com/)
-
-#### Wheel Solutions
-
-*Wheels & tyres*
-
-- **Wheels & tyres:** (online wheel retailer): Lists an A-Line Spree 17 x 7.5J ET45 product.
-
-**Contact:** [wheelsolutions.co.za](https://wheelsolutions.co.za)
 
 ## Suzuki dealerships
 
@@ -1270,18 +1250,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 
 **Contact:** [www.takealot.com](https://www.takealot.com)
 
-#### Atlas Batteries
-
-*Electronics*
-
-- **Electronics:** (Durban area): battery retailer. Feedback: excellent service, per one owner.
-
-#### Battery and Accessories
-
-*Electronics*
-
-- **Electronics:** (Pinetown, KwaZulu-Natal): battery shop. Feedback: no-name battery, decent value.
-
 #### Carlinkit
 
 *Electronics*
@@ -1309,12 +1277,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 - **Electronics:** sells ELM327 Bluetooth readers. Feedback: owners unsure whether the chip is genuine; test before relying on it.
 
 **Contact:** [www.mavericksales.co.za](https://www.mavericksales.co.za)
-
-#### Naskar
-
-*Electronics*
-
-- **Electronics:** workshop. Battery swap quoted at about R1,050 (2026).
 
 #### Onenav
 
@@ -1369,14 +1331,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 *Exterior & interior*
 
 - **Exterior & interior:** (AliExpress): carbon wings and spoilers. Location China. Feedback: one wing arrived cracked.
-
-#### Colorndrive
-
-*Exterior & interior*
-
-- **Exterior & interior:** touch-up paint by code. Feedback: useful for small chips.
-
-**Contact:** [colorndrive.com/za/touch-up-paint/suzuki-swift-spo](https://colorndrive.com/za/touch-up-paint/suzuki-swift-sport)
 
 #### Detailers Emporium
 
@@ -1479,12 +1433,6 @@ The AUTHORITY in Automotive Lighting, 4x4 Accessories, Audio, tinting, Vehicle S
 ## Track
 
 ### Track
-
-#### Car Guard Pro
-
-*Track*
-
-- **Track:** tint and laminex service in Kyalami. Feedback: recommended by a member.
 
 #### Nexen, Pilot Sport 5, Potenza, Apollo Alnac 4G
 
