@@ -68,6 +68,15 @@ OBD readout from a phone app after a track session: intake air at 37 °C, oil at
 
 Photos shared by owners, so you can recognise what you are buying. They show standard kits unless a caption says otherwise.
 
+**Forge induction kit (the most common choice).** The first photo shows a standard kit laid out loose, with the carbon-wrapped filter housing, silicone elbows and hose clamps. The second shows an installed kit.
+
+<div class="grid" markdown>
+
+![Forge induction kit laid out: black silicone elbows, aluminium pipes and the carbon filter housing](img/IMG-20250703-WA0073.jpg){ width="240" loading=lazy }
+![Forge kit installed: black intake pipe into the carbon filter housing at the front of the engine bay](img/IMG-20261127-WA0013.jpg){ width="360" loading=lazy }
+
+</div>
+
 <div class="grid" markdown>
 
 ![MST cold-air intake: matte black airbox with the MST logo](img/IMG-20251102-WA0077.jpg){ width="300" loading=lazy }

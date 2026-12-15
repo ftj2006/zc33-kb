@@ -47,6 +47,42 @@ Prices are as reported by owners, in ZAR incl. VAT unless stated. Quotes from 20
 Turbo ID plate photographed by a member: TD02L11-025×075WDS-F3.4, part 13900-86P01-000. Check your own unit's plate before ordering a rebuild or comparing options.
 ///
 
+## Technical specifications
+
+Only figures that appear in the chat or in manufacturer data shared there are listed. "Not stated" means nobody posted it.
+
+| Unit | Compressor wheel (inducer / exducer) | Turbine wheel (inducer / exducer) | Turbine housing | Bearing | Rated or claimed output |
+|---|---|---|---|---|---|
+| **Stock (OEM)**, plate TD02L11-025×075WDS-F3.4 | Not stated | Exducer about 29 mm (derived, see note) | 3.4 cm² per the "F3.4" plate code | Journal | 103 kW (factory) |
+| **Hybrid (Fastec)** | Not stated. Owners say the compressor is similar in size to the Mamba. | Exducer about 31.6 mm (stock plus 2.6 mm, derived) | Stock housing. Owners say it cannot go bigger on the wheel because the housing is small. | Not stated | About 142 kW on a Rommies map. Celtic quoted 160 kW at the crank (150 kW "more realistic" locally). |
+| **MHI upgrade TD025LL1b-03×09HE1T-3.4** (part 49S73-A0000; HKS, Blitz and GReddy versions are rebrands) | **34.6 mm / 44 mm**, cast HE1T wheel | **37 mm / 34 mm**, material 713C | 3.4 cm² area, 22 mm wastegate port, D5S material | Journal | 200 hp / 149 kW peak (manufacturer sheet) |
+| **Mamba (Mambatek) TD03 10T / 12T** | Not stated. Between the hybrid and JP in size, with a compressor wheel close to the hybrid's. The 12T has a bigger inlet wheel only. | Not stated | Not stated | Not stated | Maker claims 210 hp (10T), 265 hp (12T). One owner puts it at about 230 hp. |
+| **JP Turbo B250X** (TD03-class) | Not stated | Not stated | Not stated | **Ball bearing** | About 230 hp according to one owner. One dyno: 165 kW at 1.55 bar. |
+| **Garrett GBC20-300** | Not stated | Not stated | An owner reports a 0.49 A/R turbine housing on a similar Garrett build | Not stated | Garrett rates 170–300 hp. One owner estimates about 260 hp before the injectors cap out. |
+
+!!! note "How the stock and hybrid exducer sizes were derived"
+    Owners said the hybrid's turbine exducer grows by about 2.6 mm over stock, against 5 mm for the MHI upgrade. With the MHI's 34 mm exducer from the manufacturer sheet, that implies a stock exducer of about 29 mm and a hybrid of about 31.6 mm. This is simple arithmetic from chat figures, not a measured value, so treat it as approximate.
+
+**What the manufacturer's charts show (MHI upgrade vs stock):** the sheet overlays the stock Swift turbine on the upgrade's maps. Reading the curves off the chart, the stock compressor peaks at roughly 3.2 pressure ratio and runs out of flow around 0.10 m³/s, while the upgrade's efficiency island extends to roughly 3.6 and about 0.12 m³/s. On the turbine side the upgrade flows noticeably better across the whole expansion range (peak flow parameter about 0.87 against about 0.78 for stock). These are approximate readings of a printed chart, shown to give the direction and rough size of the gap rather than exact numbers.
+
+!!! info "Why the turbine exducer matters"
+    A tuner in the group described the turbine exducer as "the main restriction in making more than 130 kW on the stock turbo". Owners add that a larger exducer costs some low-rpm response. Journal-bearing units (stock, MHI) are described as more robust and serviceable than ball-bearing ones, which suits the reliability reports on JP units. All the Japanese upgrade turbos use the same TD02-sized frame; only the inducer and exducer sizes change.
+
+## Performance rating
+
+A rating of how much each option can add, **relative to a stock turbo on a Stage 2 map (about 132 kW)**. Five stars is the highest potential found in the chat. Where only a maker's claim or a single owner's figure exists, the confidence column says so. Nothing here is a lab measurement.
+
+| Option | Improvement | Evidence in the chat | Confidence |
+|---|---|---|---|
+| **Stock turbo, Stage 1 / Stage 2** | Baseline (stage 1 about 126 kW, stage 2 about 132 kW) | Rommies and owner dynos. Power tapers off above about 5,000–5,500 rpm. | High |
+| **Hybrid (Fastec)** | ★★ (about +10 kW, to about 142 kW) | Rommies quoted 142 kW. Owners report it holds boost higher in the rev range and keeps climbing above 4,000 rpm, but "doesn't add massive power" over stock Stage 2. Cheapest step. | Medium. Several owners, but few posted dynos. |
+| **MHI upgrade (HKS, Blitz, GReddy)** | ★★★ (about 149 kW claimed) | Manufacturer peak of 149 kW. One owner ranked it above the hybrid and below Mamba and Garrett. No owner dyno was posted. | Medium-low. Maker claim only. |
+| **JP Turbo B250X** | ★★★★ (about 165 kW measured) | One owner dyno on a full Stage 3 car. One owner also quoted about 230 hp. Reliability reports are mixed. | Low. One dyno. |
+| **Mamba TD03 10T / 12T** | ★★★★ (about 230 hp quoted; maker claims 210–265 hp) | No local dyno posted. Owners rate it above JP for reliability and sizing, and one owner described its sizing as sitting between the hybrid and JP. | Low. No local dyno. |
+| **Garrett GBC20-300** | ★★★★★ (about 260 hp estimated; 100–200 km/h in about 5.8 s reported) | One owner's estimate and one reported time. Requires a custom intake, boost pipes and an adaptor plate, and the injectors become the limit. | Low. No dyno posted. |
+
+Owners also note that **a bigger turbine side matters more than a bigger compressor**, that every turbo above the hybrid needs a **custom dyno tune**, and that the **clutch** is the weak link above about 300 Nm (see [Clutch](clutch.md)).
+
 ## Reference photos
 
 Photos shared by owners, so you can recognise the parts.

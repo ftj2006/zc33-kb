@@ -104,6 +104,27 @@ Vari front 320 mm big brake kit quote (2025): R26,950 ex VAT, or R30,992.50 incl
 | **Braided lines** | Six lines listed at **R4,500 incl VAT** (2025). | | Owners say the difference in normal driving is small. It becomes more noticeable as old rubber lines age. |
 | **Caliper pin grease** | ATE Plastilube or Brembo "be quiet" grease. | | Owners reported that un-greased pins can contribute to uneven pad wear. |
 
+## Reference photos
+
+Photos shared by owners, so you can recognise the parts.
+
+<div class="grid" markdown>
+
+![Slotted, heat-treated disc offered with EBC Ultimax pads](img/IMG-20250811-WA0004.jpg){ width="300" loading=lazy }
+![Stock front disc and hub with the caliper removed](img/IMG-20250915-WA0105.jpg){ width="360" loading=lazy }
+![Front caliper with yellow pads on a drilled disc (discs from a CTC shipment)](img/IMG-20260314-WA0016.jpg){ width="300" loading=lazy }
+
+</div>
+
+<div class="grid" markdown>
+
+![Worn front pad removed from a car](img/IMG-20251015-WA0117.jpg){ width="240" loading=lazy }
+![Cooked pad after a squealing front brake, replaced with new discs and pads](img/IMG-20260903-WA0056.jpg){ width="240" loading=lazy }
+
+</div>
+
+**Left to right, top row:** a slotted disc, stock disc and hub, and drilled discs with yellow-compound pads. **Bottom row:** a worn pad and a heat-damaged ("cooked") pad, which is what squeal and shudder look like when pads are run too far.
+
 ## What owners report
 
 - **Measured specs:** stock front disc **24.0 mm** new, **22.0 mm** wear limit. Front disc runout limit **0.10 mm** (owner-quoted service data, 2024). New pads are about **9–10 mm** thick. Owners replace at about **3 mm**, or sooner if the wear is uneven.
