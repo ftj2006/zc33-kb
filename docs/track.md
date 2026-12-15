@@ -21,7 +21,7 @@ tags:
 |---|---|---|
 | **Zwartkops** (main and kart circuit) | Road circuit | Popular for group events. A 2026 organiser poll had 8 votes for the kart circuit and 6 for the main circuit, with the second half of March the most-picked date. |
 | **Red Star** (short and long track) | Road circuit | Affordable track days with a lot of run-off. Owners prefer the short track for fun. |
-| **Killarney** | Road circuit | Used for timed sessions. Lap times are posted in owner groups. |
+| **Killarney** | Road circuit and drag strip | Used for timed sessions. No lap times have been posted yet: owners asked for references twice in Oct 2025 without an answer. |
 | **Kyalami** (circuit) | Road circuit | A 2025 multi-day event where one car finished 2nd on the day with a **2:09** lap. Not to be confused with Kyalami Exhausts. |
 | **The Rock** | Robot-to-robot drag | Short (around 200 m) and informal. Grip and wheelspin vary with the road surface. |
 | **Midvaal** and **Tarlton** | Drag / hot-day events | 400 m hot-day runs at Midvaal. Tarlton used for 1/4-mile runs. |
@@ -37,8 +37,11 @@ tags:
 
 | Test | Result | Setup and notes |
 |---|---|---|
-| Kyalami, multi-day event | **2:09** lap (2025) | Car with new cooling mods. Finished 2nd on the day. |
-| Standard Sport, fastest lap posted by owners | **1:03.797** | Track not stated. Described as "pretty good" for a standard car. |
+| Kyalami, multi-day event | **2:09** lap (Aug 2025) | Prepped car with new cooling mods. Finished 2nd on the day. |
+| Red Star, short track | **0:57** lap (2024) | Set by a professional driver. Auto or manual not stated. |
+| Mzansi Speedway, Benoni | **1:27** video lap (Jul 2026) | Silver Cup open day, one session only. Official racers were a few seconds faster. Tight track limits. |
+| Track not stated, tuned car | **1:14** video lap (Jun 2025) | Not the owner's best lap. The car and driving lines had improved a lot on the year before. |
+| Standard Sport, fastest lap posted by owners | **1:03.797** (Apr 2025) | Track not stated. Described as "pretty good" for a standard car. |
 | 1/4 mile, Tarlton | **14.8 s** (c. 2024) | Reported as **16 s with traction control on** on the same strip. |
 | 1/4 mile, stock engine | **13.27 s** | Reported second-hand. Upgraded turbo and other mods. |
 | 1/4 mile, KZN customer | **High 12 s** | Stage 1 tune, Forge intake, PS4 tyres. Owner suggested the coastal air may help. |

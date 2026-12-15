@@ -50,23 +50,37 @@ Reference tools and apps owners rely on. These are not businesses, so they are l
 
 Circuits, drag strips and venues owners mention for track days and drag runs.
 
+### Formula K (Benoni)
+
+*Track*
+
+- **Track:** circuit used for club track days, including a Sept 2025 track day. One owner added extra rear toe-out for Formula K, as for Zwartkops and Red Star.
+
 ### Killarney International Raceway
 
 *Track*
 
-- **Track:** road circuit used for timed sessions. Feedback: lap times posted online.
+- **Lap reference:** none posted yet. Owners asked for times twice in Oct 2025 and nobody had one to hand.
+- **Drag:** a stock ZC33S reportedly beat a tuned Abarth on the Killarney strip (2025); another owner ran boosted drag passes at 0.8 bar (2024).
 
 ### Kyalami Circuit
 
 *Track*
 
-- **Track:** road circuit and multi-day events (not the same as Kyalami Exhausts). Feedback: 2:09 lap reported at a 2025 event.
+- **Lap reference:** 2:09 in a prepped car with new cooling mods, 2nd on the day at a multi-day event (Aug 2025).
 
 ### Midvaal drag strip
 
 *Track*
 
-- **Track:** 400 m hot-day runs. Feedback: 15.3 s Stage 1 run reported in 2023.
+- **Run reference:** 15.3 s over 400 m on a hot day, Stage 1, unprepped track, poor-grip tyres (Nov 2023).
+
+### Mzansi Speedway (Benoni)
+
+*Track*
+
+- **Lap reference:** 1:27 video lap in a ZC33S at a Silver Cup open day (Jul 2026), one session only. Official racers were a few seconds faster. Tight track limits.
+- **Location:** next to Formula K.
 
 ### Phakisa Raceway
 
@@ -78,6 +92,7 @@ Circuits, drag strips and venues owners mention for track days and drag runs.
 
 *Track*
 
+- **Lap reference:** 0:57 on the short track by a professional driver (2024; auto or manual not stated).
 - **Track:** road circuit. Feedback: affordable track days with plenty of run-off.
 
 ### The Rock
@@ -91,6 +106,59 @@ Circuits, drag strips and venues owners mention for track days and drag runs.
 *Track*
 
 - **Track:** Location: Gauteng.
+
+## Events & shows
+
+Owner meets, shows and organised days mentioned for the ZC33S.
+
+### Festival of Motoring (Kyalami)
+
+*Events*
+
+- **Notes:** annual motoring show at Kyalami. Owners attend, and stock Swift Sports race there (Aug 2025 meet-up).
+
+### Idle Expo
+
+*Events*
+
+- **Notes:** aftermarket expo where SSW displayed 17x8 ET35 wheels at about R8,999 (Aug 2025).
+
+### Killarney Motor Show
+
+*Events*
+
+- **Notes:** local show attended by owners in Oct 2025.
+
+### Silver Cup series (open day)
+
+*Events*
+
+- **Notes:** July 2026 open-to-the-public day at Mzansi Speedway, Benoni. One owner got a single session.
+
+### Simola Hillclimb
+
+*Events*
+
+- **Notes:** Suzuki enters ZC33S cars in the hillclimb (2022 to 2024). Owners follow it and some suggest entering.
+
+### Swiftfest
+
+*Track · Events*
+
+- **Lap reference:** a fastest lap of 1:03.797 in a standard Sport was posted for comparison (Apr 2025; track not stated).
+- **Format:** owners post and compare lap times from their own events.
+
+### The Driver's Club track days
+
+*Events · Track*
+
+- **Notes:** group track days. A Zwartkops organiser poll in 2026, and a short-notice Formula K day in Sept 2025.
+
+### Vilaca Racing track days
+
+*Events*
+
+- **Notes:** round 5 track-day video posted by one owner (Aug 2024).
 
 ## A
 
