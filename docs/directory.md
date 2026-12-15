@@ -9,7 +9,7 @@ tags:
     Businesses mentioned by owners, grouped by category from most to least relevant to ZC33S owners, with aggregated feedback. Use the search bar to find a business.
     Phone numbers are shown only where the business publishes one on WhatsApp Business. Always confirm prices, stock and fitment directly with the vendor.
 
-*137 businesses listed.*
+*135 businesses listed.*
 
 ## Tuners & ECU
 
@@ -989,15 +989,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 
 ### Independent workshops
 
-#### Hi-Q
-
-*Electronics · Exhaust · Servicing · Wheels & tyres*
-
-- **Electronics:** service centre. Sold a Varta battery. Feedback: good service near work for one owner.
-- **Exhaust:** centre box/midbox removal, Randburg. Feedback: positive; R650 (2025).
-- **Servicing:** fitting centres. Location: South Africa. Feedback: reported to charge about R450 labour to fit shocks (2025).
-- **Wheels & tyres:** (tyre fitment chain, K90 branch): one replacement tyre was supplied as a different model from the one ordered (about R1,900, 2026). Feedback: negative for this order.
-
 #### Car Clinic
 
 *Servicing*
@@ -1093,16 +1084,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 *Exterior & interior*
 
 - **Exterior & interior:** (brand): LED fog replacements. Feedback: recommended as plug-and-play; stock is intermittent.
-
-#### Violet Auto
-
-*Exterior & interior*
-
-The AUTHORITY in Automotive Lighting, 4x4 Accessories, Audio, tinting, Vehicle Servicing + Repairs
-
-- **Exterior & interior:** fitted a brake-light cap (2025). Feedback: installed by one owner.
-
-**Contact:** WhatsApp Business: +27 11 475 8332
 
 #### XPEL
 
