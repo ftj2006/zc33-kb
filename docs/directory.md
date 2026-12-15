@@ -15,32 +15,6 @@ tags:
 
 ### Tuners & remaps
 
-#### CTC
-
-*Brakes · Clutch · Exhaust · Exterior & interior · Fuel & ignition · Intake · Servicing · Suspension · Tuning · Turbo*
-
-- **Brakes:** (UK): performance parts maker. Sells T5 drilled and slotted discs and an Apollo 4-piston 330 mm big brake kit for ZC33S.
-- **Clutch:** . Sells the CTC paddle clutch, a helical LSD and drivetrain parts. Feedback: several owners fitted the paddle clutch and LSD. Paddle clutch is "drivable" but most owners say not for daily use. Price not reported.
-- **Exhaust:** downpipe and exhaust designer and supplier (57 mm / 63 mm downpipes, replica layout). Feedback: design most cited for low drone; downpipe listed on site.
-- **Exterior & interior:** (UK): bonnet protector and body parts. Feedback: UK bonnet protector sourced by one owner (2022).
-- **Fuel & ignition:** UK performance parts supplier. Feedback: quoted DHL shipping to South Africa; one owner reports they offer different plugs for higher-boost tunes (not verified).
-- **Intake:** (UK): intake kits (carbon and non-carbon), silicone hoses, Pipercross panel filter, dump valve and resonator-delete pipes. Feedback: good value base for custom builds; carbon kit around R15.7k incl. VAT (2026); shop moved in 2025.
-
-**Contact:** [ctc-performance.co.uk](https://ctc-performance.co.uk) · [ctc-performance.co.uk](https://ctc-performance.co.uk/) · [ctc-performance.co.uk/products/ctc-performance-int](https://ctc-performance.co.uk/products/ctc-performance-intake-kit-suzuki-swift-sport-zc33s-2018)
-
-#### RHD Japan
-
-*Brakes · Clutch · Exhaust · Exterior & interior · Fuel & ignition · Servicing · Suspension · Track · Tuning · Turbo*
-
-- **Brakes:** online retailer for Japanese parts. Sells Endless MX72 Plus and ME20 pads, the Endless S4F kit, Dixcel rotors and Tryforce rotors.
-- **Clutch:** (Japan, import). Sells Trust GReddy GTS1CD clutch, Cusco and Hardrace mounts, and other clutch and LSD listings. Feedback: shipping seen as reasonable; customs duty extra. Owners say LSD imports are cheaper than local, but landed cost is still high.
-- **Exhaust:** Japanese parts importer. Feedback: about 40% on top of item price (2022); importers add duty and VAT (20% + 15%, 2026).
-- **Exterior & interior:** Japanese importer for rear spoilers.
-- **Fuel & ignition:** importer and retailer, Japan. Feedback: HKS plugs about R400 each (2024); widely used for imports.
-- **Servicing:** importer of Japanese parts (plugs, Cusco kits, R's Racing ducts). Location: Japan, ships to SA. Feedback: HKS plugs about R400 vs NGK about R700 (2024).
-
-**Contact:** [www.rhdjapan.com](https://www.rhdjapan.com) · [www.rhdjapan.com](https://www.rhdjapan.com/)
-
 #### Celtic
 
 *Exhaust · Fuel & ignition · Intake · Servicing · Track · Tuning · Turbo*
@@ -53,19 +27,6 @@ tags:
 - **Tuning:** ECU remaps, hybrid-turbo tunes, Stage 3 custom builds, launch control (manual) claimed; SA branch in Meyerton, also UK-based. Strong overseas record on the 33; local owners describe strong power, dyno data limited.
 
 **Contact:** [www.celtictuning.co.za](https://www.celtictuning.co.za) · [www.celtictuning.co.za](https://www.celtictuning.co.za/)
-
-#### Blackhawk Japan
-
-*Brakes · Exterior & interior · Fuel & ignition · Servicing · Tuning · Turbo*
-
-- **Brakes:** online retailer for Japanese parts. Lists Endless ER805BS3 rotors. Feedback: none specific.
-- **Exterior & interior:** Japanese importer for SWK and other parts.
-- **Fuel & ignition:** importer and retailer, Japan. Feedback: lists the NGK ILZKR7D8 for the K14C; price not reported.
-- **Servicing:** importer of Japanese performance parts. Location: Japan, ships to SA. Feedback: used for intercooler imports (2024).
-- **Tuning:** importer; stock NGK plug listing.
-- **Turbo:** Japanese importer; lists NGK ILZKR7D8 plugs for the K14C (2025). Feedback: reference source for plugs.
-
-**Contact:** [www.blackhawkjapan.com](https://www.blackhawkjapan.com) · [blackhawkjapan.com](https://blackhawkjapan.com)
 
 #### ATM Chip Tuning
 
@@ -80,27 +41,6 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 - **Turbo:** tuner and servicing shop. Location: Cape Town. Feedback: used by at least one owner for servicing and considered for a stage 1 tune.
 
 **Contact:** WhatsApp Business: +27 73 501 6226
-
-#### HKS
-
-*Fuel & ignition · Intake · Suspension · Tuning · Turbo*
-
-- **Fuel & ignition:** maker of the MR40XLZ and MR45XLZ spark plugs. Feedback: plugs reported cheaper than the equivalent NGK-badged part (about R400 vs R700 each, 2024); owners report good results on boosted cars.
-- **Intake:** (Japan): cold air intake kits (70026-AS001 / AS002), Super Air Filter (70017-AS107), Super Sequential BOV and Power Editor. Feedback: full kit about R7k more than Forge (2025); one owner called the 76 mm Racing Suction design too big for daily use; the Power Editor was reported not to work on South African ECUs.
-- **Suspension:** (brand): Hipermax coilover (one-way adjustable); Power Editor piggyback controller. Feedback: premium; third-ranked by one owner. Note: HKS Power Editor reported not to work with South African ECUs (see tuning page).
-- **Tuning:** Power Editor piggyback, intake, plugs, turbos. Power Editor reported not to work on SA ECUs by one owner; HKS intercooler and intake reported too large for the stock turbo.
-- **Turbo:** performance brand; MHI-based turbo kit and Super Sequential BOV. Feedback: BOV sound praised by some; one owner reported a diaphragm failure (2026) and another reported issues when venting to atmosphere (2022); turbo kit includes fitting hardware.
-
-**Contact:** [www.hks-power.co.jp/en/product/plug/m_series/index](https://www.hks-power.co.jp/en/product/plug/m_series/index.html) · [www.hks-power.co.jp/en/product_db/intake/db/21921](https://www.hks-power.co.jp/en/product_db/intake/db/21921) · [www.hks-power.co.jp](https://www.hks-power.co.jp/)
-
-#### Powerflow
-
-*Exhaust · Track · Tuning · Turbo*
-
-- **Exhaust:** exhaust fabricator, multiple branches. Feedback: mixed by branch; full system R5k (2022), Edenvale full deal R6.5k (2026); some reports of flange cut-off and drone.
-- **Track:** performance shop, Randburg. Feedback: exhaust quote close to R7k (2026).
-- **Tuning:** exhaust, Edenvale branch. Mixed owner feedback (one owner reported poor workmanship at a branch).
-- **Turbo:** exhaust maker; 57 mm turbo-back system. Feedback: one owner planning to sell a 57 mm Powerflow system for a hybrid; no criticism.
 
 #### Autopitstop
 
@@ -119,14 +59,6 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 - **Tuning:** (UK): off-the-shelf maps; . Published claim for a 1.4 Boosterjet, 129 → 155 hp, 235 → 300 Nm. Owners say no custom work; early maps used locally.
 
 **Contact:** [avontuning.co.uk](https://avontuning.co.uk/)
-
-#### Blitz
-
-*Suspension · Tuning · Turbo*
-
-- **Suspension:** (brand): ZZ-R Spec DSC Plus coilover. Feedback: electronic damping; ranked low by one owner; about R20k–R25k (2023–2024).
-- **Tuning:** (throttle controller): sold via RHD Japan. Owners do not recommend it.
-- **Turbo:** performance brand; MHI-based turbo upgrade. Feedback: listed as an MHI rebrand; no direct owner feedback.
 
 #### Haddu Performance
 
@@ -153,58 +85,6 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 - **Tuning:** exhaust builds, Kyalami (Johannesburg). One owner planning a full system (2022).
 
 **Contact:** WhatsApp Business: +27 81 378 4086
-
-#### Mambatek
-
-*Track · Tuning · Turbo*
-
-- **Track:** turbo supplier (12T turbo). Feedback: owners say rated for more power, not yet tested locally.
-- **Tuning:** (Taiwan): TD03 upgrade turbo for the Swift and Vitara.
-- **Turbo:** Taiwanese turbo maker; TD03 10T and 12T for K14C.
-
-**Contact:** [www.mambatek.com](https://www.mambatek.com/) · [www.mambatek.com](https://www.mambatek.com)
-
-#### Ravenol
-
-*Fuel & ignition · Oil · Tuning*
-
-- **Fuel & ignition:** maker of an octane booster. Feedback: owners report minimal octane gain; one owner bought it for sound effect.
-- **Oil:** sells Ravenol MTF-2 75W-80 gear oil in 1 L and 4 L (2024). Feedback: good spec match for manual gearboxes.
-- **Tuning:** lubricants (octane booster product also mentioned). One owner says it gave little octane gain.
-
-**Contact:** [ravenol.co.za/product/ravenol-mtf-2-sae-75w-80](https://ravenol.co.za/product/ravenol-mtf-2-sae-75w-80/)
-
-#### Rogue Performance
-
-*Exhaust · Track · Tuning*
-
-- **Exhaust:** exhaust and downpipe fabricator; makes its own flanges so OEM parts can be kept. Feedback: mostly positive; cat-back R8,000 + VAT non-resonated, R9,500 + VAT resonated (2025).
-- **Track:** exhaust and downpipe supplier. Feedback: well regarded, uses a large sideways rear backbox.
-- **Tuning:** Owners rate the decat downpipe.
-
-#### Turbosmart
-
-*Intake · Tuning · Turbo*
-
-- **Intake:** BOV maker (50/50 and full recirculation). Feedback: preferred by owners for throttle response and factory-style recirculation; CTC dump valve R7,032 incl. VAT (2026).
-- **Tuning:** blow-off valves; supplied via CTC. Dual-port 50/50 or full recirculation. Owners rate it well.
-- **Turbo:** BOV maker; sold via CTC and local importers. Feedback: several owners rate it the best all-round BOV for the ZC33S; a spring-length issue was reported (2023).
-
-#### Driftshop
-
-*Clutch · Tuning*
-
-- **Clutch:** Sells Exedy Stage 1 organic and Stage 2 Sports kits. Websites: (Exedy Stage 1 organic and Stage 2 Sports listings). Feedback: Stage 2 kit reported at about R12.5k without slave cylinder (2024).
-- **Tuning:** importer of Exedy stage 2 clutch, about R12,500 without slave cylinder (2024).
-
-**Contact:** [www.driftshop.com](https://www.driftshop.com) · [www.driftshop.com](https://www.driftshop.com/)
-
-#### Fastec
-
-*Tuning · Turbo*
-
-- **Tuning:** hybrid turbo rebuild; fitted through Rommies. Around R10k for the turbo alone (2025). Owners report few failures.
-- **Turbo:** turbo rebuilds and hybrid conversions of owners' own units. Feedback: widely used and well regarded; hybrid quotes about R6.85k (2023–24), rising to about R10k (2025).
 
 #### Kspec Performance
 
@@ -292,9 +172,60 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 
 - **Tuning:** (piggyback): plug-in piggyback; mostly negative. Sold through Dynotech.
 
-## Engine & power
+## Performance parts suppliers
 
-### Turbo
+### Multi-category suppliers & importers
+
+#### CTC
+
+*Brakes · Clutch · Exhaust · Exterior & interior · Fuel & ignition · Intake · Servicing · Suspension · Tuning · Turbo*
+
+- **Brakes:** (UK): performance parts maker. Sells T5 drilled and slotted discs and an Apollo 4-piston 330 mm big brake kit for ZC33S.
+- **Clutch:** . Sells the CTC paddle clutch, a helical LSD and drivetrain parts. Feedback: several owners fitted the paddle clutch and LSD. Paddle clutch is "drivable" but most owners say not for daily use. Price not reported.
+- **Exhaust:** downpipe and exhaust designer and supplier (57 mm / 63 mm downpipes, replica layout). Feedback: design most cited for low drone; downpipe listed on site.
+- **Exterior & interior:** (UK): bonnet protector and body parts. Feedback: UK bonnet protector sourced by one owner (2022).
+- **Fuel & ignition:** UK performance parts supplier. Feedback: quoted DHL shipping to South Africa; one owner reports they offer different plugs for higher-boost tunes (not verified).
+- **Intake:** (UK): intake kits (carbon and non-carbon), silicone hoses, Pipercross panel filter, dump valve and resonator-delete pipes. Feedback: good value base for custom builds; carbon kit around R15.7k incl. VAT (2026); shop moved in 2025.
+
+**Contact:** [ctc-performance.co.uk](https://ctc-performance.co.uk) · [ctc-performance.co.uk](https://ctc-performance.co.uk/) · [ctc-performance.co.uk/products/ctc-performance-int](https://ctc-performance.co.uk/products/ctc-performance-intake-kit-suzuki-swift-sport-zc33s-2018)
+
+#### RHD Japan
+
+*Brakes · Clutch · Exhaust · Exterior & interior · Fuel & ignition · Servicing · Suspension · Track · Tuning · Turbo*
+
+- **Brakes:** online retailer for Japanese parts. Sells Endless MX72 Plus and ME20 pads, the Endless S4F kit, Dixcel rotors and Tryforce rotors.
+- **Clutch:** (Japan, import). Sells Trust GReddy GTS1CD clutch, Cusco and Hardrace mounts, and other clutch and LSD listings. Feedback: shipping seen as reasonable; customs duty extra. Owners say LSD imports are cheaper than local, but landed cost is still high.
+- **Exhaust:** Japanese parts importer. Feedback: about 40% on top of item price (2022); importers add duty and VAT (20% + 15%, 2026).
+- **Exterior & interior:** Japanese importer for rear spoilers.
+- **Fuel & ignition:** importer and retailer, Japan. Feedback: HKS plugs about R400 each (2024); widely used for imports.
+- **Servicing:** importer of Japanese parts (plugs, Cusco kits, R's Racing ducts). Location: Japan, ships to SA. Feedback: HKS plugs about R400 vs NGK about R700 (2024).
+
+**Contact:** [www.rhdjapan.com](https://www.rhdjapan.com) · [www.rhdjapan.com](https://www.rhdjapan.com/)
+
+#### Blackhawk Japan
+
+*Brakes · Exterior & interior · Fuel & ignition · Servicing · Tuning · Turbo*
+
+- **Brakes:** online retailer for Japanese parts. Lists Endless ER805BS3 rotors. Feedback: none specific.
+- **Exterior & interior:** Japanese importer for SWK and other parts.
+- **Fuel & ignition:** importer and retailer, Japan. Feedback: lists the NGK ILZKR7D8 for the K14C; price not reported.
+- **Servicing:** importer of Japanese performance parts. Location: Japan, ships to SA. Feedback: used for intercooler imports (2024).
+- **Tuning:** importer; stock NGK plug listing.
+- **Turbo:** Japanese importer; lists NGK ILZKR7D8 plugs for the K14C (2025). Feedback: reference source for plugs.
+
+**Contact:** [www.blackhawkjapan.com](https://www.blackhawkjapan.com) · [blackhawkjapan.com](https://blackhawkjapan.com)
+
+#### Goldwagen
+
+*Brakes · Clutch · Fuel & ignition · Servicing · Suspension*
+
+- **Brakes:** parts retailer with several branches (Alberton mentioned). Sells Febi, Hella, Bosch, Safeline and Surebrake (rear) pads and discs. none posted. Feedback: cheapest standard option; stock information was inconsistent between branches; Safeline pads about R800 (2023).
+- **Clutch:** (Gauteng, parts retailer). Listed an Exedy clutch for this car but had no stock (2024). Clutch offered at about R2,500 to R3,333 (2025, reported). Feedback: mixed; one owner was unsure about trusting its performance-clutch parts. Parts finder:
+- **Fuel & ignition:** parts supplier. Feedback: stocks only basic NGK nickel plugs, which owners do not recommend for this engine (2024 to 2026).
+- **Servicing:** parts supplier and service-part retailer. Location: branches across SA. Feedback: good for filters and pads; reported not to stock an equivalent iridium plug (2026); engine air filter R178 (2026).
+- **Suspension:** (Alberton): sells Suzuki parts and Bilstein B4; fitting via workshop. Feedback: stocks B4; price list 2025; stock of B6 reported inconsistent (2026).
+
+**Contact:** [partsfinder.goldwagen.com](https://partsfinder.goldwagen.com)
 
 #### Autostyle
 
@@ -306,6 +237,54 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 - **Wheels & tyres:** (online retailer): Lists 17" reps, Racing Hart and SSW wheels. Feedback: mixed. One owner says it lists only one size per design, though it has offered other sizes before.
 
 **Contact:** [www.autostyle.co.za](https://www.autostyle.co.za) · [www.autostyle.co.za/product/k-n-air-filter-cleaner](https://www.autostyle.co.za/product/k-n-air-filter-cleaner-kit)
+
+#### Midas
+
+*Brakes · Fuel & ignition · Oil · Track*
+
+- **Brakes:** parts retailer. Stocks Brembo pads (about R1,200 front, 2024) and Safeline pads. Feedback: Safeline quality doubts.
+- **Fuel & ignition:** fast-fit chain. Feedback: no K14C plugs listed of any brand (2025).
+- **Oil:** a retailer advertising Shell engine oil under R650 (2026). Price only.
+- **Track:** stocks EBC pads, according to one owner.
+
+#### Max Motorsport
+
+*Intake · Servicing · Wheels & tyres*
+
+- **Intake:** (South Africa): reported local stockist of performance filters. Feedback: suggested as a local source; stock not confirmed.
+- **Servicing:** online parts retailer. Location: South Africa. Feedback: listed as a source for K&N and BMC filters.
+- **Wheels & tyres:** (Durban, wheel reps): Ray/Rays-style reps in 17" 7.5J ET38–40 for the car. Feedback: positive. One owner had a set shipped in about a week and found them well packed (about R6k per set, 2022).
+
+**Contact:** [maxmotorsport.co.za](https://maxmotorsport.co.za/) · [maxmotorsport.co.za](https://maxmotorsport.co.za)
+
+## Engine & power
+
+### Turbo
+
+#### Mambatek
+
+*Track · Tuning · Turbo*
+
+- **Track:** turbo supplier (12T turbo). Feedback: owners say rated for more power, not yet tested locally.
+- **Tuning:** (Taiwan): TD03 upgrade turbo for the Swift and Vitara.
+- **Turbo:** Taiwanese turbo maker; TD03 10T and 12T for K14C.
+
+**Contact:** [www.mambatek.com](https://www.mambatek.com/) · [www.mambatek.com](https://www.mambatek.com)
+
+#### Turbosmart
+
+*Intake · Tuning · Turbo*
+
+- **Intake:** BOV maker (50/50 and full recirculation). Feedback: preferred by owners for throttle response and factory-style recirculation; CTC dump valve R7,032 incl. VAT (2026).
+- **Tuning:** blow-off valves; supplied via CTC. Dual-port 50/50 or full recirculation. Owners rate it well.
+- **Turbo:** BOV maker; sold via CTC and local importers. Feedback: several owners rate it the best all-round BOV for the ZC33S; a spring-length issue was reported (2023).
+
+#### Fastec
+
+*Tuning · Turbo*
+
+- **Tuning:** hybrid turbo rebuild; fitted through Rommies. Around R10k for the turbo alone (2025). Owners report few failures.
+- **Turbo:** turbo rebuilds and hybrid conversions of owners' own units. Feedback: widely used and well regarded; hybrid quotes about R6.85k (2023–24), rising to about R10k (2025).
 
 #### JP Turbo
 
@@ -409,16 +388,6 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 
 **Contact:** [www.vagcafe.com/product/forge-motorsport-induction](https://www.vagcafe.com/product/forge-motorsport-induction-kit-for-suzuki-swift-sport-1-4-turbo-zc33s/) · [www.forgeturbo.co.za/oil-catch-tank](http://www.forgeturbo.co.za/oil-catch-tank) · [www.forgeturbo.co.za/oil-catch-tank](https://www.forgeturbo.co.za/oil-catch-tank)
 
-#### Max Motorsport
-
-*Intake · Servicing · Wheels & tyres*
-
-- **Intake:** (South Africa): reported local stockist of performance filters. Feedback: suggested as a local source; stock not confirmed.
-- **Servicing:** online parts retailer. Location: South Africa. Feedback: listed as a source for K&N and BMC filters.
-- **Wheels & tyres:** (Durban, wheel reps): Ray/Rays-style reps in 17" 7.5J ET38–40 for the car. Feedback: positive. One owner had a set shipped in about a week and found them well packed (about R6k per set, 2022).
-
-**Contact:** [maxmotorsport.co.za](https://maxmotorsport.co.za/) · [maxmotorsport.co.za](https://maxmotorsport.co.za)
-
 #### Dorman
 
 *Intake · Oil*
@@ -502,14 +471,22 @@ Cape Town based company specialized in sourcing and supply of performance parts 
 
 ### Exhaust
 
-#### Hi-Q
+#### Powerflow
 
-*Electronics · Exhaust · Servicing · Wheels & tyres*
+*Exhaust · Track · Tuning · Turbo*
 
-- **Electronics:** service centre. Sold a Varta battery. Feedback: good service near work for one owner.
-- **Exhaust:** centre box/midbox removal, Randburg. Feedback: positive; R650 (2025).
-- **Servicing:** fitting centres. Location: South Africa. Feedback: reported to charge about R450 labour to fit shocks (2025).
-- **Wheels & tyres:** (tyre fitment chain, K90 branch): one replacement tyre was supplied as a different model from the one ordered (about R1,900, 2026). Feedback: negative for this order.
+- **Exhaust:** exhaust fabricator, multiple branches. Feedback: mixed by branch; full system R5k (2022), Edenvale full deal R6.5k (2026); some reports of flange cut-off and drone.
+- **Track:** performance shop, Randburg. Feedback: exhaust quote close to R7k (2026).
+- **Tuning:** exhaust, Edenvale branch. Mixed owner feedback (one owner reported poor workmanship at a branch).
+- **Turbo:** exhaust maker; 57 mm turbo-back system. Feedback: one owner planning to sell a 57 mm Powerflow system for a hybrid; no criticism.
+
+#### Rogue Performance
+
+*Exhaust · Track · Tuning*
+
+- **Exhaust:** exhaust and downpipe fabricator; makes its own flanges so OEM parts can be kept. Feedback: mostly positive; cat-back R8,000 + VAT non-resonated, R9,500 + VAT resonated (2025).
+- **Track:** exhaust and downpipe supplier. Feedback: well regarded, uses a large sideways rear backbox.
+- **Tuning:** Owners rate the decat downpipe.
 
 #### Ace Performance
 
@@ -517,13 +494,6 @@ Cape Town based company specialized in sourcing and supply of performance parts 
 
 - **Exhaust:** downpipe and exhaust, Umbilo Rd, Durban. Feedback: recommended; about R4k for downpipe and exhaust (2024).
 - **Turbo:** exhaust and intake shop; recommended for a 4k downpipe and exhaust. Feedback: recommended by one owner; no other feedback.
-
-#### Emond Auto
-
-*Exhaust · Servicing*
-
-- **Exhaust:** service; one 2026 report of refusing service to a modified car, another owner reported servicing without issue in 2025. Feedback: mixed.
-- **Servicing:** Suzuki dealer (service, parts). Feedback: reported as reasonable on price, but used 0W-20 and refused some modified cars in 2026.
 
 #### SSR Performance
 
@@ -566,26 +536,17 @@ Cape Town based company specialized in sourcing and supply of performance parts 
 
 ### Fuel & ignition
 
-#### Goldwagen
+#### HKS
 
-*Brakes · Clutch · Fuel & ignition · Servicing · Suspension*
+*Fuel & ignition · Intake · Suspension · Tuning · Turbo*
 
-- **Brakes:** parts retailer with several branches (Alberton mentioned). Sells Febi, Hella, Bosch, Safeline and Surebrake (rear) pads and discs. none posted. Feedback: cheapest standard option; stock information was inconsistent between branches; Safeline pads about R800 (2023).
-- **Clutch:** (Gauteng, parts retailer). Listed an Exedy clutch for this car but had no stock (2024). Clutch offered at about R2,500 to R3,333 (2025, reported). Feedback: mixed; one owner was unsure about trusting its performance-clutch parts. Parts finder:
-- **Fuel & ignition:** parts supplier. Feedback: stocks only basic NGK nickel plugs, which owners do not recommend for this engine (2024 to 2026).
-- **Servicing:** parts supplier and service-part retailer. Location: branches across SA. Feedback: good for filters and pads; reported not to stock an equivalent iridium plug (2026); engine air filter R178 (2026).
-- **Suspension:** (Alberton): sells Suzuki parts and Bilstein B4; fitting via workshop. Feedback: stocks B4; price list 2025; stock of B6 reported inconsistent (2026).
+- **Fuel & ignition:** maker of the MR40XLZ and MR45XLZ spark plugs. Feedback: plugs reported cheaper than the equivalent NGK-badged part (about R400 vs R700 each, 2024); owners report good results on boosted cars.
+- **Intake:** (Japan): cold air intake kits (70026-AS001 / AS002), Super Air Filter (70017-AS107), Super Sequential BOV and Power Editor. Feedback: full kit about R7k more than Forge (2025); one owner called the 76 mm Racing Suction design too big for daily use; the Power Editor was reported not to work on South African ECUs.
+- **Suspension:** (brand): Hipermax coilover (one-way adjustable); Power Editor piggyback controller. Feedback: premium; third-ranked by one owner. Note: HKS Power Editor reported not to work with South African ECUs (see tuning page).
+- **Tuning:** Power Editor piggyback, intake, plugs, turbos. Power Editor reported not to work on SA ECUs by one owner; HKS intercooler and intake reported too large for the stock turbo.
+- **Turbo:** performance brand; MHI-based turbo kit and Super Sequential BOV. Feedback: BOV sound praised by some; one owner reported a diaphragm failure (2026) and another reported issues when venting to atmosphere (2022); turbo kit includes fitting hardware.
 
-**Contact:** [partsfinder.goldwagen.com](https://partsfinder.goldwagen.com)
-
-#### Midas
-
-*Brakes · Fuel & ignition · Oil · Track*
-
-- **Brakes:** parts retailer. Stocks Brembo pads (about R1,200 front, 2024) and Safeline pads. Feedback: Safeline quality doubts.
-- **Fuel & ignition:** fast-fit chain. Feedback: no K14C plugs listed of any brand (2025).
-- **Oil:** a retailer advertising Shell engine oil under R650 (2026). Price only.
-- **Track:** stocks EBC pads, according to one owner.
+**Contact:** [www.hks-power.co.jp/en/product/plug/m_series/index](https://www.hks-power.co.jp/en/product/plug/m_series/index.html) · [www.hks-power.co.jp/en/product_db/intake/db/21921](https://www.hks-power.co.jp/en/product_db/intake/db/21921) · [www.hks-power.co.jp](https://www.hks-power.co.jp/)
 
 #### NGK (Japan)
 
@@ -594,6 +555,16 @@ Cape Town based company specialized in sourcing and supply of performance parts 
 - **Fuel & ignition:** maker of the OEM ILZKR7D8 iridium plug and the NGK 91975 R2556G-8 racing plug. Feedback: OEM plug is the baseline. Owners report some local NGK retailers do not stock the part numbers.
 
 ### Oil & fluids
+
+#### Ravenol
+
+*Fuel & ignition · Oil · Tuning*
+
+- **Fuel & ignition:** maker of an octane booster. Feedback: owners report minimal octane gain; one owner bought it for sound effect.
+- **Oil:** sells Ravenol MTF-2 75W-80 gear oil in 1 L and 4 L (2024). Feedback: good spec match for manual gearboxes.
+- **Tuning:** lubricants (octane booster product also mentioned). One owner says it gave little octane gain.
+
+**Contact:** [ravenol.co.za/product/ravenol-mtf-2-sae-75w-80](https://ravenol.co.za/product/ravenol-mtf-2-sae-75w-80/)
 
 #### JSWorx
 
@@ -632,36 +603,14 @@ Cape Town based company specialized in sourcing and supply of performance parts 
 - **Exterior & interior:** (Japan): JDM wing kit parts. Feedback: about R8k before shipping and paint (2025).
 - **Suspension:** (brand): centre frame brace and fixed rear shim (-2 mm toe, -1° camber). Feedback: 2022 price R1,000 for frame brace; no further feedback.
 
-#### Cusco
+#### Driftshop
 
-*Clutch · Servicing · Suspension*
+*Clutch · Tuning*
 
-- **Clutch:** (manufacturer, Japan). Engine mount set (60J 911 SET). Feedback: stiff; several owners reported harsh start-ups and noise and removed them.
-- **Servicing:** suspension and engine mount manufacturer, sold via RHD Japan. Location: Japan. Feedback: hardened rubber engine mounts reported as decently priced.
-- **Suspension:** (brand, via RHD Japan): coilovers, rear sway bars, strut and power braces. Feedback: well regarded for damping and spring rates; price about R15k (2024).
+- **Clutch:** Sells Exedy Stage 1 organic and Stage 2 Sports kits. Websites: (Exedy Stage 1 organic and Stage 2 Sports listings). Feedback: Stage 2 kit reported at about R12.5k without slave cylinder (2024).
+- **Tuning:** importer of Exedy stage 2 clutch, about R12,500 without slave cylinder (2024).
 
-#### Koni SA
-
-*Clutch · Servicing · Suspension*
-
-- **Clutch:** (Boksburg). Local distributor for Powerflex. Feedback: helpful; contact reported for polyurethane mount filling (2025).
-- **Servicing:** shock absorber distributor. Location: Boksburg. Feedback: contact reported for polyurethane engine mount filling.
-- **Suspension:** (also D&S Shocks and CRS Performance): distributor for Koni and H&R. Boksburg. Sells Koni Yellow shocks, custom ZC33S front builds and H&R springs. Feedback: good service and pricing, one owner praised the staff; front custom builds were described as a workaround, not a direct fit. Stock of ZC33-specific shocks reported unavailable in 2024.
-
-#### LMB
-
-*Brakes · Clutch · Track*
-
-- **Brakes:** budget pads and front discs (285 mm listed, 2025). Feedback: good value for road, soft feel, not for track. Pads R528 front and R449 rear ex VAT (2025).
-- **Clutch:** (Japan). Carried out R&D on a clutch for one owner (2026); suggested for a concentric slave cylinder. Feedback: unconfirmed.
-- **Track:** pad brands. Feedback: soft pedal feel, road use only.
-
-#### Star Brake & Clutch
-
-*Brakes · Clutch*
-
-- **Brakes:** (Edenvale): brake parts supplier, described as an importer. Stocks EBC, Deselra, TRW and LMB. Fitting by a nearby mechanic. Feedback: good work; reported prices 2024: EBC front R1,400, LMB front R400, Deselra front R900.
-- **Clutch:** (Edenvale). Clutch fitment through a trusted mechanic nearby (2026). Feedback: work described as good quality, but poor customer service and prices that vary between enquiries.
+**Contact:** [www.driftshop.com](https://www.driftshop.com) · [www.driftshop.com](https://www.driftshop.com/)
 
 #### Edenvale Gearbox and Diff Centre
 
@@ -702,6 +651,30 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 
 **Contact:** [www.ultraracingsa.com](https://www.ultraracingsa.com/) · [www.ultraracingsa.com/ISC-Coilover-Suspension.php](https://www.ultraracingsa.com/ISC-Coilover-Suspension.php) · [www.hardrace.com/Product_detail.asp?id=1667&Car_Ma](https://www.hardrace.com/Product_detail.asp?id=1667&Car_Make=20&Car_model=59&Car_Type=115&MainType=) · WhatsApp Business: +27 81 510 3521
 
+#### Blitz
+
+*Suspension · Tuning · Turbo*
+
+- **Suspension:** (brand): ZZ-R Spec DSC Plus coilover. Feedback: electronic damping; ranked low by one owner; about R20k–R25k (2023–2024).
+- **Tuning:** (throttle controller): sold via RHD Japan. Owners do not recommend it.
+- **Turbo:** performance brand; MHI-based turbo upgrade. Feedback: listed as an MHI rebrand; no direct owner feedback.
+
+#### Cusco
+
+*Clutch · Servicing · Suspension*
+
+- **Clutch:** (manufacturer, Japan). Engine mount set (60J 911 SET). Feedback: stiff; several owners reported harsh start-ups and noise and removed them.
+- **Servicing:** suspension and engine mount manufacturer, sold via RHD Japan. Location: Japan. Feedback: hardened rubber engine mounts reported as decently priced.
+- **Suspension:** (brand, via RHD Japan): coilovers, rear sway bars, strut and power braces. Feedback: well regarded for damping and spring rates; price about R15k (2024).
+
+#### Koni SA
+
+*Clutch · Servicing · Suspension*
+
+- **Clutch:** (Boksburg). Local distributor for Powerflex. Feedback: helpful; contact reported for polyurethane mount filling (2025).
+- **Servicing:** shock absorber distributor. Location: Boksburg. Feedback: contact reported for polyurethane engine mount filling.
+- **Suspension:** (also D&S Shocks and CRS Performance): distributor for Koni and H&R. Boksburg. Sells Koni Yellow shocks, custom ZC33S front builds and H&R springs. Feedback: good service and pricing, one owner praised the staff; front custom builds were described as a workaround, not a direct fit. Stock of ZC33-specific shocks reported unavailable in 2024.
+
 #### Imcomex
 
 *Suspension · Track*
@@ -740,13 +713,6 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 
 - **Suspension:** (brand): lowering springs and coilovers. Feedback: good value; sold as 25 mm but one owner measured about 30 mm; stiff but not harsh.
 - **Suspension:** (ST Suspension brand): height-adjust-only coilovers, fixed damping. Not priced.
-
-#### Supa Quick
-
-*Servicing · Suspension*
-
-- **Servicing:** independent workshop. Feedback: suggested strut mount or bushing as a cause of a suspension knock.
-- **Suspension:** (Bellville, Cape Town): tyre and fitment chain. Feedback: OEM-equivalent rears R2,850 incl. labour (2024). Fitting of other parts reported as cheap by one owner.
 
 #### Tyreworx
 
@@ -837,13 +803,13 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 
 **Contact:** [www.ate.co.za](https://www.ate.co.za)
 
-#### Centurion Mag Repairs
+#### LMB
 
-*Brakes · Exterior & interior · Wheels & tyres*
+*Brakes · Clutch · Track*
 
-- **Brakes:** (Centurion): caliper painting. Feedback: positive (2023).
-- **Exterior & interior:** (Centurion): caliper painting. Feedback: suggested for calipers (2023).
-- **Wheels & tyres:** (wheel and caliper refurbishment, Centurion): recommended for calliper painting. Feedback: positive (no price given).
+- **Brakes:** budget pads and front discs (285 mm listed, 2025). Feedback: good value for road, soft feel, not for track. Pads R528 front and R449 rear ex VAT (2025).
+- **Clutch:** (Japan). Carried out R&D on a clutch for one owner (2026); suggested for a concentric slave cylinder. Feedback: unconfirmed.
+- **Track:** pad brands. Feedback: soft pedal feel, road use only.
 
 #### Deselra
 
@@ -872,6 +838,13 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 
 - **Brakes:** (pads): MX72 Plus widely praised for road and track; ME20 track-only.
 - **Track:** pad brand. Feedback: about six track days per set, sharp initial bite, about R6k a set locally (2023).
+
+#### Star Brake & Clutch
+
+*Brakes · Clutch*
+
+- **Brakes:** (Edenvale): brake parts supplier, described as an importer. Stocks EBC, Deselra, TRW and LMB. Fitting by a nearby mechanic. Feedback: good work; reported prices 2024: EBC front R1,400, LMB front R400, Deselra front R900.
+- **Clutch:** (Edenvale). Clutch fitment through a trusted mechanic nearby (2026). Feedback: work described as good quality, but poor customer service and prices that vary between enquiries.
 
 #### Vari
 
@@ -922,12 +895,27 @@ Premium Automotive Street & Track Focused Upgrades- Accredited Workshop Fitment 
 
 ### Wheels & tyres
 
+#### Centurion Mag Repairs
+
+*Brakes · Exterior & interior · Wheels & tyres*
+
+- **Brakes:** (Centurion): caliper painting. Feedback: positive (2023).
+- **Exterior & interior:** (Centurion): caliper painting. Feedback: suggested for calipers (2023).
+- **Wheels & tyres:** (wheel and caliper refurbishment, Centurion): recommended for calliper painting. Feedback: positive (no price given).
+
 #### Racers Edge
 
 *Track · Wheels & tyres*
 
 - **Track:** wheel supplier. Feedback: fitments can stick out too far for some owners.
 - **Wheels & tyres:** (machining): aluminium spigot rings machined from 66.1 mm to 60.1 mm. Feedback: positive, with rings made to fit the owner's wheels.
+
+#### Supa Quick
+
+*Servicing · Suspension*
+
+- **Servicing:** independent workshop. Feedback: suggested strut mount or bushing as a cause of a suspension knock.
+- **Suspension:** (Bellville, Cape Town): tyre and fitment chain. Feedback: OEM-equivalent rears R2,850 incl. labour (2024). Fitting of other parts reported as cheap by one owner.
 
 #### A-Line
 
@@ -1017,6 +1005,13 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 - **Oil:** (Suzuki parts): sells NGK plugs at about R580 each (2025), cheaper than the dealership. Limited stock.
 - **Servicing:** Suzuki parts outlet. Feedback: reported NGK iridium plugs at about R580 each (2025).
 
+#### Emond Auto
+
+*Exhaust · Servicing*
+
+- **Exhaust:** service; one 2026 report of refusing service to a modified car, another owner reported servicing without issue in 2025. Feedback: mixed.
+- **Servicing:** Suzuki dealer (service, parts). Feedback: reported as reasonable on price, but used 0W-20 and refused some modified cars in 2026.
+
 #### Suzuki dealership (Menlyn)
 
 *Track*
@@ -1038,6 +1033,15 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 ## Servicing & repairs
 
 ### Independent workshops
+
+#### Hi-Q
+
+*Electronics · Exhaust · Servicing · Wheels & tyres*
+
+- **Electronics:** service centre. Sold a Varta battery. Feedback: good service near work for one owner.
+- **Exhaust:** centre box/midbox removal, Randburg. Feedback: positive; R650 (2025).
+- **Servicing:** fitting centres. Location: South Africa. Feedback: reported to charge about R450 labour to fit shocks (2025).
+- **Wheels & tyres:** (tyre fitment chain, K90 branch): one replacement tyre was supplied as a different model from the one ordered (about R1,900, 2026). Feedback: negative for this order.
 
 #### Car Clinic
 
