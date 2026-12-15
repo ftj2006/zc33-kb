@@ -46,6 +46,52 @@ Reference tools and apps owners rely on. These are not businesses, so they are l
 
 **Link:** [www.willtheyfit.com](https://www.willtheyfit.com)
 
+## Race tracks & venues
+
+Circuits, drag strips and venues owners mention for track days and drag runs.
+
+### Killarney International Raceway
+
+*Track*
+
+- **Track:** road circuit used for timed sessions. Feedback: lap times posted online.
+
+### Kyalami Circuit
+
+*Track*
+
+- **Track:** road circuit and multi-day events (not the same as Kyalami Exhausts). Feedback: 2:09 lap reported at a 2025 event.
+
+### Midvaal drag strip
+
+*Track*
+
+- **Track:** 400 m hot-day runs. Feedback: 15.3 s Stage 1 run reported in 2023.
+
+### Phakisa Raceway
+
+*Track*
+
+- **Track:** drag day on back straight, 9 Nov 2025. Feedback: rest of track poor and without an MSA licence.
+
+### Red Star (short and long track)
+
+*Track*
+
+- **Track:** road circuit. Feedback: affordable track days with plenty of run-off.
+
+### The Rock
+
+*Track*
+
+- **Track:** short robot-to-robot drag strip (around 200 m). Feedback: informal, grip varies with the surface.
+
+### Zwartkops Raceway (main and kart circuit)
+
+*Track*
+
+- **Track:** Location: Gauteng.
+
 ## A
 
 ### A-Line
