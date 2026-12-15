@@ -9,7 +9,7 @@ tags:
     Businesses mentioned by owners, grouped by category from most to least relevant to ZC33S owners, with aggregated feedback. Use the search bar to find a business.
     Phone numbers are shown only where the business publishes one on WhatsApp Business. Always confirm prices, stock and fitment directly with the vendor.
 
-*172 businesses listed.*
+*164 businesses listed.*
 
 ## Tuners & ECU
 
@@ -481,6 +481,13 @@ Cape Town based company specialized in sourcing and supply of performance parts 
 
 **Contact:** WhatsApp Business: +27 60 741 5105
 
+#### HMS (Huber Motor Sports)
+
+*Exterior & interior · Intake*
+
+- **Exterior & interior:** (also referred to as HMS): boot spoiler and spoiler extension. Feedback: mixed fitment reports.
+- **Intake:** (design and fabrication): local intake design estimated at about R4k (2022).
+
 #### Airtec Motorsport
 
 *Intake*
@@ -502,12 +509,6 @@ Cape Town based company specialized in sourcing and supply of performance parts 
 - **Intake:** (filter brand): FB01088 panel filter for ZC33S. Feedback: a quote of R1,295 (2024); good flow and seal, but reported as poor value over the stock layout.
 
 **Contact:** [www.bmc-air-filter-shop.com/010.730.300@01088-1/Su](https://www.bmc-air-filter-shop.com/010.730.300@01088-1/Suzuki-Swift-V-1.4-Turbo-140-PS-from-2017.htm)
-
-#### HMS
-
-*Intake*
-
-- **Intake:** (design and fabrication): local intake design estimated at about R4k (2022).
 
 #### MST Performance
 
@@ -798,14 +799,6 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 
 - **Suspension:** (brand/seller): coilovers; no price or owner feedback. One owner noted that they may not be made for the Sport.
 
-#### Apex Motorsport
-
-*Suspension*
-
-- **Suspension:** retailer of ST lowering springs. Feedback: R6,358 incl. VAT with free shipping (2026). No other feedback.
-
-**Contact:** [www.apexmotorsport.co.za](https://www.apexmotorsport.co.za)
-
 #### Aura Performance
 
 *Suspension*
@@ -870,12 +863,6 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 
 - **Suspension:** heat-treats and tempers stock springs to lower them about 30 mm for about R1k. Feedback: owners said it keeps a soft stock feel.
 
-#### Golden Spring & Engineering
-
-*Suspension*
-
-- **Suspension:** (Gauteng): spring and coilover supplier, recommended by one owner for a quote. No further feedback.
-
 #### Largus
 
 *Suspension*
@@ -887,12 +874,6 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 *Suspension*
 
 - **Suspension:** (brand, via RHD Japan/Greenline): lower arm bar and front frame brace. Feedback: 2022 bundle price R1,200 each; no further feedback.
-
-#### Springrite
-
-*Suspension*
-
-- **Suspension:** (Pinetown): custom drop springs. Feedback: one owner had a custom drop made (2026); no further feedback.
 
 #### Tein
 
@@ -972,12 +953,6 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 *Brakes*
 
 - **Brakes:** supplier of OEM-replacement pads and EBC. Feedback: positive from one owner who buys all pads from them.
-
-#### Graaf Brakes
-
-*Brakes*
-
-- **Brakes:** brake shop offering skimming and fitting. Feedback: pricing reported as decent, depending on area (2023).
 
 #### Powerbrake
 
@@ -1225,12 +1200,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 
 ### Styling, detailing & protection
 
-#### Bodyline Auto Body & Paint
-
-*Exterior & interior*
-
-- **Exterior & interior:** (Centurion and Randburg): panelbeating and paint. Feedback: recommended by Gauteng owners (2026).
-
 #### Brooklyn Motorlab
 
 *Exterior & interior*
@@ -1244,12 +1213,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 - **Exterior & interior:** carbon and replica front lips, including Maxton-style. Feedback: cheaper local option; replica lip about R1,500 plus R400 paint (2024).
 
 **Contact:** WhatsApp Business: +27 82 210 6208
-
-#### Che Yi Carbon Store
-
-*Exterior & interior*
-
-- **Exterior & interior:** (AliExpress): carbon wings and spoilers. Location China. Feedback: one wing arrived cracked.
 
 #### Detailers Emporium
 
@@ -1265,23 +1228,11 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 
 **Contact:** [www.evocustoms.co.za/product/suzuki-swift-sport-ma](https://www.evocustoms.co.za/product/suzuki-swift-sport-maxton-style-front-lip-gloss-black/)
 
-#### G&T Autobody
-
-*Exterior & interior*
-
-- **Exterior & interior:** (Strydom Park, Pretoria): panelbeating and paint. Feedback: good experience reported (2026).
-
 #### Gomora Customs
 
 *Exterior & interior*
 
 - **Exterior & interior:** custom lips, wings and eyelids. Feedback: good finish; lip R1,350 with about R1,600 fitting (2024).
-
-#### Huber Motor Sports
-
-*Exterior & interior*
-
-- **Exterior & interior:** (also referred to as HMS): boot spoiler and spoiler extension. Feedback: mixed fitment reports.
 
 #### Jie Carbon
 
