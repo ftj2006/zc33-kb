@@ -9,7 +9,7 @@ tags:
     Businesses mentioned by owners, grouped by category from most to least relevant to ZC33S owners, with aggregated feedback. Use the search bar to find a business.
     Phone numbers are shown only where the business publishes one on WhatsApp Business. Always confirm prices, stock and fitment directly with the vendor.
 
-*180 businesses listed.*
+*172 businesses listed.*
 
 ## Tuners & ECU
 
@@ -409,12 +409,6 @@ APEX Customs – Specialists in high-end car audio, custom installations, spray 
 
 **Contact:** [www.mitsubishi-turbo.com](https://www.mitsubishi-turbo.com)
 
-#### Turbo Dynamics
-
-*Turbo*
-
-- **Turbo:** turbo builder used by Celtic for the hybrid turbo spec (2024). Feedback: none reported.
-
 #### VAG Cafe
 
 *Turbo*
@@ -584,12 +578,6 @@ Cape Town based company specialized in sourcing and supply of performance parts 
 
 - **Exhaust:** downpipe fitting, Milnerton (Cape Town). Feedback: mixed; one owner's downpipe left a stock section and ECU cat-delete coding was done.
 
-#### Unique Motorsport
-
-*Exhaust · Tuning*
-
-- **Exhaust:** owner had a downpipe made and tuned by Celtic Tuning (2023); no complaints recorded.
-
 #### Viper
 
 *Exhaust*
@@ -709,12 +697,6 @@ Cape Town based company specialized in sourcing and supply of performance parts 
 
 **Contact:** [www.exedy-aftermarket.com](https://www.exedy-aftermarket.com)
 
-#### Masterparts
-
-*Clutch*
-
-- **Clutch:** (parts retailer). Said it could not source Exedy for this car (2024). Feedback: negative.
-
 #### Powerflex
 
 *Clutch*
@@ -823,12 +805,6 @@ Official agents and importers of Ultra Racing , Hardrace engineering and ISC sus
 - **Suspension:** retailer of ST lowering springs. Feedback: R6,358 incl. VAT with free shipping (2026). No other feedback.
 
 **Contact:** [www.apexmotorsport.co.za](https://www.apexmotorsport.co.za)
-
-#### Ardendorf
-
-*Suspension*
-
-- **Suspension:** (tool supplier): spring compressors about R700 (2022). Feedback: cheap and usable.
 
 #### Aura Performance
 
@@ -1211,18 +1187,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 
 - **Servicing:** independent service workshop. Feedback: 2026 report of copper plugs being charged as platinum.
 
-#### Enertec
-
-*Servicing*
-
-- **Servicing:** battery brand. Location: South Africa. Feedback: Silver line reported with a 30-month warranty.
-
-#### Smart Multimedia
-
-*Servicing*
-
-- **Servicing:** car audio installer. Feedback: 2025 SmartNavi quotes of R7,999 to R11,999 incl. VAT.
-
 ### Electronics & accessories
 
 #### AAWireless
@@ -1280,12 +1244,6 @@ General Engineering and manufacturers of wheel adapters / spacers. Supplier of w
 - **Exterior & interior:** carbon and replica front lips, including Maxton-style. Feedback: cheaper local option; replica lip about R1,500 plus R400 paint (2024).
 
 **Contact:** WhatsApp Business: +27 82 210 6208
-
-#### Carello Auto
-
-*Exterior & interior*
-
-- **Exterior & interior:** (Kyalami): detailing and service. Feedback: good service reported (2025).
 
 #### Che Yi Carbon Store
 
@@ -1372,12 +1330,6 @@ The AUTHORITY in Automotive Lighting, 4x4 Accessories, Audio, tinting, Vehicle S
 - **Exterior & interior:** fitted a brake-light cap (2025). Feedback: installed by one owner.
 
 **Contact:** WhatsApp Business: +27 11 475 8332
-
-#### Wraptors
-
-*Exterior & interior*
-
-- **Exterior & interior:** (Cape Town): carbon PPF and wraps. Feedback: quoted about R12k for carbon PPF (2026).
 
 #### XPEL
 
