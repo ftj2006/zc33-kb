@@ -11,6 +11,7 @@ tags:
 !!! abstract "In short"
     - **Tune first.** Owners consistently rank a Stage 1 software map as the best value on the K14C. Exhaust and downpipe work on its own adds little, and a downpipe without a matching tune often gives a **low-down dip**.
     - **Exhaust alone is mostly sound.** A cat-back system is reported at roughly **+1–2 kW**. A decat downpipe plus full system plus tune is where owners see the real change, with reported peaks of about **120–123 kW** against roughly **105–106 kW** stock.
+    - **Sound by mod:** a centre-resonator delete is the cheapest change and is mostly drone-free but can sound tinny when cold. A downpipe on its own is where drone often starts. See [How each mod changes the sound](#how-each-mod-changes-the-sound).
     - **Drone is the main downside.** Most full systems drone at about **2,000–3,000 rpm** under load and at highway speed. Keeping the **centre resonators** and a **single straight diameter** (57 mm is the most common advice) are the main levers.
     - **Keep the stock flanges and parts** if you may claim under warranty or sell the car. Many shops cut off the OEM downpipe flange, which makes a return to stock hard.
 
@@ -108,6 +109,37 @@ Dyno overlay (2026), solid and dashed traces. The solid run had a 57 mm decat do
 
 !!! note "Downpipe size: disputed"
     Owners disagree about 57 versus 63 mm, and most of the evidence is subjective. Owners who ran 63 mm reported more top-end and more drone, and some felt it lagged low down. Owners who moved to 57 mm reported better response and less drone. Several pointed out that "bigger is better" breaks down on a small TD02-class turbo.
+
+## How each mod changes the sound
+
+All descriptions below are subjective owner impressions. **No decibel readings were posted in the chat.** Most owners also say the stock system is quiet and that the engine bay has little sound insulation, so changes are easy to hear in the cabin. Sound is also very sensitive to how the shop builds the system, so two cars with the "same" mod can sound quite different.
+
+| Change | What it sounds like | Drone | Things to know |
+|---|---|---|---|
+| **Stock system** | Quiet. Several owners call it dull, and one said the turbo "kills" the exhaust note. | None | Two centre resonators in the midpipe and a rear muffler. Owners think Suzuki fitted the pair because drone is a known problem on this car. |
+| **Centre resonator delete only** (stock downpipe and back box) | A bit louder and more "dramatic". One owner: "basically like stock but louder". Cheapest sound change (about R800–R1,000 quoted in 2025). | Mostly none. One owner noticed a faint sound at about 3,200 rpm at 120 km/h, which the radio hides. | **Tinny or metallic sound when cold**, reported by several owners. One heard a high ringing on cold starts with a cold pipe. Some found it too quiet at the rear ("nothing out the back") and still had to add a back box. |
+| **Centre resonators and centre muffler delete** | Louder, with the tone described as "okay". One owner could still talk normally at 120 km/h. | None reported at any rpm by one owner | Tinny only when revved out cold. |
+| **Back box (rear muffler) delete** | Noticeably louder. On an auto, one owner described low-toned crackles and pops, "like an AK47". | Adds drone, especially once a downpipe is fitted | One owner who removed the back box and a resonator and fitted 101 mm tips reported a "massive blowing sound" under acceleration. Others said this is the turbo pushing air out quickly. |
+| **Decat downpipe on its own** (stock exhaust behind it) | Opinions split. Some say it does "absolutely nothing" for the exhaust note. Others say it amplifies the intake noise, moves the rumble up to about 2,000 rpm instead of 1,000 rpm, or "makes the car sound like a Civic". One owner who has it on a stock exhaust said it sounds fine with no rasp. | Where drone usually starts, per several owners | A downpipe fitted without a matching midpipe and back box was described by owners as very loud ("ear rape"). Several advise doing the downpipe and exhaust together, or just the exhaust first. |
+| **Cat-back (no downpipe change)** | Deeper and louder without much extra rasp. Owners who want sound rather than power say this is the better choice. | Depends on the build | Single straight diameter with one or two boxes is the layout most reported as low-drone. |
+| **Full system with downpipe** | Loud and aggressive. Owners with a 57 mm system say it is tolerable. A 63 mm downpipe into a 57 mm single-resonator midpipe was reported as "drone central" at 2,300–2,600 rpm. | Common. Usually 2,000–3,000 rpm under load or at highway speed | The front centre resonator is repeatedly named as the key to controlling drone. Owners say one resonator in the rear position only is the worst arrangement. |
+| **Powerflow-type full system** | Loud but "not raspy" for one owner (2022). Another logged a strong resonance at **about 2,500 rpm, which is highway cruising speed**, and found it very loud. | Reported on several Powerflow cars | See [Directory](directory.md#powerflow) for the shops. Quality varies by branch. |
+| **Cat-back or full system with 2 back boxes or a T-box** | One owner's first design (57 mm downpipe, two resonators and two straight-through silencers) was too loud. Swapping the two silencers for **a single centre-entry "T" box with side outlets** gave the best volume, and the resonators took out the rasp. | Reduced by the revised design | One owner running a 57 mm downpipe into a 50 mm midpipe and two back boxes liked the volume and tone, with little drone, but felt the 50 mm midpipe was too restrictive. |
+| **Larger tips (101 mm to 127 mm)** | Louder. One owner with 127 mm tips found the car very loud when lifting off the throttle at about 2,800 rpm. | May add to drone | Owners disagree on whether tip size changes drone. If the tips sit recessed in the bumper, sound can be trapped under the car, so one owner moved them to protrude slightly. |
+| **Intake resonator delete or aftermarket intake** | More turbo and intake sound, more noticeable on cold days. A full exhaust can hide it. | – | See [Intake](intake.md). |
+
+!!! tip "Pick the sound you want"
+    - **Slightly louder, no risk:** delete the centre resonators and keep the rest stock. Expect a tinny sound for the first minutes when cold.
+    - **A deeper tone with more volume:** a cat-back with a single straight diameter and a front centre resonator.
+    - **Loudest and most aggressive:** downpipe and full system. Owners say to build and test under load, because the drone often only shows up at 2,000–3,000 rpm.
+    - Ask the shop whether the system can be returned to stock. Owners warn that cutting the original exhaust makes undoing it expensive.
+
+**Other sound behaviour owners mention**
+
+- **Cold starts:** sound is loudest on a cold start and gets quieter as the exhaust warms up.
+- **Auto vs manual:** one owner of an auto said autos give more cackles and pops, and that you hear less of the blow-off valve in an auto.
+- **Turbo masks the exhaust:** several owners say the turbo takes some of the character out of the note compared with a naturally aspirated car.
+- **Sound clips:** owners regularly ask for recordings before choosing a system, and several recommend watching videos of similar systems and asking the shop to replicate the one you like. Microphone position changes how loud a clip sounds.
 
 ## Drone: the main trade-off
 
