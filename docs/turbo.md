@@ -38,7 +38,7 @@ Prices are as reported by owners, in ZAR incl. VAT unless stated. Quotes from 20
 | **Hybrid (local rebuild of your own unit, Fastec)** | Same housing with bigger internals. Owners asked about stage 1–3 hybrid levels for the K14C, but owners did not confirm them. | About R6,850 (2023–24), about R9k (late 2024), about R10k (2025). Seller list: R15,000 incl. VAT complete with actuator (2025). Owner-quoted: R10k if you swap your unit, R15k if you keep yours as a spare (2025). All-in with labour, gaskets and fluids about R15k–R18k (2026). | **Most popular.** Owners say it is well proven with custom tunes. Moves the drop-off from about 5,000 rpm to about 5,500–5,750 rpm. Runs a little rich on a stock stage 1 map. Peak gains are limited. |
 | **MHI upgrade (TD025 base, OEM+)** | Journal bearing. Base for many rebrands (HKS, Blitz, GReddy and others). Claims about 147–150 kW. Housing slightly bigger than stock. | Turbo Direct R20,700 incl. VAT (2023). CTC about R21k before duties (2023). About R25k (2024–25). | Seen as the most reliable bolt-on upgrade. Needs a tune and an intercooler. |
 | **HKS (MHI-based)** | As MHI. Kit includes fitting hardware and a free flash tool (sold via RHD Japan). | Import only. No ZAR price among owners. | Good fitment kit. Owners say it is an MHI with HKS branding. |
-| **JP Turbo B250X (ball bearing, TD03-class)** | Ball bearing. One dyno, posted by the supplier for a customer's car (Nov 2026): **165 kW / 320 Nm** at 1.55 bar, engine power, full Stage 3 mods, 95 octane. | About R22,500 incl. VAT without fitting (2026). Earlier import estimate about R20k–R22k landed (2026). | Popular high-power option. Reliability reports mixed: one installer reported a few returns, and some owners link ball-bearing units to compressor surge. |
+| **JP Turbo B250X (ball bearing, TD03-class)** | Ball bearing. One dyno, posted by the supplier for a customer's car (Nov 2026): **165 kW / 320 Nm** at 1.55 bar, engine power, full Stage 3 mods, 95 octane. [Dyno graph](#jp-turbo-before-and-after-dyno). | About R22,500 incl. VAT without fitting (2026). Earlier import estimate about R20k–R22k landed (2026). | Popular high-power option. Reliability reports mixed: one installer reported a few returns, and some owners link ball-bearing units to compressor surge. |
 | **Mamba (Mambatek) TD03 10T / 12T** | TD03-class. Maker claims about 210 hp (10T) and 265 hp (12T). The 12T has a bigger inlet wheel only. Sized between hybrid and JP. | Not reported in ZAR. | positive owner feedback. Several owners rate it above JP. Needs a custom tune and full intake / intercooler. |
 | **Garrett GBC20-300** | Garrett rates it 170–300 hp, 0.8–2.0 L. Needs a custom intake, boost pipes and an exhaust adaptor plate. CTC sells a flange for Garrett units. | US$932.50 excl. tax (2024). Bolt-on packages about R40k shipped (2025). | Next step for owners aiming past 250 hp. One owner estimated about 260 hp before the injectors cap out, with less lag than big Subaru turbos. Custom tune essential. |
 
@@ -82,6 +82,32 @@ A rating of how much each option can add, **relative to a stock turbo on a Stage
 | **Garrett GBC20-300** | ★★★★★ (about 260 hp estimated; 100–200 km/h in about 5.8 s reported) | One owner's estimate and one reported time. Requires a custom intake, boost pipes and an adaptor plate, and the injectors become the limit. | Low. No dyno posted. |
 
 Owners also note that **a bigger turbine side matters more than a bigger compressor**, that every turbo above the hybrid needs a **custom dyno tune**, and that the **clutch** is the weak link above about 300 Nm (see [Clutch](clutch.md)).
+
+## Dyno results by turbo
+
+Every turbo option below, with the dyno evidence that was posted for it. Figures mix engine power and wheel power, and different dynos read differently, so compare within a row more than between rows.
+
+| Turbo | Dyno evidence in the chat | Result | Graph |
+|---|---|---|---|
+| **Stock turbo, Stage 1 and 2** | Several owner dynos. A Stage 1 car on the stock turbo was run at a Rommies dyno in Nov 2026 (engine power). | Stage 1 about 126 kW. Same Nov 2026 run: **128.2 kW at 4,679 rpm, 314 Nm at 3,502 rpm**. Stage 2 with upgraded intercooler about 132 kW, 310 Nm. | [Stock-turbo Stage 1 graph](#jp-turbo-before-and-after-dyno) below, and a [Rommies dyno comparison on the intake page](intake.md#reference-photos) |
+| **Hybrid (Fastec)** | No graph posted. A tuner's list of typical results gave 142 kW for a hybrid. An owner estimated about 140 kW at the crank in 2023. | About 140–142 kW. Dyno type not stated. | None posted |
+| **MHI upgrade (HKS, Blitz, GReddy)** | None. The maker's data sheet claims 149 kW peak. | Not measured in the chat | None posted |
+| **JP Turbo B250X** | One dyno, from a customer's car at a Rommies dyno, 95 octane, 1.55 bar, engine power, 5 revisions of Stage 3 software. | **164.5 kW at 6,174 rpm, 321 Nm at 4,134 rpm** (best run). Second run about 156 kW and 304 Nm. | [JP turbo dyno graph](#jp-turbo-before-and-after-dyno) below |
+| **Mamba TD03** | None. Makers claim 210–265 hp. | Not measured in the chat | None posted |
+| **Garrett GBC20-300** | None. One owner estimated about 260 hp. | Not measured in the chat | None posted |
+
+### JP turbo before and after dyno
+
+What appears to be the same car on the same dyno, a few days apart. The shop posted the first run as a Stage 1 car "in for some more modifications", then the second after a **JP Turbo B250X** was fitted with a Stage 3 map. The shop did not say outright that it was the same car, so treat the comparison as likely rather than certain. The car also had an exhaust, intake, boost pipes and an intercooler. Both graphs are engine power, ambient-corrected, 95 octane for the second run.
+
+<div class="grid" markdown>
+
+![Dyno graph before: Stage 1 with the stock turbo, 128.2 kW and 314 Nm](img/IMG-20261102-WA0064.jpg){ width="300" loading=lazy }
+![Dyno graph after: JP Turbo B250X with Stage 3 software at 1.55 bar, 164.5 kW and 321 Nm](img/IMG-20261107-WA0002.jpg){ width="300" loading=lazy }
+
+</div>
+
+**Left (2 Nov 2026):** Stage 1, stock turbo, **128.2 kW at 4,679 rpm and 314 Nm at 3,502 rpm**. **Right (7 Nov 2026):** JP turbo, Stage 3 software, 1.55 bar, **164.5 kW at 6,174 rpm and 321 Nm at 4,134 rpm**. That is about **+36 kW (+28%)** at the peak, but only **+7 Nm** of peak torque. The JP's gain comes mostly from keeping power up to the redline. The dotted line on the right-hand graph is a second run at about 156 kW and 304 Nm.
 
 ## Reference photos
 
