@@ -92,7 +92,7 @@ Owners vary: some add a booster every few tanks, others only before track days. 
 
 ## What owners report
 
-- **Stage 3 hybrid-turbo dyno (2026):** an owner on **95 only**, at **1.55 bar**, with exhaust, intake, boost pipes, intercooler, a hybrid turbo and five revisions of Stage 3 software, reported **164.5 kW at 6,174 rpm** and **321 Nm at 4,134 rpm** (ambient-corrected printout, quoted as 165 kW and 320 Nm). The owner says timing was deliberately conservative.
+- **Stage 3 JP-turbo dyno (Nov 2026):** a supplier posted the result for a customer's car on **95 octane only**, at **1.55 bar**, with exhaust, intake, boost pipes, intercooler, a JP turbo and five revisions of Stage 3 software. The printout reads **164.5 kW at 6,174 rpm** and **321 Nm at 4,134 rpm** on the best run (engine power, ambient-corrected), quoted as 165 kW and 320 Nm. A second run on the same graph shows about 156 kW and 304 Nm. The poster says timing was deliberately conservative.
 - **Stock-car dyno (2026):** one owner reported about **95 kW at the wheels**. That is about **103 kW at the crank** if you allow the roughly 8 % drivetrain loss the owner assumed. Another owner's stock dyno read "119", with units not stated.
 - **Boost on stock turbo:** owners quote stock boost at **0.9–1.0 bar**. One owner claims the stock turbo handles **1.4 bar** without issues, and up to **1.6 bar** if the tune is built for ethanol or booster.
 - **Octane and tune:** owners and tuners agree that a tune for higher octane will make the ECU **retard timing for safety** on 95, which costs power. Local 95 is commonly described as weaker than its rating. One owner estimates it is closer to 93.

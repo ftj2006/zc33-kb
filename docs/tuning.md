@@ -85,7 +85,7 @@ Owners overwhelmingly recommend a full ECU flash over a piggyback unit. The main
 | Stage 2 with supporting mods (Cape Town owner's dynos) | 126–130 kW | 300–315 Nm | Two dynos, 2024. Dyno type affects the spread. |
 | Full bolt-ons, stock turbo, Stage 2 | 132 kW (126 kW with stock intercooler) | 310 Nm | Owner's dyno, 2024 |
 | Hybrid turbo + Stage 2 | About 140 kW crank | Not reported | Owner's estimate, 2023 |
-| JP turbo + Stage 3 software, 1.55 bar | 165 kW engine | 320 Nm engine | Tuner's posted dyno, 95 octane, 2026. Supporting parts: exhaust, intake, boost pipes, intercooler. |
+| JP turbo + Stage 3 software, 1.55 bar | 165 kW engine | 320 Nm engine | Posted by the parts supplier for a customer's car (Nov 2026), 95 octane. Best run 164.5 kW and 321 Nm. Supporting parts: exhaust, intake, boost pipes, intercooler. |
 
 !!! note "Claims versus dyno"
     Tuner claims cluster at **115–120 kW and 280–300 Nm** for Stage 1, and **120–130 kW** for Stage 2. Owner dyno results are wider, from about **110 kW** to **126 kW** at the wheels. Owners say the difference is mostly dyno, correction factor and car condition.
