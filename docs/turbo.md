@@ -120,7 +120,7 @@ Figures mix crank and wheel readings, and some are estimates. Treat them as indi
 | Stage 2 (stock turbo, stock intercooler) | 126 kW | Owner dyno (2024) |
 | Stage 2 with upgraded intercooler | 132 kW, 310 Nm | Owner dyno (2024). The intercooler alone added about 6 kW. Another owner estimated about 120 kW at the wheels for a similar setup. |
 | Stage 2 + hybrid turbo | 142 kW | Owner-reported (2026). Dyno type not stated. |
-| Stage 3 + JP B250X | 165 kW, 320 Nm at 1.55 bar | Supplier's dyno of a customer's car, engine power, 95 octane (Nov 2026). Best run 164.5 kW / 321 Nm. |
+| Stage 3 + JP B250X | 165 kW, 320 Nm at 1.55 bar | Shop's dyno of a customer's car that came in on Stage 1 with the stock turbo, engine power, 95 octane (Nov 2026). Best run 164.5 kW / 321 Nm. |
 
 - **Boost:** stock about 0.9–1.0 bar. Stage 1 peaks of 1.35–1.4 bar were logged on one JHB tune (2022). A hybrid setup held about 1.4 bar with a 1.6 bar peak (2024). A car with a faulty wastegate logged a maximum of 0.8 bar (2023).
 - **Hybrid behaviour:** owners say the hybrid holds boost a little higher up the rev range. Stock boost falls away around 5,000–5,500 rpm. The hybrid pushes that to around 5,500–5,750 rpm.
