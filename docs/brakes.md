@@ -134,11 +134,11 @@ Photos shared by owners, so you can recognise the parts.
 - **Shudder:** reported from hard braking at high speed (one 2025 report from about 180 km/h). Owners suggested two causes: warped discs, and pad-material build-up on the disc. Bedding in can clear build-up (see the info box below).
 - **Fade:** one owner reported fade after **five to six consecutive hard stops** from 100 km/h to 20 km/h, and suspected the lines or fluid rather than the pads. Track fade and glazing were reported with Yellowstuff. Endless with Vari discs was reported as free of fade on mountain passes.
 - **Stock caliper limit:** some owners on track said the stock Swift caliper is the weak point once power and speed go up, regardless of pad choice.
-- **Disc damage:** heavier pads, and Yellowstuff in particular, were reported to groove or score stock discs after a few track days.
+- **Disc damage:** one owner reported Yellowstuff grooving and scoring stock discs after a few track days. Another owner's stock discs, run with Endless MX72 pads, showed fine surface cracking and light scoring (see the photo below). He describes it as ordinary wear and heat cycling, not pad damage. A member with trade experience added that fine surface cracks can sometimes be in the pad transfer layer and not in the disc itself, and that blue or purple discolouration is the warning sign of real overheating.
 
-![Disc face with grooving and scoring after several hard track days](img/IMG-20261022-WA0082.jpg){ width="320" loading=lazy }
+![Stock disc with fine surface cracking and light scoring after track use (Endless MX72 pads)](img/IMG-20261022-WA0082.jpg){ width="320" loading=lazy }
 /// caption
-Disc face showing grooving and scoring after hard track use on a pad compound that was reported to damage discs.
+Stock disc face with fine surface cracking and light scoring after hard track use, run with Endless MX72 pads. The owner says this is normal wear and heat cycling, not damage caused by the pads.
 ///
 
 ## Installation notes and gotchas
