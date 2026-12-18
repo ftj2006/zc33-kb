@@ -27,6 +27,14 @@ tags:
 !!! tip "Suggested order"
     Owners' suggested order of mods, roughly: **tyres and suspension, then brakes, then clutch and mounts, then the LSD.** One owner put it simply: "Stage 1 in my opinion is the cheapest and best bang for buck as far as first mods go."
 
+!!! success "Factory clutch and flywheel specs (Suzuki service manual, manual K14C)"
+    - **Type:** dry single-plate diaphragm-spring clutch with a hydraulic release. Clutch fluid comes from the **brake fluid reservoir**, so there is one fluid for both.
+    - **Pedal:** height 135 mm. Free travel 0-10 mm. Release margin 20-40 mm. A release margin outside that range usually means air in the system, so bleed it.
+    - **Clutch disc:** rivet head depth 1.1 mm new, replace at **0.3 mm**.
+    - **Flywheel:** face runout limit **0.2 mm**. The manual says to replace it if the ring gear is damaged or the clutch surface is badly worn.
+    - **Torques:** clutch cover bolts 5 N·m then 23 N·m in sequence. Flywheel bolts 20 N·m plus 34°. Clutch operating cylinder bolt 10 N·m, master cylinder bolt 23 N·m, bleeder 5 N·m, pedal nut 13 N·m.
+    - The manual does not give clutch disc diameter or clamp load. Owners' sizes and torque limits are in the table below.
+
 ## Clutch options compared
 
 Prices are as reported by owners, in ZAR, and the year is noted. Prices change with the exchange rate and import duties. "Landed" means including shipping, duty and VAT.

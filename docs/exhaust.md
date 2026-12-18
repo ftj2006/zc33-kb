@@ -30,6 +30,12 @@ tags:
 !!! tip "Recommended order"
     Owners put the **tune first**, then a decat downpipe, then a full exhaust, with the [Intercooler](intercooler.md) and [Intake](intake.md) as support. Several warned that a downpipe without a tune is *"borderline slow and undrivable"*. Stage 2 is the map usually written for downpipe and intercooler together.
 
+!!! success "Factory exhaust data (Suzuki service manual, K14C)"
+    - **Layout:** exhaust manifold cast into the cylinder head, then the turbo, then the catalytic converter, then the exhaust pipe, centre pipe and muffler. There is an upstream oxygen sensor (HO2S-1) and a downstream one (HO2S-2).
+    - **Torques:** catalytic converter bolts and nuts 40 N·m. Catalytic converter stiffener nuts 25 N·m and bolts 55 N·m. Exhaust pipe bolts 43 N·m. Muffler tail pipe bolt 11 N·m.
+    - **Cat seating face distortion:** limit 0.4 mm where the converter meets the turbo. If it is out, the manual says to repair the face or replace the converter.
+    - **Heat:** the manual warns the system is hot enough to burn and says to let it cool before inspection.
+
 ## Options compared
 
 ### Downpipes

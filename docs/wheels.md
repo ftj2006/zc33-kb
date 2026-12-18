@@ -32,8 +32,15 @@ tags:
 | **Width / ET** | 6J / ET50 (a few owners say ET45) | 6.5J / ET50 | 7–7.5J / ET35–45 |
 | **Tyre** | 195/50 R16 84V | 195/45 R17 81W (one post) or 205/40 R17 (another) | 205/45 R17, 215/45 R17, 205/50 R16 |
 | **Tyre height vs stock** | Baseline | About +1% for 205/50 R16 | About +2.5% for 205/45 R17, about +4–5% for 215/45 R17 |
-| **Wheel nut torque** | 110 Nm | 110 Nm | 110 Nm, star pattern |
+| **Wheel nut torque** | 100 N·m (service manual). Owners quote 110 | 100 N·m | 100–110 N·m, star pattern |
 | **Tyre pressure** | Door-jamb placard | Door-jamb placard | About 2.3–2.4 bar reported on 17s |
+
+!!! success "Factory wheel and tyre data (Suzuki service manual, Swift incl. Sport A2L414)"
+    - **Wheel nut torque: 100 N·m** (10.2 kgf·m, 74 lbf·ft). Some owners quote 110 N·m, but the manual says 100.
+    - **Factory sizes:** 195/50 R16 84V on 16 x 6J inset 50, or 195/45 R17 81W on 17 x 6½J inset 50. The manual covers the whole Swift range, so check which of the two your car left the factory with.
+    - **Pressure:** printed on the tyre placard on the driver's door pillar. Check cold. If you inflate in a warm garage, add about 1 psi for every 10 °F (5.6 °C) the garage is warmer than outside.
+    - **TPMS:** sensors send data above about 25 km/h and the warning light is set when pressure falls below the module's threshold. The sensor mounting nut is 7.5 N·m. The manual lists ATEQ VT56, VT55, VT36 or VT30 as the activation tools.
+    - **Rotation and wear:** the manual says to check alignment if the fronts wear unevenly or show feathered edges, and to replace a wheel that is bent, dented or has excessive runout or elongated holes.
 
 !!! note "Offsets disagree"
     Most sources give the stock 16" offset as ET50, but a few owners say ET45. Check the rim's offset and width against your own car before you trust a sale listing.

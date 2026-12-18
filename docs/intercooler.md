@@ -24,6 +24,11 @@ tags:
 !!! tip "Recommended order"
     Tune first, then supporting hardware. Owners describe the intercooler as *"the most expensive mod with the least immediate reward"*. They add that after a year with one, *"you don't realise how bad heat soak was until it's gone."*
 
+!!! success "Factory intercooler notes (Suzuki service manual, K14C)"
+    - **Hose installation:** the manual gives clamp positions of 3-7 mm and 0 mm from the hose end (see its figure for which joint is which). Degrease the mating surfaces first. The manual warns that oil on a hose and its pipe can let the hose slip off when boost is high.
+    - **Torque:** boost pressure sensor 4.5 N·m. The intercooler grommet is a single-use part.
+    - **Layout:** turbo outlet pipe, then intercooler inlet hose, intercooler, outlet pipes and hoses to the throttle body. The boost pressure and IAT sensor 2 is on the outlet side. Use it when comparing logged intake temperatures.
+
 ## Options compared
 
 Prices are as reported by owners, in ZAR, and they move with the exchange rate and import batches.

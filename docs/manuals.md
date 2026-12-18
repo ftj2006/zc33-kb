@@ -13,7 +13,7 @@ Key facts taken from Suzuki's own documents that owners shared in the group, so 
 |---|---|
 | **Swift owner's manual, part no. 99011-80SS5-01E (Feb 2022)** | Covers the K14C (turbo) and K14D engines among others. Source of the specifications below. |
 | **Service schedule pages for the Swift Sport** | Suzuki service-manual pages for normal and severe conditions. Source of the interval table. |
-| **Suzuki Swift service manual (A2L310/412/414), online edition** | Used to check brake disc and pad specifications on the [Brakes](brakes.md) page. |
+| **Suzuki Swift service manual (A2L310/412/414), online edition** | Source of the "Factory specs" boxes on the Brakes, Suspension, Wheels, Clutch, Fuel & ignition, Oil, Turbo, Intercooler, Exhaust and Electronics pages (K14C data only). |
 | **SASA service tear sheet, A2L414** | Suzuki Auto South Africa's service checklist for the Swift Sport. Consistent with the normal-conditions intervals. |
 | **SASA warranty bulletin 202208012 (29 Aug 2022)** | Engine oil (5W-30 or 0W-20) on service-plan cars. Summarised on the [Oil & fluids](oil.md) page. |
 

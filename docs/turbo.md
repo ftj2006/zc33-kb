@@ -28,6 +28,15 @@ tags:
 !!! tip "Recommended order"
     Owners agree on the order: **tune first**, then the **intake and downpipe**, then the **[intercooler](intercooler.md)**. A hybrid only makes sense once the car already runs the stage 2 supporting mods. Owners describe the hybrid as a sensible stopgap before a proper big turbo.
 
+!!! success "How the stock turbo works (Suzuki service manual, K14C)"
+    - **Bearings:** floating metal (journal) bearings fed with engine oil through an oil union bolt with a mesh filter.
+    - **Wastegate:** vacuum-operated. A vacuum pump pulls the wastegate actuator rod to close the gate when the ECM, through the wastegate vacuum switching valve (WGV-VSV), asks for boost. The gate is **open by default** and at start-up. A stuck rod or vacuum leak therefore gives low boost, which fits the reports of boost at about 0.7 bar.
+    - **Air bypass valve (recirculation valve):** opened by the ECM through its own vacuum switching valve (ABV-VSV). It relieves boost from the turbo outlet to the inlet when the throttle is closed suddenly at wide open throttle, to restrain surge noise.
+    - **Vacuum check:** with the engine warm and the bypass control hose connected to a gauge, the pump should read **-70 to -76 kPa** at 2,500 to 4,000 rpm after a 5-second full-throttle blip. A reading outside that range points to the wastegate, a vacuum leak, or the turbo.
+    - **Inspection limits:** turbo gasket face distortion limit 0.1 mm at the cylinder head and the catalytic converter.
+    - **Torques:** turbo bolts and nuts 55 N·m. Oil intake union bolts 18 N·m. Coolant pipe union bolts 23 N·m. The turbo is also water-cooled.
+    - **Boost sensor:** a combined boost pressure and intake air temperature sensor sits after the intercooler.
+
 ## Options compared
 
 Prices are as reported by owners, in ZAR incl. VAT unless stated. Quotes from 2023 are probably outdated.
