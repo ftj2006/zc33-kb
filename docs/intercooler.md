@@ -67,6 +67,8 @@ OBD live data on a stock intercooler with a short aftermarket intake: IAT 30–3
 
 ## Installation notes & gotchas
 
+**Forge kit (FMINT16):** Forge publishes its own [fitting instructions (PDF)](https://www.forgemotorsport.co.uk/?download_id=515). Read them through before you start. Forge's product page quotes about 1.5 hours for the job.
+
 - **Check every clamp and vacuum line afterwards.** One car showed an odd dyno curve right after an intercooler install, and the cause was a disconnected line.
 - **Boost pipes popping off** (intercooler to throttle body) is a known K14C issue. It happens on stock Swifts and Vitaras too, so make sure clamps are tight and correctly seated.
 - **Silicone hose kits** (e.g. CTC, ~R3.5k) are mostly cosmetic. They expand slightly less under boost than the stock hoses but don't add measurable power. Local silicone is available from suppliers such as [hot4cold](https://hot4cold.co.za/products/sfs-silicone/).
