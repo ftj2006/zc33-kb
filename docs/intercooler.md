@@ -67,7 +67,26 @@ OBD live data on a stock intercooler with a short aftermarket intake: IAT 30–3
 
 ## Installation notes & gotchas
 
-**Forge kit (FMINT16):** Forge publishes its own [fitting instructions (PDF)](https://www.forgemotorsport.co.uk/?download_id=515). Read them through before you start. Forge's product page quotes about 1.5 hours for the job.
+**Forge kit (FMINT16):** Forge publishes its own [fitting instructions (PDF)](https://www.forgemotorsport.co.uk/?download_id=515). It is a 14-step guide with photos on every page, and it **includes full front bumper removal**. Forge's product page quotes about 1.5 hours for the job.
+
+- **Tools:** 10 mm and 8 mm sockets, a Phillips screwdriver, a flat screwdriver or trim tool, and a hose clamp tool.
+- **Bumper off (steps 1-4):** release the two plastic fasteners at the slam panel and remove four 10 mm fasteners. Remove the Phillips screw on each side of the inner arch. Raise the car, then remove the eight Phillips screws on the lower valance and two more plastic fasteners. Pull each side of the bumper outwards, starting nearest the wheel, and **unclip the fog light connectors before the bumper comes fully off**.
+- **Air ducting and covers (steps 5-8):** remove the three plastic fasteners along the top of the air ducting and unclip the air temperature sensor and its wiring. From underneath, remove ten Phillips fasteners and two 10 mm fasteners from the plastic covers, then nine 10 mm fasteners on the front cover (three are under the side cover). Push in the two locating clips and take the front cover off. Remove the four plastic fasteners at the bottom of the ducting.
+- **Radiator and bracket (steps 9-10):** use the supplied cable ties to hold the radiator to the slam panel and filler neck, then remove the four 10 mm fasteners on the black metal bracket.
+- **Intercooler out (steps 11-12):** loosen the two 8 mm hose clamps and remove the two 10 mm fasteners that hold the intercooler.
+- **Fitting (steps 13-14):** angle the new intercooler in behind the ACC bracket, loosely refit the two 10 mm fasteners, slide the hoses on and tighten the clamps, then tighten the fasteners. Reassemble by repeating steps 1-9 in reverse.
+
+**Which pages to use:**
+
+| Pages | Steps | What it shows |
+|---|---|---|
+| 1 | Tools | Tool list and the read-first warning |
+| 2-3 | 1-4 | Taking the front bumper off |
+| 4-5 | 5-8 | Air ducting, under-body covers and the front cover |
+| 6-7 | 9-12 | Securing the radiator, the bracket, and removing the stock intercooler |
+| 8 | 13-14 | Fitting the Forge unit and reassembly |
+
+Read the guide through before you start. Forge says the engine must be cool. The guide gives no torque values.
 
 - **Check every clamp and vacuum line afterwards.** One car showed an odd dyno curve right after an intercooler install, and the cause was a disconnected line.
 - **Boost pipes popping off** (intercooler to throttle body) is a known K14C issue. It happens on stock Swifts and Vitaras too, so make sure clamps are tight and correctly seated.

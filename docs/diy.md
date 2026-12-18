@@ -131,14 +131,16 @@ The battery is a 46B24 (45 Ah, about 295 A cold cranking). Owners call the size 
 
 ## Front bumper removal
 
-This is the first step for an intercooler, a front-mount kit and brake ducts. **The Forge intake does not need it**, because the kit goes in from the engine bay (see the page guide in [Intake](intake.md#installation-notes-gotchas)). The fastener count and positions vary by trim, so photograph each stage and keep the screws in labelled bags.
+The front bumper has to come off for an intercooler, a front-mount kit and brake ducts. The Forge intake does not need it. The steps below follow Forge's fitting instructions for the intercooler kit (FMINT16), which show the bumper removal with photos on pages 2 and 3. See the [Intercooler](intercooler.md#installation-notes-gotchas) page for the link and a page guide.
 
-Suzuki's sequence, in outline:
-1. Remove the radiator upper grille and the grille cover.
-2. Remove the **front bumper** itself. This involves fasteners under the car, in the wheel arch liners and along the top edge.
-3. Remove the bumper **front holder** and **side holders**.
-4. Remove the front fog lights if you need them out (if fitted). After any fog light bulb or fog light removal, the lights need **re-aiming**.
-5. Remove the hood lock member cover only if you need it.
-6. Refit in the reverse order.
+**Tools:** 10 mm socket and ratchet, Phillips screwdriver, flat screwdriver or trim tool.
 
-The factory text does not list individual screw positions. Do not force the bumper if it resists. A hidden clip or screw is the usual cause.
+1. Open the bonnet. Release the **two plastic fasteners** that hold the bumper to the slam panel, using the flat screwdriver or a trim tool.
+2. Remove the **four 10 mm fasteners** along the top.
+3. Remove the **Phillips screw on each side of the inner arch**.
+4. Raise the car on ramps or stands. Remove the **eight Phillips screws on the front valance** under the bumper, then the **two plastic fasteners** there, the same way as in step 1.
+5. Pull each side of the bumper outwards, **starting nearest the wheel**. Ease the bumper forward, but **do not pull it completely off yet**.
+6. **Unclip the fog light connectors**, then take the bumper away.
+7. Refit in the reverse order, and reconnect the fog lights first.
+
+Photograph each stage and keep the screws in labelled bags. After any fog light removal, the lights need **re-aiming**.
