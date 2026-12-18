@@ -166,6 +166,8 @@ Several owners say the intake temperature benefit is clearest in **summer, in tr
 
 ## Installation notes & gotchas
 
+**Forge kit:** Forge publishes its own [fitting instructions (PDF)](https://www.forgemotorsport.com/?download_id=863). Follow them for the kit's fitting order, and read them through before you start.
+
 - **Boost reference line.** The small vacuum line from the intake to the boost controller must stay clear. One owner reported boost problems after a new intake's line was partly blocked. Check it after every fitment.
 - **Airbox sealing.** Removing the stock panel filter can leave the airbox unsealed and let in unmetered air. Owners either cut the outer filter ring and keep the seal, or fit rubber strip.
 - **Forge grommets.** Removing the Forge intake can tear the OEM grommets. Worn grommets or mounting clamps were the suggested cause of a rattle. Check every clamp after installing.
