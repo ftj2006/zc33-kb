@@ -28,7 +28,7 @@ tags:
 !!! tip "Recommended order"
     Owners agree on the order: **tune first**, then the **intake and downpipe**, then the **[intercooler](intercooler.md)**. A hybrid only makes sense once the car already runs the stage 2 supporting mods. Owners describe the hybrid as a sensible stopgap before a proper big turbo.
 
-!!! success "How the stock turbo works (Suzuki service manual, K14C)"
+!!! success "How the stock turbo works"
     - **Bearings:** floating metal (journal) bearings fed with engine oil through an oil union bolt with a mesh filter.
     - **Wastegate:** vacuum-operated. A vacuum pump pulls the wastegate actuator rod to close the gate when the ECM, through the wastegate vacuum switching valve (WGV-VSV), asks for boost. The gate is **open by default** and at start-up. A stuck rod or vacuum leak therefore gives low boost, which fits the reports of boost at about 0.7 bar.
     - **Air bypass valve (recirculation valve):** opened by the ECM through its own vacuum switching valve (ABV-VSV). It relieves boost from the turbo outlet to the inlet when the throttle is closed suddenly at wide open throttle, to restrain surge noise.

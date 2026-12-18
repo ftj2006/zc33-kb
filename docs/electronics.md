@@ -69,11 +69,11 @@ The factory unit is the Bosch-built **SLDA** (Suzuki Smartphone Linkage Display 
 - **Budget:** a pair of 6" Blam speakers was quoted at about **R3,500** (2024). One owner got a good result from stock speakers with the bass set high on the head unit, treble at zero, and a parametric EQ on the phone, with a JBL SL2 under-seat sub.
 - **Head unit RCA outputs:** a 2026 listing for a newer unit shows RCA outputs, but one owner said the surrounding hardware must also be replaced.
 
-!!! success "Factory battery and charging specs (Suzuki service manual, K14C)"
+!!! success "Factory battery and charging specs"
     - **Battery:** type **46B24 (JIS)**, 12 V, 45 Ah at the 20-hour rate, **295 A cold cranking (JIS)**. Owners call the OEM size "636". Check any replacement against those figures, not only the local size code.
     - **Generator:** 100 A, regulated voltage 10.6-16.3 V at 25 °C, negative ground. A reading of 12.1-14.9 V while driving, as one owner logged, is therefore inside the generator's allowed regulation range, though the upper end suggests the car was charging hard.
     - **Starter:** 12 V, 0.9 kW, rated for 30 seconds.
-    - **After a battery change:** the manual says not to set ignition on for 10 seconds after connecting the battery.
+    - **After a battery change:** Suzuki says not to set ignition on for 10 seconds after connecting the battery.
 
 ## Batteries
 
@@ -121,9 +121,9 @@ The factory unit is the Bosch-built **SLDA** (Suzuki Smartphone Linkage Display 
 - **Rommies Auto Tuning**: see [Directory](directory.md#rommies-auto-tuning). owners also use it for dyno runs with an exhaust AFR sensor.
 - For tuning and ECU work, see [Tuning](tuning.md). For battery and reliability context, see [Reliability](reliability.md). For import duties on electronics, see [Importing parts](importing.md).
 
-![Live fuel-level sensor removal diagram from the service manual](img/IMG-20260314-WA0043.jpg){ width="320" loading=lazy }
+![Fuel-level sensor removal diagram](img/IMG-20260314-WA0043.jpg){ width="320" loading=lazy }
 /// caption
-Fuel level sensor removal from the service manual. The fuel gauge reads from this sensor on the fuel pump assembly.
+Fuel level sensor removal diagram. The fuel gauge reads from this sensor on the fuel pump assembly.
 ///
 
 ---

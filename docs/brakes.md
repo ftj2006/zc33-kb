@@ -127,7 +127,7 @@ Photos shared by owners, so you can recognise the parts.
 
 ## What owners report
 
-!!! success "Factory brake specs (Suzuki service manual, Swift incl. Sport A2L414)"
+!!! success "Factory brake specs"
     | Part | Diameter | New thickness | Wear limit | Runout limit |
     |---|---|---|---|---|
     | Front disc (ventilated) | **285 mm** | 24.0 mm | 22.0 mm | 0.10 mm |
@@ -135,7 +135,7 @@ Photos shared by owners, so you can recognise the parts.
     | Front pad lining | 10 mm | 1.5 mm | n/a |
     | Rear pad lining | 9 mm | 1.5 mm | n/a |
 
-    The service manual gives thickness and runout but not diameter. The **diameters** come from Brembo's catalogue entry for the ZC33S (A2L414, K14C), where the front disc is 285 mm ventilated with a 62 mm centre bore and 5 studs, and the rear is 252 mm solid. Retailers selling replacement ZC33S discs quote the same sizes, and Brembo's thickness and minimum thickness agree with the Suzuki manual. Treat the diameters as catalogue data, not a Suzuki figure. Measure runout about 10 mm in from the disc edge. It says to replace all pads on an axle together if any is below the limit or worn unevenly, and warns against sanding pad lining because abrasive particles embed and damage the disc. These figures match the owner-quoted front disc spec below.
+    The **diameters** come from Brembo's catalogue entry for the ZC33S (A2L414, K14C), where the front disc is 285 mm ventilated with a 62 mm centre bore and 5 studs, and the rear is 252 mm solid. Retailers selling replacement ZC33S discs quote the same sizes, and Brembo's thickness and minimum thickness agree with the factory figures above. Treat the diameters as catalogue data. Measure runout about 10 mm in from the disc edge. It says to replace all pads on an axle together if any is below the limit or worn unevenly, and warns against sanding pad lining because abrasive particles embed and damage the disc. These figures match the owner-quoted front disc spec below.
 
 - **Measured specs:** stock front disc **24.0 mm** new, **22.0 mm** wear limit. Front disc runout limit **0.10 mm** (owner-quoted service data, 2024). New pads are about **9–10 mm** thick. Owners replace at about **3 mm**, or sooner if the wear is uneven.
 - **OEM pad life:** reports range from about **27,000 km** for heavy stop-start driving to over **100,000 km** on mostly road cars. One owner replaced front pads at **135,000 km** and reported they were not yet worn out. Rears are reported to wear faster than fronts on some cars, and the reverse on others. Owners generally agree that the front does most of the work.

@@ -80,7 +80,7 @@ Prices are as reported by owners, in ZAR, with the year. Confirm before buying.
 ??? info "External oil pressure and temperature gauges"
     One member is building an external oil temperature and pressure gauge using a **sandwich adapter** on the oil filter. The low-pressure alarm was set at **30 psi (2 bar)** for early testing. The K14C's operating range was not confirmed.
 
-!!! success "Factory oil system specs (Suzuki service manual, K14C)"
+!!! success "Factory oil system specs"
     - **Oil pressure at operating temperature:** 110-190 kPa (1.1-1.9 bar, 16-28 psi) at 1,500 rpm, and **310-390 kPa (3.1-3.9 bar, 45-57 psi) at 4,000 rpm**. Useful when comparing readings from an aftermarket gauge.
     - **Torques:** drain plug 35 N·m. Oil filter 14 N·m. Oil pressure switch 13 N·m. Oil cooler bolt 20 N·m.
     - **Turbo bearing feed:** the turbo's shaft runs on floating metal (journal) bearings lubricated from the main oil gallery through an oil union bolt that contains a mesh filter. This is why oil grade and cleanliness feature so heavily in turbo failure reports.

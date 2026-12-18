@@ -59,8 +59,8 @@ Official service-sheet excerpt. The K14C entry lists NGK ILZKR7D8 as the standar
 - **Condition at interval:** OEM plugs removed at about 25,000–30,000 km were described as "used". One car's plugs were found **rusted above the nut** at 60,000 km, which owners attribute to them not being changed since around 30,000 km.
 - **Interval:** the OEM interval is **60,000 km** and most sources agree on it. Some owners change plugs **every second service (around 30,000 km)** as a precaution on a modified car. Others point out that a plug that goes into the chamber is a serious failure, so the extra cost is a sensible trade.
 
-!!! success "Factory plug, ignition and fuel specs (Suzuki service manual, K14C)"
-    - **Plug:** NGK ILZKR7D8 (iridium). Air gap **0.7-0.8 mm**. The manual says not to touch the centre electrode and **not to clean or re-gap an iridium plug**. Replace it if the gap is out of range.
+!!! success "Factory plug, ignition and fuel specs"
+    - **Plug:** NGK ILZKR7D8 (iridium). Air gap **0.7-0.8 mm**. Suzuki says not to touch the centre electrode and **not to clean or re-gap an iridium plug**. Replace it if the gap is out of range.
     - **Compression:** standard 1,500 kPa (15 bar, 217 psi), limit 1,200 kPa (174 psi), at most 100 kPa difference between cylinders. Test warm, with the INJ DRV fuse out, throttle open, cranking at 200 rpm or more.
     - **Fuel system:** direct injection with a high-pressure pump. Torques: delivery pipe bolt 25 N·m, high-pressure pipe union nut 33 N·m, high-pressure pump bolts 13 N·m. Fuel pressure is held by a regulator inside the in-tank pump, so it cannot be tested on its own.
     - **Pump check:** with the filler cap off and ignition on, you should hear the pump run for about 2 seconds.

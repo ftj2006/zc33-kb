@@ -12,8 +12,7 @@ Key facts taken from Suzuki's own documents that owners shared in the group, so 
 | Document | What it covers |
 |---|---|
 | **Swift owner's manual, part no. 99011-80SS5-01E (Feb 2022)** | Covers the K14C (turbo) and K14D engines among others. Source of the specifications below. |
-| **Service schedule pages for the Swift Sport** | Suzuki service-manual pages for normal and severe conditions. Source of the interval table. |
-| **Suzuki Swift service manual (A2L310/412/414), online edition** | Source of the "Factory specs" boxes on the Brakes, Suspension, Wheels, Clutch, Fuel & ignition, Oil, Turbo, Intercooler, Exhaust and Electronics pages (K14C data only). |
+| **Service schedule pages for the Swift Sport** | Suzuki service schedule pages for normal and severe conditions. Source of the interval table. |
 | **SASA service tear sheet, A2L414** | Suzuki Auto South Africa's service checklist for the Swift Sport. Consistent with the normal-conditions intervals. |
 | **SASA warranty bulletin 202208012 (29 Aug 2022)** | Engine oil (5W-30 or 0W-20) on service-plan cars. Summarised on the [Oil & fluids](oil.md) page. |
 
@@ -26,7 +25,7 @@ Key facts taken from Suzuki's own documents that owners shared in the group, so 
 | Engine oil | **SAE 5W-30**, API SL/SM/SN/SP, ILSAC GF-3 to GF-6. **3.3 L** with filter change. |
 | Manual gearbox oil | "Suzuki Gear Oil 75W", about **1.45 L** |
 | Cooling system | About **5.4 L** (manual) or **5.6 L** (auto), including the reservoir |
-| Spark plug | NGK **ILZKR7D8** (iridium). Air gap **0.7–0.8 mm** per the service manual. The owner's manual's 1.0–1.1 mm figure belongs to a different plug type. |
+| Spark plug | NGK **ILZKR7D8** (iridium). Air gap **0.7–0.8 mm**. The owner's manual's 1.0–1.1 mm figure belongs to a different plug type. |
 | Kerb weight | 965–970 kg (manual), 990–995 kg (auto). Gross vehicle mass 1,445 kg. |
 | Shutting down | After climbing or high-speed driving, let the engine idle **about a minute or more** before switching off, to cool the turbo and the oil. The manual says oil that deteriorates damages the turbo bearings. |
 

@@ -128,7 +128,7 @@ Photos shared by owners, so you can recognise the parts.
 
 Owners agree that **any spring or shock change needs a proper alignment**. Shops that know the chassis code and year are recommended.
 
-!!! success "Factory alignment specification (Suzuki service manual, Swift incl. Sport A2L414)"
+!!! success "Factory alignment specification"
     | Setting | Standard | Allowed range |
     |---|---|---|
     | Front camber | -0°12' | -1°12' to +0°48' |
@@ -138,7 +138,7 @@ Owners agree that **any spring or shock change needs a proper alignment**. Shops
     | Rear toe (total) | 0°24' in (about 4 mm in) | 0°06' out to 0°54' in (2 mm out to 10 mm in) |
     | Front kingpin inclination | 13°05' (reference) | n/a |
 
-    The manual says **only front toe is adjustable** (at the tie-rods). Front camber, caster and kingpin angle are **not adjustable**, and neither is rear camber or toe. If they are out of range, Suzuki's instruction is to check for body or suspension damage and replace parts, which is why owners use aftermarket camber bolts and rear shims. The manual's pre-checks are: correct tyre size and pressure, even tyre wear, undamaged wheel bearings, an empty luggage compartment for the rear check, and a settled, unloaded car on level ground. Inside steering angle is 36°15' (range 34°15' to 38°15').
+    Suzuki specifies **only front toe as adjustable** (at the tie-rods). Front camber, caster and kingpin angle are **not adjustable**, and neither is rear camber or toe. If they are out of range, Suzuki's instruction is to check for body or suspension damage and replace parts, which is why owners use aftermarket camber bolts and rear shims. The pre-checks before measuring are: correct tyre size and pressure, even tyre wear, undamaged wheel bearings, an empty luggage compartment for the rear check, and a settled, unloaded car on level ground. Inside steering angle is 36°15' (range 34°15' to 38°15').
 
 Owners' reported numbers are below. The stock camber an owner recalled (-0.5° to -0.8°) sits inside the factory range, and the factory rear toe is nearer 4 mm in than the "up to about 2 mm" one owner recalled.
 
@@ -152,7 +152,7 @@ Owners' reported numbers are below. The stock camber an owner recalled (-0.5° t
 
 ??? info "Alignment gotchas"
     - Lowered cars can show **uneven tyre wear** if the alignment is wrong. One owner had flat spots on the outer edge, and a shop then adjusted the front toe a lot.
-    - The rear toe and camber cannot be adjusted from the factory, and the service manual agrees. Shimming needs the rear hub removed.
+    - The rear toe and camber cannot be adjusted from the factory, and Suzuki's own data agrees. Shimming needs the rear hub removed.
     - Front camber bolts give the most value for money. Rear camber needs shims or a kit.
     - After an alignment on the electric power steering system, one owner said a steering-angle reset via a scan tool fixed a pull to one side.
     - One owner was charged for alignments after a dealer refused to treat a pull as a factory fault.
