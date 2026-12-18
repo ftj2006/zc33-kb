@@ -127,6 +127,16 @@ Photos shared by owners, so you can recognise the parts.
 
 ## What owners report
 
+!!! success "Factory brake specs (Suzuki service manual, Swift incl. Sport A2L414)"
+    | Part | New | Wear limit | Runout limit |
+    |---|---|---|---|
+    | Front disc thickness | 24.0 mm | 22.0 mm | 0.10 mm |
+    | Rear disc thickness | 9 mm | 8 mm | 0.10 mm |
+    | Front pad lining | 10 mm | 1.5 mm | n/a |
+    | Rear pad lining | 9 mm | 1.5 mm | n/a |
+
+    The manual gives disc **thickness** and **runout**, not disc diameter. Measure runout about 10 mm in from the disc edge. It says to replace all pads on an axle together if any is below the limit or worn unevenly, and warns against sanding pad lining because abrasive particles embed and damage the disc. These figures match the owner-quoted front disc spec below.
+
 - **Measured specs:** stock front disc **24.0 mm** new, **22.0 mm** wear limit. Front disc runout limit **0.10 mm** (owner-quoted service data, 2024). New pads are about **9–10 mm** thick. Owners replace at about **3 mm**, or sooner if the wear is uneven.
 - **OEM pad life:** reports range from about **27,000 km** for heavy stop-start driving to over **100,000 km** on mostly road cars. One owner replaced front pads at **135,000 km** and reported they were not yet worn out. Rears are reported to wear faster than fronts on some cars, and the reverse on others. Owners generally agree that the front does most of the work.
 - **Track pad life:** EBC Yellowstuff was reported to last **one to three track days** per front set. Endless MX72 Plus lasted **six track days** on the front, and one Endless rear set outlasted three sets of Yellowstuff fronts.
