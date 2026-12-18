@@ -131,7 +131,7 @@ The battery is a 46B24 (45 Ah, about 295 A cold cranking). Owners call the size 
 
 ## Front bumper removal
 
-This is the first step for an intercooler, a front-mount kit and brake ducts. **The Forge intake does not need it**, because the kit goes in from the engine bay (see [Intake](intake.md#installation-notes-gotchas)). The fastener count and positions vary by trim, so photograph each stage and keep the screws in labelled bags.
+This is the first step for an intercooler, a front-mount kit and brake ducts. **The Forge intake does not need it**, because the kit goes in from the engine bay (see the page guide in [Intake](intake.md#installation-notes-gotchas)). The fastener count and positions vary by trim, so photograph each stage and keep the screws in labelled bags.
 
 Suzuki's sequence, in outline:
 1. Remove the radiator upper grille and the grille cover.

@@ -174,7 +174,18 @@ Several owners say the intake temperature benefit is clearest in **summer, in tr
 - **Fitting the kit:** build the hard-pipe bracket (M6 bolts), push it into the rubber lugs that held the air box, and mount the original MAF sensor in the hard pipe (two M3 screws). Fit the 90° silicone hoses with the oil breather and vacuum spouts, then the filter with the Forge badge facing up. Leave the clamps loose until everything is aligned, then tighten.
 - **Final step:** the large intake pipe runs under the **near-side headlight through a gap in the wing**. Forge says the recommended torque on the clamp at the filter is **2 to 2.4 N·m** and not to exceed it, or the aluminium spinning on the filter will deform.
 
-Read the whole guide through before you start. Forge says the engine must be cool.
+**Which pages to use (the guide has photos on every page from page 2):**
+
+| Pages | Steps | What it shows |
+|---|---|---|
+| 1 | Tools | The tool list and the read-first warning. |
+| 2-4 | 1-6 | Removing the stock intake: engine cover, air scoop, air box, MAF sensor, oil breather and clamp, and how to twist the air box out. |
+| 5-6 | 7-9 | Moving the positive battery clamp and tidying the loom. Disconnect the negative terminal first. |
+| 6-8 | 10-14 | Building the bracket, mounting the MAF in the hard pipe, and routing the MAF wiring. |
+| 9-11 | 15-20 | Fitting the silicone hoses and filter, with the Forge badge up, then tightening everything. |
+| 12 | 21-22 | Routing the large intake pipe under the headlight and the 2-2.4 N·m clamp limit. |
+
+The guide covers the intake only. It does not show the bumper, so you can skip any bumper removal for this kit. Read the whole guide through before you start. Forge says the engine must be cool.
 
 - **Boost reference line.** The small vacuum line from the intake to the boost controller must stay clear. One owner reported boost problems after a new intake's line was partly blocked. Check it after every fitment.
 - **Airbox sealing.** Removing the stock panel filter can leave the airbox unsealed and let in unmetered air. Owners either cut the outer filter ring and keep the seal, or fit rubber strip.
