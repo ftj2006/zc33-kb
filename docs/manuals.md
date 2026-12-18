@@ -26,7 +26,7 @@ Key facts taken from Suzuki's own documents that owners shared in the group, so 
 | Engine oil | **SAE 5W-30**, API SL/SM/SN/SP, ILSAC GF-3 to GF-6. **3.3 L** with filter change. |
 | Manual gearbox oil | "Suzuki Gear Oil 75W", about **1.45 L** |
 | Cooling system | About **5.4 L** (manual) or **5.6 L** (auto), including the reservoir |
-| Spark plug | NGK **ILZKR7D8** (iridium). The manual's gap figure on the nearby page (1.0–1.1 mm) belongs to a different plug type, so check the K14C gap in the service manual. |
+| Spark plug | NGK **ILZKR7D8** (iridium). Air gap **0.7–0.8 mm** per the service manual. The owner's manual's 1.0–1.1 mm figure belongs to a different plug type. |
 | Kerb weight | 965–970 kg (manual), 990–995 kg (auto). Gross vehicle mass 1,445 kg. |
 | Shutting down | After climbing or high-speed driving, let the engine idle **about a minute or more** before switching off, to cool the turbo and the oil. The manual says oil that deteriorates damages the turbo bearings. |
 
