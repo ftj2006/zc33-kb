@@ -60,7 +60,7 @@ Goldwagen listing for the rear pad (part 90203): 98.5 mm long, 39.9 mm wide, 14.
 
 | Disc | Key specs and notes | Price reported | Community verdict |
 |---|---|---|---|
-| **Suzuki OEM** | Front 24.0 mm new, wear limit 22.0 mm (owner-quoted spec). Larger diameter than the ZC32S disc. | 2026 dealer invoice: front R2,259 ex VAT each (about R2,598 incl), rear R1,143 ex VAT each (about R1,315 incl). Four discs R7,826 incl VAT. | Adequate for road. Owners report warping after heavy track use. |
+| **Suzuki OEM** | Front 24.0 mm new, wear limit 22.0 mm (owner-quoted spec). Larger diameter than the ZC32S disc. | No confirmed dealer price for discs alone. A 2026 quote for four discs (front R2,259 ex VAT each, rear R1,143 ex VAT each, R7,826 incl VAT total) was first posted as Suzuki's price, but a member says it was an aftermarket quote (see the photo below). | Adequate for road. Owners report warping after heavy track use. |
 | **EBC standard discs** | Standard discs for the 33 fronts. Slotting is done locally. Rear discs also available. | Front R5,443 (2023). Rear set R4,554 incl VAT (2026). Slotted front R8,405 incl VAT (2024). | Owners praise them. Track use with Endless pads reported no issues. |
 | **Vari** (heat-treated, slotted, dimpled) | Service for customer discs, or full kits. | R950 per disc ex VAT for heat treatment and slotting (2026). Fronts quoted R3.5k to R8k (2026). | Local supplier, praised for speed. One owner found Vari discs with Yellowstuff pads "a little grabby". |
 | **Febi Bilstein** | OE-style front and rear. | Front and rear, installed with LMB pads, about R7.5k (2026). | Several owners fitted them and report they are happy for daily driving. |
@@ -70,9 +70,9 @@ Goldwagen listing for the rear pad (part 90203): 98.5 mm long, 39.9 mm wide, 14.
 | **Dixcel** (FC, via RHD Japan) | Imported slotted and drilled discs, front and rear. | About R13k to R15k landed for front and rear (2026). | Recommended as a good import option. Price is high. |
 | **CTC T5 drilled and slotted** | Imported with a CTC order. | Not reported. | Ordered in 2025. No feedback yet. |
 
-![Dealer invoice for two front and two rear OEM discs (2026), total R7,826 incl VAT](img/IMG-20261019-WA0040.jpg){ width="320" loading=lazy }
+![Quote for two front and two rear discs (2026), total R7,826 incl VAT. Source disputed](img/IMG-20261019-WA0040.jpg){ width="320" loading=lazy }
 /// caption
-2026 dealer invoice for OEM discs: front R2,259.26 and rear R1,143.49 each ex VAT. Four discs total R7,826.35 incl VAT.
+2026 quote for four discs: front R2,259.26 and rear R1,143.49 each ex VAT, R7,826.35 total incl VAT. The member who posted it called it Suzuki's price. Another member says it was a Rommies Auto Tuning quote for an owner, so the discs would be aftermarket and not OEM. The document itself does not name the supplier, so treat the source as unconfirmed.
 ///
 
 !!! warning "Check the hub before you buy"
