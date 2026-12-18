@@ -166,7 +166,15 @@ Several owners say the intake temperature benefit is clearest in **summer, in tr
 
 ## Installation notes & gotchas
 
-**Forge kit:** Forge publishes its own [fitting instructions (PDF)](https://www.forgemotorsport.com/?download_id=863). Follow them for the kit's fitting order, and read them through before you start.
+**Forge kit (FMINDK29, right-hand drive):** Forge publishes its own [fitting instructions (PDF)](https://www.forgemotorsport.com/?download_id=863). It is a 22-step guide that needs **no bumper removal**. In outline:
+
+- **Tools:** 8 mm and 10 mm sockets, a flat screwdriver, a Pozi-drive screwdriver, and 4 mm and 5 mm Allen keys.
+- **Removing the stock intake:** pull off the engine cover. Take off the air scoop and hose (four 10 mm fasteners). Remove the two 10 mm fasteners holding the air box, pull off the vacuum hose, unplug the MAF sensor and remove its two screws. Pull off the oil breather hose and loosen the turbo intake pipe clamp. Lift the back of the air box out of its rubber mounts and pull it out while twisting it 90° to the left.
+- **Battery loom:** the positive battery lead has to be moved. Disconnect the **negative** terminal first, then loosen the 10 mm nut on the positive clamp and rotate the clamp 90° so the loom can be re-routed and cable-tied.
+- **Fitting the kit:** build the hard-pipe bracket (M6 bolts), push it into the rubber lugs that held the air box, and mount the original MAF sensor in the hard pipe (two M3 screws). Fit the 90° silicone hoses with the oil breather and vacuum spouts, then the filter with the Forge badge facing up. Leave the clamps loose until everything is aligned, then tighten.
+- **Final step:** the large intake pipe runs under the **near-side headlight through a gap in the wing**. Forge says the recommended torque on the clamp at the filter is **2 to 2.4 N·m** and not to exceed it, or the aluminium spinning on the filter will deform.
+
+Read the whole guide through before you start. Forge says the engine must be cool.
 
 - **Boost reference line.** The small vacuum line from the intake to the boost controller must stay clear. One owner reported boost problems after a new intake's line was partly blocked. Check it after every fitment.
 - **Airbox sealing.** Removing the stock panel filter can leave the airbox unsealed and let in unmetered air. Owners either cut the outer filter ring and keep the seal, or fit rubber strip.

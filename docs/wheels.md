@@ -38,7 +38,6 @@ tags:
 !!! success "Factory wheel and tyre data"
     - **Factory sizes:** 195/50 R16 84V on 16 x 6J inset 50, or 195/45 R17 81W on 17 x 6½J inset 50. Check which of the two your car left the factory with.
     - **Pressure:** printed on the tyre placard on the driver's door pillar. Check cold. If you inflate in a warm garage, add about 1 psi for every 10 °F (5.6 °C) the garage is warmer than outside.
-    - **TPMS:** sensors send data above about 25 km/h and the warning light is set when pressure falls below the module's threshold. The sensor mounting nut is 7.5 N·m. Suzuki lists ATEQ VT56, VT55, VT36 or VT30 as the activation tools.
     - **Rotation and wear:** Suzuki says to check alignment if the fronts wear unevenly or show feathered edges, and to replace a wheel that is bent, dented or has excessive runout or elongated holes.
 
 !!! note "Offsets disagree"
