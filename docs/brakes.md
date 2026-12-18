@@ -125,6 +125,59 @@ Photos shared by owners, so you can recognise the parts.
 
 **Left to right, top row:** a slotted disc, stock disc and hub, and drilled discs with yellow-compound pads. **Bottom row:** a worn pad and a heat-damaged ("cooked") pad, which is what squeal and shudder look like when pads are run too far.
 
+## Changing brake pads (factory procedure)
+
+Replace all pads on an axle together, even if only one is worn, and replace the whole axle if any pad is below the limit or worn unevenly. Do not sand the lining: abrasive particles embed in the pad and score the disc. Check for brake fluid leaks at the caliper while the pads are out, and repair the caliper if there is any.
+
+!!! warning "Before you start"
+    - **Do not press the brake pedal** while a caliper is off. The piston can be pushed out of its cylinder.
+    - **Never let a caliper hang from its brake hose.** Support it with a wire hook. Do not twist the hose, especially at the rear.
+    - Pad springs fixed with **double-sided tape cannot be reused**. Only remove them if you must, and fit new ones if they come off or are removed.
+
+### Torque values
+
+| Fastener | N·m | kgf·m | lbf·ft |
+|---|---|---|---|
+| Front or rear caliper pin bolt | **26** | 2.7 | 19.5 |
+| Front caliper carrier bolt | 85 | 8.7 | 63.0 |
+| Rear caliper carrier bolt | 60 | 6.1 | 44.5 |
+| Brake hose joint bolt (front and rear) | 23 | 2.3 | 17.0 |
+| Bleeder plug (front and rear) | 8.3 | 0.85 | 6.5 |
+| Rear parking brake cable clamp bolt | 11 | 1.1 | 8.5 |
+| Wheel nuts | See [Wheels & tyres](wheels.md) | | |
+
+For a pad change you normally only touch the **caliper pin bolts (26 N·m)**. The carrier, hose and bleeder values are for caliper or hose work.
+
+### Front pads
+
+1. Raise the car and remove the front wheel.
+2. Remove the two caliper pin bolts and lift the caliper off the carrier. Hang it on a wire hook.
+3. Remove the old pads and, only if needed, the pad springs.
+4. If the springs came off, refit them to the carrier. Use new tape-backed springs if the old ones were tape-fixed.
+5. Fit the shims to the new pads. Install the pads in the carrier with the **inner pad's wear indicator at the top**, on the centre side of the car.
+6. Refit the caliper over the pads and tighten the pin bolts to **26 N·m**.
+7. Refit the wheel and torque the nuts. Check the brakes work properly before moving the car.
+
+Suzuki's text does not say how to push the front piston back before refitting the caliper over thicker pads. Owners usually press it in with a clamp or piston tool while keeping the fluid reservoir level in mind.
+
+### Rear pads
+
+1. Raise the car, remove the rear wheel and **release the parking brake**.
+2. Remove the two caliper pin bolts, lift the caliper off the carrier and hang it on a wire hook. Keep the hose untwisted.
+3. Remove the old pads and, only if needed, the pad springs.
+4. If you refit plain pad springs, put the brake grease supplied in the pad set on the marked contact areas of the springs. Fit the shims to the new pads and grease the marked areas of the pads.
+5. Install the pads with the **inner pad's wear indicator toward the rear** of the car.
+6. **The rear piston must be wound in, not pushed.** Turn it a quarter to half a turn (in the direction that screws it in) with the rear piston tool (Suzuki 09945-16000, or a commercial disc-brake wind-back tool) so it screws into the caliper.
+7. Refit the caliper while lining up the slot in the piston with the lug on the back of the inner pad. Tighten the pin bolts to **26 N·m**.
+8. With the engine running, **press the brake pedal at least three times** so the rear pad-clearance mechanism settles. Check the brakes are not dragging and that braking force feels normal.
+9. Refit the wheel. Check that the parking brake lever travel is right and that it holds the car.
+
+### After the job
+
+- New pads need bedding in. See the bedding-in note below.
+- Pad lining is **10 mm new at the front and 9 mm at the rear**, with a **1.5 mm service limit**. Owners replace earlier, at about 3 mm.
+- The wear indicator is on the inner pad, so check it is on the right side after fitting.
+
 ## What owners report
 
 !!! success "Factory brake specs"
