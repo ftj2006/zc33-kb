@@ -36,3 +36,7 @@
 .md-typeset .grid > p { display: flex; flex-wrap: wrap; gap: .6rem; align-items: flex-start; margin: 0 0 .4rem; }
 .md-typeset .grid > p a { display: block; }
 .md-typeset .grid > p img { height: 230px; width: auto; max-width: 100%; border-radius: 6px; object-fit: cover; }
+
+/* Report a correction link */
+.report-issue { margin: 2.5rem 0 0; padding-top: .8rem; border-top: 1px solid var(--md-default-fg-color--lightest); font-size: .75rem; }
+.report-issue a { color: var(--md-default-fg-color--light); }

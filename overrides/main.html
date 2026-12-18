@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+  {{ super() }}
+  {% if page and page.title and not page.is_homepage %}
+  <p class="report-issue">
+    <a href="https://github.com/ftj2006/zc33-kb/issues/new?template=correction.yml&title={{ ('Correction: ' ~ page.title) | urlencode }}&page={{ page.canonical_url | urlencode }}" target="_blank" rel="noopener">
+      Spotted a mistake or have a correction? Report it
+    </a>
+  </p>
+  {% endif %}
+{% endblock %}
