@@ -65,7 +65,7 @@ Goldwagen listing for the rear pad (part 90203): 98.5 mm long, 39.9 mm wide, 14.
 | **Vari** (heat-treated, slotted, dimpled) | Service for customer discs, or full kits. | R950 per disc ex VAT for heat treatment and slotting (2026). Fronts quoted R3.5k to R8k (2026). | Local supplier, praised for speed. One owner found Vari discs with Yellowstuff pads "a little grabby". |
 | **Febi Bilstein** | OE-style front and rear. | Front and rear, installed with LMB pads, about R7.5k (2026). | Several owners fitted them and report they are happy for daily driving. |
 | **Surebrake** | OE-style replacement. | Not reported. | One owner rated them "way better than OEM" (2025). Another reported early warping on a heavier vehicle. |
-| **LMB** | Front disc listed at 285 mm (2025). Dimpling and slotting available. | Not reported. | Newly stocked. No reviews. |
+| **LMB** | Front disc listed at 285 mm (2025), the same as stock. Dimpling and slotting available. | Not reported. | Newly stocked. No reviews. |
 | **Track Recon (Alfa)** | OEM-equivalent front disc. Can be grooved. | R4,900 (2023). | Supplier describes it as "on par with EBC quality". No owner reports. |
 | **Dixcel** (FC, via RHD Japan) | Imported slotted and drilled discs, front and rear. | About R13k to R15k landed for front and rear (2026). | Recommended as a good import option. Price is high. |
 | **CTC T5 drilled and slotted** | Imported with a CTC order. | Not reported. | Ordered in 2025. No feedback yet. |
@@ -128,14 +128,14 @@ Photos shared by owners, so you can recognise the parts.
 ## What owners report
 
 !!! success "Factory brake specs (Suzuki service manual, Swift incl. Sport A2L414)"
-    | Part | New | Wear limit | Runout limit |
-    |---|---|---|---|
-    | Front disc thickness | 24.0 mm | 22.0 mm | 0.10 mm |
-    | Rear disc thickness | 9 mm | 8 mm | 0.10 mm |
+    | Part | Diameter | New thickness | Wear limit | Runout limit |
+    |---|---|---|---|---|
+    | Front disc (ventilated) | **285 mm** | 24.0 mm | 22.0 mm | 0.10 mm |
+    | Rear disc (solid) | **252 mm** | 9 mm | 8 mm | 0.10 mm |
     | Front pad lining | 10 mm | 1.5 mm | n/a |
     | Rear pad lining | 9 mm | 1.5 mm | n/a |
 
-    The manual gives disc **thickness** and **runout**, not disc diameter. Measure runout about 10 mm in from the disc edge. It says to replace all pads on an axle together if any is below the limit or worn unevenly, and warns against sanding pad lining because abrasive particles embed and damage the disc. These figures match the owner-quoted front disc spec below.
+    The service manual gives thickness and runout but not diameter. The **diameters** come from Brembo's catalogue entry for the ZC33S (A2L414, K14C), where the front disc is 285 mm ventilated with a 62 mm centre bore and 5 studs, and the rear is 252 mm solid. Retailers selling replacement ZC33S discs quote the same sizes, and Brembo's thickness and minimum thickness agree with the Suzuki manual. Treat the diameters as catalogue data, not a Suzuki figure. Measure runout about 10 mm in from the disc edge. It says to replace all pads on an axle together if any is below the limit or worn unevenly, and warns against sanding pad lining because abrasive particles embed and damage the disc. These figures match the owner-quoted front disc spec below.
 
 - **Measured specs:** stock front disc **24.0 mm** new, **22.0 mm** wear limit. Front disc runout limit **0.10 mm** (owner-quoted service data, 2024). New pads are about **9–10 mm** thick. Owners replace at about **3 mm**, or sooner if the wear is uneven.
 - **OEM pad life:** reports range from about **27,000 km** for heavy stop-start driving to over **100,000 km** on mostly road cars. One owner replaced front pads at **135,000 km** and reported they were not yet worn out. Rears are reported to wear faster than fronts on some cars, and the reverse on others. Owners generally agree that the front does most of the work.
